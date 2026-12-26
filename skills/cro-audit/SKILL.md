@@ -13,6 +13,7 @@ Walk the path a visitor takes, find where and why they stop, and return a ranked
 
 **Files in this skill**
 - [references/checklist.md](references/checklist.md) holds every check with its fault and its fix. Open it at step 4.
+- [references/deep-checks.md](references/deep-checks.md) holds the second pass, on navigation, interruptions, wording, conflicting facts, access, what follows the action, counting, forgotten states and checks by kind of site. Open it at step 4 after the main checklist.
 - [references/page-type-walkthroughs.md](references/page-type-walkthroughs.md) holds the path to walk for each kind of page. Open the matching part at step 2.
 - [references/fix-methods.md](references/fix-methods.md) holds the way to make each kind of fix, and the quirks that spoil audits. Open it at step 7.
 - `scripts/page_facts.py` counts links, buttons, fields, headings, images and suspect phrases in a saved page.
@@ -109,6 +110,16 @@ With no numbers, write `skipped: funnel counts (not provided)` and say the ranki
 ## Step 4. Run the checks
 Go through all seven areas in [references/checklist.md](references/checklist.md). Mark each line **pass**, **fault**, **not checked** or **does not apply**. A fault needs the exact words or element, where it sits, and the width.
 
+Then take the second pass in [references/deep-checks.md](references/deep-checks.md). Each group there names the area its faults score into, so the points below stay the same. How much of it to run depends on the job.
+
+| Job | Run from the deep checks |
+|---|---|
+| A quick look at one page | Groups 9, 10 and 13, and the block for the kind of site |
+| A full audit of one page | All groups. Write "does not apply" where that is true |
+| A whole funnel | All groups once for the site, and groups 13 to 15 for each step |
+| A pasted copy only | Groups 10 and 11. List the rest as not checked |
+| Numbers look odd in step 3 | Group 14 first, before anything else |
+
 | Area | The question | Points |
 |---|---|---|
 | Offer and headline | Is it clear what I get and why here | 20 |
@@ -169,6 +180,17 @@ Order inside a pile by impact, then by lowest effort. For traffic, a few hundred
 - Leave a blank such as `[call out fee]` for any fact the business has not confirmed.
 - Say who can make each fix. Page editor, developer, designer, or the business owner.
 
+Each finding is written once, in this shape.
+- **Title.** The fault in plain words, with no blame. "The reply time is missing beside the form."
+- **Where.** Page address, section and width.
+- **Seen.** The exact words in quotes, or what happened when it was pressed.
+- **Why it matters here.** One line tied to this visitor and this action.
+- **Evidence.** The level from step 6, with the count when there is one.
+- **Fix.** The new words or the setting, ready to use, with blanks for unconfirmed facts.
+- **Check.** How to see that the fix worked.
+
+Join findings that share one cause. Eight thin lines about one weak form are one finding with eight bullets.
+
 ## Step 8. Check before handing over
 The audit is done when all of these are true.
 - Both widths were checked, or the missing one is listed as not checked.
@@ -176,6 +198,8 @@ The audit is done when all of these are true.
 - Every finding has an exact quote or element, a place, an evidence level, a fix, an impact and an effort.
 - No finding appears twice, and none rests only on a script count.
 - Every proposed line is true on the facts supplied, or carries a blank.
+- Conflicting facts are listed with every version and place, and none was settled by guesswork.
+- Counting was checked, or the report says the rates are unverified.
 - The top three fixes could be shipped by someone who reads nothing else.
 - Each quoted fault was looked at again on the live page just before writing up.
 

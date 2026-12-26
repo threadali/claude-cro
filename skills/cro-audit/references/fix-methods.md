@@ -18,6 +18,11 @@ Ordered from quickest to largest. Each method says what to change, then how to k
 - **Errors.** Beside the field, plain words, value kept, focus moved to the first problem. See `form-optimization`.
 - **Image weight.** Serve a size close to the displayed size, set width and height, and delay images below the first screen. Do not delay the main image on the first screen, because that slows the very thing visitors wait for.
 
+- **Interruptions.** Write the order down, legal notice, then nothing until the visitor has read a screen or two, then one offer at most. Set the memory so a closed item stays closed. Retest in a private window and again on a second page.
+- **Contradicting facts.** Put one table in front of the owner, fact, every version, every place. After the answer, change all places in one sitting, footer, structured data and map listing included, then search the site for the old value.
+- **Vague section headings.** Take the strongest sentence of the section, shorten it and make it the heading. Then check that the headings alone tell the whole case.
+- **Thank you message.** Three lines. It worked. Who does what by when. What to do if it is urgent. Send one agreed test and time the reply.
+
 ## Medium (days)
 - **Section order.** List the visitor's questions, label each section with the one it answers, cut the unlabelled ones, and reorder. See `landing-page-optimization`.
 - **Two promises on one page.** Split into two pages, one per promise, sharing the lower sections.
@@ -32,6 +37,35 @@ Ordered from quickest to largest. Each method says what to change, then how to k
 3. Ship the related fixes together and note the date. You learn whether the set worked, not which part.
 4. Compare the same weekdays, and last year's same weeks when the trade is seasonal.
 5. Use `ab-test-analysis`, which has a before and after script, and call the result a guide and not proof.
+
+## Techniques that find what the eye misses
+Paste these in the browser console on the open page. They only read the page. Look at every item they list before reporting it.
+
+What makes the page scroll sideways
+```js
+[...document.querySelectorAll('body *')].filter(e => e.getBoundingClientRect().right > document.documentElement.clientWidth + 1).map(e => e.tagName + '.' + e.className).slice(0, 20)
+```
+
+Links and buttons smaller than 24 px in either direction
+```js
+[...document.querySelectorAll('a,button,input,select,[role=button]')].map(e => [e, e.getBoundingClientRect()]).filter(([e, r]) => r.width > 0 && (r.width < 24 || r.height < 24)).map(([e, r]) => (e.innerText || e.name || e.tagName).trim().slice(0, 40) + ' ' + Math.round(r.width) + 'x' + Math.round(r.height))
+```
+
+Everything pinned over the page, such as bars, chat and notices
+```js
+[...document.querySelectorAll('body *')].filter(e => ['fixed', 'sticky'].includes(getComputedStyle(e).position) && e.offsetHeight > 0).map(e => e.tagName + '#' + e.id + '.' + e.className + ' ' + e.offsetHeight + 'px')
+```
+
+Text that is on the page and hidden from view
+```js
+[...document.querySelectorAll('p,li,td,h2,h3,h4')].filter(e => e.textContent.trim() && (!e.offsetParent || e.closest('details:not([open])'))).map(e => e.textContent.trim().slice(0, 100))
+```
+
+- The small target list includes links inside sentences, which WCAG 2.2 excuses. Report only the ones that stand alone.
+- The hidden text list also returns text inside pinned blocks. It is a reading list, not a fault list.
+- Chat and forms from outside tools often sit in a frame, which these lines cannot see into. Check those by hand.
+- To see the page as a slow phone does, open the browser's developer tools, choose a phone in the device bar and a slow network in the network panel, turn the cache off and reload.
+- To test refusing cookies, use a new private window each time, because the choice is remembered.
 
 ## Quirks that spoil audits
 - **You are not a new visitor.** A logged in or returning browser hides popups, prices and cookie notices. Use a private window, and a second one for the return visit.
