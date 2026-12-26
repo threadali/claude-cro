@@ -2,7 +2,7 @@
 name: popup-optimization
 description: Plan popups, slide ins, sticky bars and exit intent offers that collect emails or sales without annoying visitors, with the trigger, timing, audience, offer, wording, close and frequency rules for each, and the numbers that show whether it helps or hurts. Use when asked about popups, exit intent popups, email capture or newsletter popups, discount popups, sticky bars or announcement banners, slide ins, lead capture overlays, popup timing, popup conversion rate, or whether popups hurt SEO and user experience.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Popup optimization
@@ -11,67 +11,170 @@ A popup interrupts. It earns that interruption only when the offer is worth more
 
 **Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
-## Before you start (restate in four lines)
-1. The goal. Email sign ups, a first purchase, a saved cart, a booked call, an announcement.
-2. The offer and what it costs the business.
-3. The pages, the traffic sources and the share of phone visitors.
-4. What already interrupts the visitor. Cookie notice, chat bubble, other popups, app banners.
+**File in this skill.** [references/setup-guide.md](references/setup-guide.md) holds the build checks, wording for each goal, the message after sign up, how to run a held back group, and tool quirks. Open it at steps 5 to 7.
 
-## The method
-1. **Ask whether it should be a popup at all.** A form in the page, a sticky bar or a line in the checkout often does the job with no interruption. Use the table to choose.
-2. **Pick the audience.** New or returning, from which source, on which pages. Never show a sign up offer to someone already on the list or a first order discount to a past buyer.
-3. **Pick the trigger** that matches intent, not the clock alone.
-4. **Write it.** One offer, one headline with the benefit, one field, one button that names the result, and a plain way to say no.
-5. **Set the limits.** How often, how it closes, what happens after a no.
-6. **Check it on a phone** with the cookie notice and chat bubble also showing.
-7. **Decide the measures** and the stop rule before launch.
+## Ground rules
+- **Done without asking.** Looking at the live site in new and returning windows, reading popup reports, writing the plan and wording.
+- **Asked first.** Switching anything on or off, setting a discount, sending emails, using a real address in a live form.
+- **Never done.**
+  - Showing it on arrival, or over checkout, payment, sign in or legal text.
+  - Shaming the no, hiding the close, or making the cross open the offer.
+  - A deadline that restarts, or a code that does not work.
+  - Adding people to a list they did not choose.
+  - Judging by the number of emails alone.
+  - Promising a sign up rate.
 
-## Choose the format
-| Format | Fits | Watch out for |
+## Where facts come from
+1. What a new, a returning and a signed up visitor really see.
+2. Orders and revenue for people shown it and people not shown it.
+3. The email tool. Sign ups, opens, orders, unsubscribes, complaints.
+4. The popup tool's own report. It often credits itself with orders that would have come anyway.
+5. Opinion.
+
+When the popup tool claims more revenue than the shop's comparison shows, use the comparison and explain the difference.
+
+## Step 1. Restate the job and pick the case
+Restate in four lines. The goal, the offer and what it costs, the pages, sources and phone share, and everything that already interrupts (cookie notice, chat, app banner, other popups).
+
+| Case | Best first try | Avoid |
 |---|---|---|
-| Centre popup | One strong offer to a chosen audience | Covers the content. Never on arrival |
-| Slide in at a corner | A soft offer while reading | Hiding the chat bubble or the buy button on phones |
-| Sticky bar | Announcements, delivery thresholds, a deadline that is real | Taking too much of a phone screen |
-| Exit intent | A last offer or a question to someone leaving | Works on mouse movement, so mostly desktop. On phones use scroll back or idle time and expect less |
-| In page block | Sign up offers inside articles and guides | Being missed. Place it where a reader finishes a thought |
-| Click to open | Detail on demand, such as a size guide or a quote form | Nothing. The visitor asked for it |
+| Shop, first order | Offer after interest is shown, on product and category pages | Discount to everyone, including those who buy without it |
+| Shop, cart value | A message in the cart on the free delivery level | A popup |
+| Blog or guide | A block in the page that offers the next useful thing | A full screen at the first scroll |
+| B2B or service | Slide in on pricing or service pages with a real person | "Subscribe to our newsletter" |
+| Leaving a cart | One question or a reminder of delivery and returns | A bigger discount each time |
+| Announcement | A thin bar | A popup |
+| Event with a true end | Bar with the date | A clock for each visitor |
+| Feedback | One question at the point of leaving | A survey over the content |
 
-## Triggers
-| Trigger | Starting point |
+**Ask only when the answer changes the work.** Default in brackets.
+- What can the offer cost per new customer? (No discount until known. Use help, early access or delivery.)
+- Which countries? (Ask for clear consent everywhere.)
+- Can a share of visitors be left out for comparison? (Yes, 20 percent.)
+
+## Step 2. See what happens today
+Open the site in a private window on a phone and a desktop, then come back in the same window, then after signing up if allowed. For each interruption record
+`What | Page | When | Covers how much | How to close | Comes back after a no`
+
+**Places a quick pass misses.** The second page of the visit, the return next day, visitors who come from the email itself, a popup under the cookie notice, the chat bubble on top of the close button, the phone with the keyboard open, the sideways phone, and an old campaign still running in a second tool.
+
+More than one interruption in a visit is a finding, whatever each one does.
+
+## Step 3. Decide whether it should be a popup
+Stop at the first match.
+
+| Condition | Choose |
 |---|---|
-| Scroll depth | About half of the page on articles |
-| Time on page | Long enough to have read something, often 20 to 40 seconds |
-| Pages viewed | From the second or third page of a visit |
-| Exit intent | Once per visit |
-| Cart value or cart idle | A delivery threshold message or a reminder |
-| Click | At once |
+| The message is needed to finish the task | Put it in the page |
+| Everyone should know it and nothing is asked | Sticky bar |
+| The visitor asked for it | Open on click |
+| It continues what they are reading | Block in the page |
+| It is useful, but not worth stopping for | Slide in at a corner |
+| A strong offer for a chosen group, once | Centre popup, never on arrival |
+| Last chance to help or ask | On leaving |
 
-These are starting points to test, not rules.
+## Step 4. Set the rules
+**Who.** New or returning, source, pages, cart. Leave out subscribers, recent buyers (for first order offers), people who said no lately, people who came from your email, and staff.
 
-## Rules that matter
-- Never on arrival, and never before the cookie notice is dealt with.
-- The close button is visible, large enough for a thumb and works at once. Clicking outside or pressing escape also closes it.
-- The no option is plain ("No thanks"). Never make the visitor click a line that shames them.
-- After a no, wait. A common limit is not showing the same offer again for 30 days. After a yes, never show it again.
-- One interruption per visit. Popups do not stack on each other or on the chat window.
-- Not on checkout, payment, login or legal pages.
-- Large popups that cover the content on phones can hurt how the page is treated in search. Banners that take a small part of the screen and notices needed by law are fine.
-- Discount codes offered must work, and a deadline must be real.
-- Marketing consent follows the law of the visitor's country. Say what they will receive and how often.
-- Keyboard and screen reader users must be able to reach, read and close it.
+**When.** Starting points to test.
 
-## What to measure
-Views, sign up or click rate, and then the cost. Compare visitors who saw the popup with a held back group that did not, on bounce, pages per visit, purchases and revenue per visitor. For email offers, also count how many new contacts open, buy or unsubscribe in the first month. A popup that collects many emails and lowers sales is a loss. Decide before launch what result switches it off.
+| Trigger | Start with | Suits |
+|---|---|---|
+| Scroll | About half of the page | Articles |
+| Time on page | 20 to 40 seconds of real activity | Product and service pages |
+| Pages seen | From the second or third | Shops, comparison |
+| Leaving | Once a visit. On phones it is a guess from scrolling up or going idle, so expect less | Carts, pricing |
+| Cart | On adding, or on reaching a level | Delivery threshold |
+| Click | At once | Guides, quotes, sizes |
 
-## Output format
-1. Whether a popup is the right tool here, and the format chosen with the reason.
-2. The plan table. Audience, pages, trigger, offer, limits, phone behaviour.
-3. Two or three wording options, each with headline, one line, field, button and decline text.
-4. The measurement plan with the held back group and the stop rule.
-5. Risks and what was not checked.
+**How often.** One interruption a visit. After a no, about 30 days. After a yes, never again. After three no's, stop.
 
-## Related skills
-`dark-pattern-check` (decline wording, deadlines and consent), `ab-test-design` (the held back group), `checkout-optimization`, `conversion-research`.
+**Where not.** Checkout, payment, sign in, account, legal, support, order status.
+
+**Phones.** Prefer a bar or a small sheet from the bottom that leaves the content in view. Google Search has counted large popups that cover content on phones as a negative since January 2017. Notices needed by law, sign in walls and banners of a sensible size are not the target.
+
+## Step 5. Write it
+- **One offer** that is worth something to this person on this page.
+- **Headline.** The benefit. "10% off your first order", "Get the size chart by email".
+- **Line.** What they will receive and how often.
+- **Fields.** Email only. A second question comes after, and is optional.
+- **Button.** Names the result. "Send my code".
+- **No.** "No thanks", as easy to read as the yes.
+- **Consent.** Separate and unticked where needed, with a link to privacy.
+- **After.** Show the code at once as well as by email, and apply it when possible.
+
+Give two or three versions with different offers or angles, not three shades of one.
+
+**Before giving a discount,** compare. A regular buyer who would have paid full price costs you the discount and brings nothing new. Offers without a discount include early access, a guide, a sample, free delivery at a level, and back in stock notices.
+
+## Step 6. Score the plan or the live popup
+| Part | Points | Full marks when |
+|---|---|---|
+| Right tool | 15 | The table in step 3 leads to it |
+| Audience and timing | 20 | A chosen group, a trigger that shows interest, exclusions set |
+| Offer and wording | 15 | Useful, one idea, clear about what follows |
+| Easy no | 15 | Visible close from the start, plain no, remembered |
+| Phone and access | 15 | Content still in view, thumb sized close, works by keyboard and screen reader |
+| Not in the way | 10 | One a visit, never on the pages listed |
+| Measured by value | 10 | Held back group and stop rule in place |
+
+Half marks when partly there. 80 and above, run and test. 60 to 79, fix first. Below 60, switch off and rebuild. Showing on arrival, on checkout, shaming, or a hidden close caps the score at 39.
+
+## Step 7. Measure cost as well as gain
+Keep a random share of eligible visitors who never see it, normally 10 to 20 percent. Compare everyone *eligible* in both groups, not only those who signed up.
+
+| Measure | Question |
+|---|---|
+| Orders and revenue per visitor | Does it earn anything? This decides |
+| Discount given | What did it cost? |
+| Bounce and pages per visit | Did it push people away? |
+| Sign ups that open or buy in 30 days | Are they real? |
+| Unsubscribes and spam complaints | Did we promise something else? |
+
+Read the difference with `ab-test-analysis`, giving the planned share in `--split`.
+
+| Result | Do |
+|---|---|
+| Revenue per visitor up after the discount | Keep, test the offer next |
+| Many emails, revenue level | Keep only if the new contacts buy later. Set a date to check |
+| Many emails, revenue down | Switch off |
+| No clear difference | Try a quieter form with the same offer |
+
+Write the stop rule before launch. "Off at once if revenue per visitor is clearly lower after two full weeks, or complaints rise above [level]."
+
+## Step 8. Check before handing over
+- The plan names audience, exclusions, pages, trigger, limits and phone behaviour, with no blanks.
+- Two or three versions are written in full, including the no and the message after.
+- The offer works, the code applies, and the deadline if any is real.
+- Held back share and stop rule are set.
+- Older campaigns that would clash are listed for switching off.
+
+After it goes live, walk it as new, returning, subscribed and phone visitor, by keyboard, and with the cookie notice open. Check the next day that a no was remembered.
+
+## Output
+Written parts are short bullets. Findings, plan and measures are tables.
+1. **Verdict** in three sentences. Popup or not, and why.
+2. **What happens now**, from step 2.
+3. **Plan.** `Audience | Left out | Pages | Trigger | Format | Offer | Limits | Phone`
+4. **Versions**, two or three. Headline, line, field, button, no, after.
+5. **Score**, now and planned.
+6. **Measuring.** Held back share, main number, guardrails, how long, stop rule.
+7. **Action list.** `Priority | Change | Who | Effort`
+8. **Still open**, with consent questions for each country.
+
+## Illustration
+**Booking.com, long known for lines such as rooms left and people looking.** A teaching example, not a check of its present site.
+- **The idea to keep.** A message shown at the moment it helps the decision.
+- **The risk.** Several messages at once, or counts that are not plain about what they count. European consumer authorities have pressed travel sites on exactly this.
+- **For a small hotel.** One bar on the room page. "2 rooms left for your dates", taken from the live booking system, and nothing when there are plenty.
+
+## Hand-offs
+| When | Run next | Give it |
+|---|---|---|
+| Deadlines, consent or wording of the no | `dark-pattern-check` | All text and triggers |
+| Setting up the held back group | `ab-test-design` | Eligible visitors a day, revenue per visitor |
+| Cart leavers | `checkout-optimization` | Where they leave |
+| Nobody knows why they leave | `conversion-research` | Use the popup for one open question |
 
 ## Limits
-Say whether you saw the live site, which other interruptions were present, that consent rules differ by country and were not checked against the law, and that timing values are starting points.
+Say whether you saw the live site and as which kind of visitor, what else interrupted, that consent rules differ by country and were not checked in law, and that timings are starting points.
