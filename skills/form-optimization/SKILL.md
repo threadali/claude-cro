@@ -13,6 +13,8 @@ A form is the last few seconds before a lead exists. This skill goes through it 
 
 **Files in this skill**
 - [references/field-guide.md](references/field-guide.md) holds the decision and exact settings for each common field, error wording, and build quirks. Open it at steps 3 and 5.
+- [references/form-checks.md](references/form-checks.md) holds every check with its fault and fix, in ten groups, with a block for each kind of form. Run it at step 5 and use it to score.
+- [references/build-and-fix.md](references/build-and-fix.md) holds the method and code for each fix, smallest first, and how to settle a field with sales. Open it when writing the action list.
 - `scripts/form_fields.py` lists every field in a saved page with its missing label, type, autofill and keyboard settings.
 
 ## Ground rules
@@ -107,7 +109,7 @@ Send poor fit answers to something useful, such as a price page or a guide, and 
 python scripts/form_fields.py saved-page.html
 ```
 
-Then test by hand, because the script cannot see wording or layout. On a phone and a desktop
+Then test by hand, because the script cannot see wording or layout. These are the ones that lose most people. The full list, with the fault and the fix for each, is in [references/form-checks.md](references/form-checks.md). Go through all of it on a phone, then repeat groups 3, 5 and 7 on a desktop.
 - **Labels.** Above the field, always visible. Fault when the hint text is the label.
 - **Layout.** One column. Only short linked fields share a row (expiry and code).
 - **Keyboards and autofill.** The right keyboard opens, and the phone fills name, email, phone and address in one press.
@@ -157,6 +159,7 @@ Half marks for a part that works with effort. 80 and above, tune by testing. 60 
 ## Step 9. Check before handing over
 - Each field has a decision and a reason. None says "review".
 - The new form is written in full, with labels, help, errors and button.
+- Every fault from the form checks has a fix or stands under still open. Lines that need a real send are marked not checked.
 - The trade between volume and quality is stated.
 - Anything needed by law or safety is still there.
 - The lead system still receives every field it requires. Cutting a field that it requires makes sends fail in silence.
@@ -171,7 +174,7 @@ Written parts are short bullets. Fields, mechanics and actions are tables.
 4. **The new form, written out.** Label, help text, type and autofill, error wording, button.
 5. **After sending.** Thank you text and confirmation email.
 6. **Score**, now and proposed.
-7. **Action list.** `Priority | Fix | Who | Effort | What it should affect`
+7. **Action list**, smallest first, using the methods in the build file. `Priority | Fix | Who | Effort | What it should affect`
 8. **Tracking and comparison.** Events, and what to compare for how long.
 9. **Still open.**
 
