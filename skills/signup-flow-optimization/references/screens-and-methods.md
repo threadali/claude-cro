@@ -18,7 +18,7 @@
 | Moment | Text |
 |---|---|
 | Heading | "Create your account. Free for 14 days, no card" |
-| Password help | "At least 12 characters. A short sentence works well" |
+| Password help | "At least 15 characters. A short sentence works well" |
 | Known email | "You already have an account with this email. Sign in, or reset your password" |
 | Leaked password | "This password has appeared in a leak elsewhere. Choose another" |
 | Email sent | "We sent a code to ana@example.com. It works for 10 minutes. Change email / Send again" |
