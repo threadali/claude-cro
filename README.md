@@ -51,6 +51,8 @@ flowchart LR
   D --> A
 ```
 
+Every skill spells out the exact checks, what counts as a fault and how to fix it. Each one also carries a scoring sheet or rating, decision tables for the hard calls, a list of the places a quick look misses and a final check before you get the answer. Longer detail sits in a references folder that Claude opens only when it needs it.
+
 ### CRO audit and conversion research skills
 
 | Skill | Ask it to |
@@ -86,9 +88,29 @@ flowchart LR
 | `ab-test-design` | Write the hypothesis, pick the metric and work out sample size and run time before launch |
 | `ab-test-analysis` | Check the test was valid, read the lift and decide ship, drop or run again |
 
-## A/B test sample size and significance calculators
+## Scripts that count, so the advice rests on facts
 
-Two small scripts ship inside the testing skills. They use the Python standard library only, so there is nothing to install. Claude runs them for you, or you can run them yourself.
+Thirteen small scripts ship inside the skills. They use the Python standard library only, so there is nothing to install, and none of them goes online. Claude runs them for you, or you can run them yourself.
+
+| Script | What it tells you |
+|---|---|
+| `cro-audit/scripts/page_facts.py` | Links, buttons, form fields, dead links and suspect phrases in a saved page |
+| `conversion-research/scripts/funnel_loss.py` | Where a funnel loses people and which group loses more |
+| `experiment-roadmap/scripts/score_backlog.py` | Which ideas come first and which tests your traffic can carry this quarter |
+| `landing-page-optimization/scripts/message_match.py` | Which words, numbers and prices of an ad are missing from the page |
+| `trust-signals/scripts/claim_finder.py` | Every sentence on a page that needs proof |
+| `pricing-page-optimization/scripts/plan_diff.py` | What really differs between plans and what each one bills |
+| `form-optimization/scripts/form_fields.py` | Missing labels, wrong keyboards and lost autofill, field by field |
+| `dark-pattern-check/scripts/pressure_finder.py` | Timers, stock lines, late fees and ticked boxes worth checking |
+| `ab-test-design/scripts/sample_size.py` | Visitors and weeks a test needs |
+| `ab-test-design/scripts/detectable_lift.py` | The smallest lift you can detect in the weeks you have |
+| `ab-test-analysis/scripts/ab_significance.py` | Lift, interval, p value and the traffic split check |
+| `ab-test-analysis/scripts/money_test.py` | Whether revenue per visitor really moved |
+| `ab-test-analysis/scripts/before_after.py` | Whether a change stands out from normal weekly swings |
+
+### A/B test sample size and significance calculators
+
+The two you will use most look like this.
 
 ```
 $ python skills/ab-test-design/scripts/sample_size.py --baseline 0.03 --mde 0.20 --daily-visitors 1500
@@ -170,7 +192,7 @@ Yes. The skills work from the page, the flow and your numbers, not from a platfo
 
 ### Do I need a paid CRO or A/B testing tool?
 
-No. The audits work from live pages and the numbers you paste. If you have analytics, recordings or a testing tool, the skills use what you share. The two calculators run on plain Python.
+No. The audits work from live pages and the numbers you paste. If you have analytics, recordings or a testing tool, the skills use what you share. The scripts run on plain Python.
 
 ### Does it work outside Claude Code?
 
