@@ -2,7 +2,7 @@
 name: trust-signals
 description: Add the proof that makes a visitor believe a page, with an inventory of every claim and what backs it, the right kind of proof for each doubt, where to place testimonials, reviews, case numbers, guarantees and payment or security marks, and a check that every piece is real. Use when asked about trust signals, social proof, testimonials, customer reviews on a page, trust badges, guarantees, why visitors do not trust a site, how a new brand can look credible, or how to build trust on a landing page, product page or checkout.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Trust signals
@@ -11,57 +11,163 @@ Visitors arrive with doubts. Each doubt needs its own kind of proof, placed at t
 
 **Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
-## Before you start (restate in four lines)
-1. The page and the action it asks for.
-2. What the visitor risks by acting. Money, time, personal data, looking foolish at work.
-3. The proof the business really has. Reviews and where they live, results with numbers, customer names with permission, awards, certificates, years trading.
-4. How well known the brand is to the people arriving.
+**Files in this skill**
+- [references/proof-guide.md](references/proof-guide.md) holds the standard for each kind of proof, how to collect it with ready questions and messages, and proof for a business with none. Open it at steps 4 and 6.
+- `scripts/claim_finder.py` lists the sentences in a saved page that make a claim.
 
-## The method
-1. **List the claims.** Go down the page and write every claim it makes. "Fast", "trusted by thousands", "the best", "secure".
-2. **Mark each claim** as backed on the page, backed elsewhere, or not backed. Not backed claims are either proved or removed.
-3. **List the doubts** a visitor has at each step, using the table below.
-4. **Match proof to doubt** from what the business really has.
-5. **Place each piece** next to the claim or the ask it supports. Proof for the price goes beside the price. Proof for payment safety goes beside the card fields.
-6. **Check every piece is real**, current and allowed. Get written permission for names, photos and logos.
-7. **Plan how to collect what is missing.**
+## Ground rules
+- **Done without asking.** Reading the page and public profiles, listing claims, drafting requests to customers.
+- **Asked first.** Contacting customers, publishing a name, photo or logo, offering a reward for reviews, removing a claim the owner cares about.
+- **Never done.**
+  - Writing, buying, swapping or improving a review. Shortening is allowed only when the meaning stays, with the full text linked.
+  - Hiding or filtering out low ratings, or asking only happy customers for public reviews.
+  - Showing a badge, certificate, logo or press name the business cannot prove.
+  - Using a stock photo or generated face as a customer or team member.
+  - Turning 46 orders into "thousands".
 
-## Match the proof to the doubt
-| The doubt | Proof that answers it | Where it goes |
+## Where facts come from
+1. The place the proof lives. Review profile, register, certificate body, signed case.
+2. The business's own records, such as order counts, with the date.
+3. Written permission from the customer.
+4. The page's current text, which is the thing being checked and never the proof.
+
+Open each one yourself and note the date. When the page says 4.9 and the profile says 4.6, quote both and use the live one. When the business gives two different customer counts, ask which system it came from and use neither until then.
+
+## Step 1. Restate the job and pick the case
+Restate in four lines. The page and its ask, what the visitor risks (money, time, data, looking foolish at work), the proof that really exists, and how well known the brand is to these visitors.
+
+| Case | Main fear | Strongest proof |
 |---|---|---|
-| Does it work | Results with numbers, case stories, before and after, a demo | Beside the main claim and in a proof section |
-| Do people like me use it | Testimonials from the same kind of customer, with name, role and photo | Near the offer for that kind of customer |
-| Is this a real business | Address, phone, named team, years trading, registration details | Footer, contact and about pages, checkout |
-| What do others say when you are not choosing the quotes | Review scores from an outside site with the count and a link | First screen or beside the button |
-| Is my payment safe | The payment methods accepted, a short security line | Beside the card fields and nowhere else |
-| What if it goes wrong | Guarantee, returns, cancellation terms, support hours | Beside the price and the button |
-| Do you know what you are doing | Qualifications, certificates, published work, press mentions | About section and beside expert claims |
+| New online shop | It is a scam, or returns are a pain | Returns terms, real contact, real photos, payment by known methods |
+| Local trade | Bad work, surprise bill, no show | Reviews from the area, licence, insurance, named people, price before work |
+| B2B software | Failed roll out, blame | Case with a similar company, security papers, named contact, trial |
+| Professional or health service | Wrong advice | Checkable qualifications, register link, plain process |
+| Coach, course, agency | Big promise, little result | Dated work, honest range of results, a sample, clear refund terms |
+| High price item | Regret | Long trial, guarantee, detailed reviews, chance to see it |
+| Charity | Where the money goes | Registration, accounts, named projects |
+| Marketplace | The other person | Verification, protection terms, two way reviews |
 
-## What makes a testimonial work
-- It names the result. "Bookings went from 12 to 31 a month" beats "great service".
-- It names the doubt the customer had before buying.
-- It carries a full name, a role or town, and a photo when the customer agrees.
-- It comes from the kind of customer the page is aimed at.
-- To collect one, ask right after a good result. Ask what nearly stopped them, what changed, and what they would say to someone unsure.
+**Ask only when the answer changes the work.** Default in brackets.
+- Which proof can you show me? (Use only what is public.)
+- Do you have written permission for these names and logos? (No, so mark each "permission needed".)
 
-## Rules that matter
-- Never invent, buy, swap or edit the meaning of a review. Never hide the bad ones. A score with a few low ratings is more believable than a perfect one.
-- Say when a review was rewarded with a discount or a gift.
-- A star rating always shows how many reviews it rests on and where they are.
-- Use only the badges, logos and certificates the business actually holds. A security seal with nothing behind it is a false claim.
-- Specific beats glowing. One named result does more than ten adjectives.
-- A carousel at the bottom of the page is where proof goes to be ignored. Put proof where the doubt is.
-- A new business with no reviews still has proof. A clear guarantee, the founder's name and face, an open description of the process, test results, and the first customers named with permission.
+## Step 2. List every claim
+```
+python scripts/claim_finder.py saved-page.html
+```
+Read each sentence in place, then add what the script cannot see.
 
-## Output format
-1. The claim table. Claim, where it appears, backed or not, action.
-2. The doubt table for this page with the proof chosen for each and its placement.
-3. Rewritten proof blocks using the real material supplied. Anything not supplied is a placeholder marked "needs real proof".
-4. The collection plan. Who to ask, when, and the questions.
-5. Items that need permission or a check before they go live.
+**Places a quick pass misses.** Badges and seals, text inside pictures and video, customer logos, "as seen in" strips, star icons with no source, counters, the page title and description, the footer, button side notes, alt text, structured data ratings, and the checkout.
 
-## Related skills
-`landing-page-optimization`, `checkout-optimization`, `product-page-optimization`, `dark-pattern-check` (review rules and honest urgency), `value-proposition`.
+Mark each claim.
+
+| Status | Condition | Action |
+|---|---|---|
+| **Backed here** | Proof sits in the same screen and opens | Keep |
+| **Backed elsewhere** | Proof exists on another page or profile | Bring it beside the claim |
+| **Backed but old** | Over about a year old, or numbers have moved | Update and date it |
+| **Can be made true** | Too big for the facts | Shrink to what is true |
+| **Not backed** | Nobody can show it | Remove, or collect proof first |
+| **Regulated** | Health, money, safety, environment, comparison with a named rival | Hold until proof and advice are in hand |
+
+**Making a claim true.**
+
+| Said | Known | Say |
+|---|---|---|
+| "Trusted by thousands" | 46 orders | "46 orders since March" or cut it |
+| "The best sleep of your life" | 100 night trial | "Try it for 100 nights. Send it back free" |
+| "Fast delivery" | Dispatch log | "Sent the same day when you order by 2 pm" |
+| "Secure checkout" | Known payment provider | "Paid through [provider]. We never see your card number" |
+
+The right column is written only from facts the business confirmed.
+
+## Step 3. List the doubts in order
+Take them from reviews, support, sales calls and the word bank of `conversion-research`. With none, use the table and mark it "assumed".
+
+| Doubt | Proof that answers it | Where it goes |
+|---|---|---|
+| Is this a real business | Address, phone, named team, registration | Footer, contact, checkout |
+| Does it work | Result with start, end and time. Demo. Test | Beside the main claim |
+| For someone like me | Customer of the same kind, with role and place | Near the offer for that group |
+| What do others say when you are not choosing | Outside score with count and link | First screen or by the button |
+| Do you know what you are doing | Qualification with register, published work | Beside expert claims |
+| Is my payment safe | Known methods, one true line | Beside the card fields only |
+| Is my data safe | What is kept, why, who sees it | Beside the form |
+| What if it goes wrong | Guarantee, returns, cancel, hours of support | Beside price and button |
+| Will you still be here | Years trading, steady updates, named owner | About, B2B pages |
+
+## Step 4. Choose and place the proof
+- One piece for each doubt, the strongest first. Three good pieces beat thirty.
+- Put it in the same screen as the claim or ask. A carousel at the bottom answers nobody.
+- Choose a customer near to the visitor over a famous one far from them.
+- Check it against the standard for its kind in [references/proof-guide.md](references/proof-guide.md).
+- On a phone, make sure the proof shows before or with the button.
+- Do not add payment badges to a page that takes no payment. It raises the thought of risk with nothing to settle it.
+
+When proof is mixed, choose this way.
+
+| Situation | Do |
+|---|---|
+| Few reviews, one poor | Show all with the count. Reply to the poor one with what changed |
+| Score lower than rivals | Lead with the guarantee and detailed reviews. Link the score, do not hide it |
+| Great result, customer wants no name | "A dental clinic in Leeds", with proof on file, and say the name is withheld |
+| Reviews only for another product | Say so, or do not use |
+| A review with a reward | Keep it and label it |
+| Large logo, tiny project | Say what was done for them |
+
+## Step 5. Score the page
+| Part | Points | Full marks when |
+|---|---|---|
+| Claims backed | 30 | Every claim is "backed here", or removed |
+| Doubts answered | 25 | The top five doubts each have matching proof |
+| Placement | 15 | Proof is in the same screen as claim or ask, on a phone too |
+| Quality of proof | 15 | Names, numbers, dates and sources that open |
+| Real business | 10 | People, address or area, phone and terms are easy to find |
+| Freshness | 5 | Dated within about a year |
+
+Give the claims share as claims backed divided by claims made. 80 and above is sound. 60 to 79 needs placement and gaps fixed. Below 60, collect proof before buying more traffic. Any invented, bought or filtered proof, or a badge not held, caps the score at 29 until it is gone.
+
+## Step 6. Plan how to collect what is missing
+For each gap give who to ask, when, how, and the words. The reference has the messages.
+- Ask every customer in the same way, not only happy ones, at the moment they have used the thing.
+- Send them to a profile you do not control as well as to your own page.
+- Ask for a detail, not for praise.
+- Get written permission that covers name, photo, company and places of use, and a way to withdraw.
+- Set a number that suits sales, such as one case story a quarter, and an owner.
+
+## Step 7. Check before handing over
+- Every claim has a status, and none is left "not backed" on the new page.
+- Every proof item was opened on a stated date, or is marked "supplied, not checked".
+- Placeholders read "needs real proof" and are listed.
+- Permissions are listed as held or needed.
+- Star ratings in structured data match visible, real reviews of that item.
+
+After it goes live, open each link, compare score and count with the profile, and set a date to refresh them.
+
+## Output
+Written parts are short bullets. Claims, doubts and collection are tables.
+1. **Verdict** in three sentences, with claims backed out of claims made.
+2. **Claim table.** `# | Claim, quoted | Where | Status | Proof | Action`
+3. **Doubt table.** `Doubt | Evidence it exists | Proof chosen | Where | Real or needed`
+4. **Rewritten blocks**, with placeholders where proof is missing.
+5. **Score sheet.**
+6. **Collection plan.** `Gap | Who to ask | When | Message | Owner`
+7. **Before going live.** Permissions, checks, regulated claims for advice.
+8. **Still open.**
+
+## Illustration
+**Zappos, widely known for free returns within a year.**
+- **The doubt.** "Shoes bought online may not fit."
+- **Why this proof fits.** It takes the risk away from the shopper, which no testimonial can do. It answers the exact fear at the moment of choosing a size.
+- **For a small shop.** The same shape at a size it can afford, such as 60 days with a printed label in the box, stated beside the size picker. It must be honoured, or the reviews will soon say otherwise.
+
+## Hand-offs
+| When | Run next | Give it |
+|---|---|---|
+| Fake or filtered proof was found | `dark-pattern-check` | The items and countries |
+| Page order needs work | `landing-page-optimization` | Doubt table |
+| Doubts are guesses | `conversion-research` | The questions to ask |
+| Product reviews need work | `product-page-optimization` | Tags from reviews |
 
 ## Limits
-Say which proof was supplied and which is a placeholder, that reviews and certificates were not verified at their source unless you checked them, and that review and endorsement rules differ by country.
+Say which proof you opened and when, which was only supplied, which is a placeholder, that permissions were not verified, and that review and endorsement rules differ by country.
