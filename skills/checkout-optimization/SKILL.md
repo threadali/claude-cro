@@ -13,6 +13,7 @@ Someone who starts a checkout has shown real intent. This skill walks each step 
 
 **Files in this skill**
 - [references/step-checks.md](references/step-checks.md) holds every check per step with its fault and fix. Open it at step 4.
+- [references/cases-and-fixes.md](references/cases-and-fixes.md) holds extra checks for each kind of store, the method for each fix from smallest to largest, and one leak written up. Open it at steps 4 and 6.
 - [references/platforms-payments-recovery.md](references/platforms-payments-recovery.md) holds what can be changed on Shopify and WooCommerce, payment habits by country, decline handling and the recovery messages. Open it at steps 1, 5 and 7.
 
 ## Ground rules
@@ -83,7 +84,7 @@ Lay out the counts. The script `../conversion-research/scripts/funnel_loss.py` d
 Without counts write `skipped: step counts (not provided)` and rank by nearness to payment.
 
 ## Step 4. Check each step
-Go through [references/step-checks.md](references/step-checks.md). The checks that matter most, by step.
+Go through [references/step-checks.md](references/step-checks.md), then the block for the case in [references/cases-and-fixes.md](references/cases-and-fixes.md). Score a fault from the case block under the step where the shopper meets it. The checks that matter most, by step.
 
 | Step | Must be true | Points |
 |---|---|---|
@@ -120,6 +121,8 @@ Score impact 1 to 5 (orders at stake and nearness to payment) and effort 1 to 5.
 4. Developer or higher plan. Changed steps, custom fields.
 5. Business decisions. Free delivery level, a new payment contract, terms.
 
+The method for each kind of fix, and what to show the owner for a decision, is in [references/cases-and-fixes.md](references/cases-and-fixes.md). Write each leak in the shape shown at the end of that file.
+
 When a hosted checkout cannot be changed, say so and give the nearest fix *before* the checkout, usually showing the fact earlier.
 
 ## Step 7. Plan recovery for those who still leave
@@ -137,6 +140,8 @@ Judge recovery by orders against a held back group that gets no message, because
 - Every leak has a number or a "not provided", a cause with evidence, a fix and an owner.
 - Platform limits are stated beside the fix they affect.
 - Nothing recommended hides a cost or adds pressure.
+- The total was written down at every screen, and any rise is a finding.
+- The case block was run, and lines that could not be checked are named.
 - The cart you filled is empty again.
 
 After changes, run every payment method in test mode on a phone and a desktop, including a decline and a cancelled bank check. Watch failed payments daily for a week, and compare whole weeks.
