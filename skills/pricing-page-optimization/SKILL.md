@@ -146,11 +146,10 @@ Written parts are short bullets. Checks, comparison and actions are tables.
 10. **Still open**, and anything set aside as a pricing question.
 
 ## Illustration
-**A gym with a monthly price and a yearly contract, a situation most people know.** All numbers illustrative.
-- **Card before.** "Only 25 a month."
-- **What is missing.** 12 month minimum, 40 joining fee, 300 owed over the year.
-- **Card after.** "25 a month for 12 months. 40 to join. 340 in the first year. Or 35 a month, stop any time."
-- **Why it can hold up.** People who would have left on finding the contract choose the second line, and fewer who sign feel tricked. Watch sign ups, early cancellations and complaints together.
+**Spotify, whose plan names Individual, Duo, Family and Student are widely known.**
+- **What it shows.** The names answer "which one is mine" before any feature is read. A couple goes to Duo without a comparison table.
+- **What a card still has to say.** Who counts as family, whether people must share an address, what happens after a trial, and the monthly charge in the visitor's currency. Names choose the plan, facts remove the doubt.
+- **Carrying it over.** An invoicing tool with Bronze, Silver and Gold could offer "Solo", "Team" and "Agency". If two plans suit the same person, names cannot help and the plans themselves need a look.
 
 ## Hand-offs
 | When | Run next | Give it |
