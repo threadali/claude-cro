@@ -56,5 +56,5 @@ Do not reveal that an address is registered where that itself is private, such a
 - **Hidden steps with required fields** can block sending without any visible message, because the browser cannot focus them.
 - **Trap fields** must be hidden from screen readers and autofill, or real people get treated as bots. Use an odd name, `tabindex="-1"` and `aria-hidden="true"`.
 - **Frames.** A form from an outside tool sits in its own frame, so page analytics cannot see inside it. Use that tool's own events or messages to the page.
-- **Google Analytics 4** can record form starts and sends by itself with enhanced measurement, and it can also count search boxes and miss forms that send without a page load. Check it against real leads.
+- **Google Analytics 4** can record form starts and sends by itself with enhanced measurement, with the start counted once in a session. Send one test through your own form to see what it counts, and check the total against real leads.
 - **Email delivery.** Send from your own domain with the visitor in the reply to field. Sending "from" the visitor's address often ends in spam.

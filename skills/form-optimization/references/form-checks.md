@@ -37,7 +37,7 @@ Every line is a check, its fault and its fix. Mark each one pass, fault, not che
 ## 4. Typing on a phone (labels, types, autofill, keyboards)
 - **The right keyboard opens** for email, phone and codes. Fault when letters open for a phone number. Fix the type or `inputmode`.
 - **The browser fills it in one press.** Fault when it skips fields or puts the name in the company box. Fix the `autocomplete` values.
-- **Names are not corrected.** Fault when the phone changes a surname. Fix with `autocapitalize="words"` and `spellcheck="false"`.
+- **Names are not corrected.** Fault when the phone changes a surname. Fix with `autocorrect="off"`, `autocapitalize="words"` and `spellcheck="false"`. Older browsers ignore the first, so test on a real phone.
 - **Email is not capitalised.** Fault when the first letter turns large and the check refuses it. Fix with the email type, and accept either case.
 - **Pasting works everywhere.** Paste an email and a code. Fault when it is blocked. Fix by removing the block.
 - **Dates can be typed.** Fault when a birth year takes 40 presses in a calendar. Fix with three boxes.

@@ -13,7 +13,7 @@ Smallest first. Each has the change, then how to know it worked.
 A name, email, phone and code field with everything set.
 ```html
 <label for="name">Full name</label>
-<input id="name" name="name" type="text" autocomplete="name" autocapitalize="words" spellcheck="false" required>
+<input id="name" name="name" type="text" autocomplete="name" autocapitalize="words" autocorrect="off" spellcheck="false" required>
 
 <label for="email">Email</label>
 <p id="email-hint">We send your quote here.</p>

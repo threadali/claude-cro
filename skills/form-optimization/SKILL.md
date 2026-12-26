@@ -179,7 +179,7 @@ Written parts are short bullets. Fields, mechanics and actions are tables.
 9. **Still open.**
 
 ## Illustration
-**Typeform, known for showing one question at a time.**
+**Typeform, which shows one question at a time unless the maker groups them.**
 - **What can be borrowed.** A single easy opening question lowers the feeling of work, and each answer can choose the next question.
 - **What should not be copied blindly.** For a three field contact form, one question per screen adds presses and hides how short the form is. The table in step 6 gives one screen.
 - **Lesson.** The layout follows the number and kind of questions, not the look of a known brand.
