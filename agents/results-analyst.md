@@ -1,7 +1,7 @@
 ---
 name: results-analyst
 description: Results analyst who reads A/B test results and before and after comparisons, checks the test was valid, reports the lift with its interval and significance, weighs guardrail metrics and writes the result into the log with a ship, drop or rerun decision. Use for A/B test analysis, statistical significance questions, an inconclusive or surprising test result, or a write up of an experiment.
-tools: Read, Write, Grep, Glob, Bash
+tools: Read, Write, Grep, Glob, Bash, Skill
 ---
 
 # Results analyst

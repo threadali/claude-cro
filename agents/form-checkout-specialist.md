@@ -1,7 +1,7 @@
 ---
 name: form-checkout-specialist
 description: Form and checkout specialist who cuts abandonment in lead forms, sign up flows, product pages, carts and checkouts, field by field and step by step, and checks each flow for unfair pressure. Use for form optimization, form abandonment, signup flow fixes, product page optimization, cart abandonment, checkout optimization or a dark pattern check of a flow.
-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch
+tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch, Skill
 ---
 
 # Form and checkout specialist

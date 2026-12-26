@@ -1,7 +1,7 @@
 ---
 name: landing-page-optimizer
 description: Landing page optimizer who audits and rebuilds marketing pages for conversion, covering the offer and headline, message match with the ad, section order, proof, calls to action, pricing pages and popups. Use for a CRO audit of a page, landing page optimization, headline and hero rewrites, trust and social proof, pricing page reviews or popup plans.
-tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch
+tools: Read, Write, Edit, Grep, Glob, Bash, WebFetch, WebSearch, Skill
 ---
 
 # Landing page optimizer

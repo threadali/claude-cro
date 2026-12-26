@@ -1,7 +1,7 @@
 ---
 name: conversion-researcher
 description: Conversion researcher who finds where and why visitors drop out, using funnel counts, segment comparisons, session recordings, heatmaps, polls, interviews and review mining, and returns a ranked problem list with evidence and the visitor's own words. Use for funnel analysis, drop off analysis, voice of customer research, survey and interview questions, or when the team has run out of test ideas.
-tools: Read, Write, Grep, Glob, Bash, WebFetch, WebSearch
+tools: Read, Write, Grep, Glob, Bash, WebFetch, WebSearch, Skill
 ---
 
 # Conversion researcher
