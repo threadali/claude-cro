@@ -90,7 +90,7 @@ Every skill spells out the exact checks, what counts as a fault and how to fix i
 
 ## Scripts that count, so the advice rests on facts
 
-Thirteen small scripts ship inside the skills. They use the Python standard library only, so there is nothing to install, and none of them goes online. Claude runs them for you, or you can run them yourself.
+Fourteen small scripts ship inside the skills. They use the Python standard library only, so there is nothing to install, and none of them goes online. Claude runs them for you, or you can run them yourself.
 
 | Script | What it tells you |
 |---|---|
@@ -104,6 +104,7 @@ Thirteen small scripts ship inside the skills. They use the Python standard libr
 | `dark-pattern-check/scripts/pressure_finder.py` | Timers, stock lines, late fees and ticked boxes worth checking |
 | `ab-test-design/scripts/sample_size.py` | Visitors and weeks a test needs |
 | `ab-test-design/scripts/detectable_lift.py` | The smallest lift you can detect in the weeks you have |
+| `ab-test-design/scripts/peeking.py` | How often reading a test early announces a false winner |
 | `ab-test-analysis/scripts/ab_significance.py` | Lift, interval, p value and the traffic split check |
 | `ab-test-analysis/scripts/money_test.py` | Whether revenue per visitor really moved |
 | `ab-test-analysis/scripts/before_after.py` | Whether a change stands out from normal weekly swings |
