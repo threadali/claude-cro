@@ -11,7 +11,9 @@ If a visitor cannot tell what is on offer and why it is the better choice, littl
 
 **Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
-**File in this skill.** [references/workbook.md](references/workbook.md) holds the customer word sheet, the five second test script, headline patterns by angle, a list of empty words with repairs, and worked before and after lines. Open it at steps 2, 4 and 6.
+**Files in this skill**
+- [references/workbook.md](references/workbook.md) holds the customer word sheet, the five second test script, headline patterns by angle, a list of empty words with repairs, and worked before and after lines. Open it at steps 2, 4 and 6.
+- [references/first-screen-checks.md](references/first-screen-checks.md) holds every check on the headline, line below, points, proof, picture, button and the places the words travel to, each with its fault and fix. Open it at steps 3 and 7.
 
 ## Ground rules
 - **Done without asking.** Reading the site, rivals' public pages and public reviews, writing options.
@@ -68,6 +70,8 @@ Run the five second test with five people who do not know the business, using th
 | Why this one? | 3 of 5 repeat a specific reason | No difference, or it is too low |
 | What would you do next? | 4 of 5 name the button | Weak or competing actions |
 
+Then run every line of [references/first-screen-checks.md](references/first-screen-checks.md) on the current screen. The test tells you that people do not understand. The checks tell you which words cause it.
+
 **Places a quick pass misses.** The page title and description in search results, the link preview in chats, the first line of the app store page, the text beside the logo, the picture (which may tell another story), the headline cut off on a phone, and other pages where visitors land first.
 
 ## Step 4. Fill the frame
@@ -122,7 +126,7 @@ Each from a different angle, with a headline, a line below, up to three short po
 | **True and proven** | Every claim has proof on the page | 15 |
 | **Spoken** | You could say it to a friend without blushing | 10 |
 
-Full, half or none for each, with a reason. 80 and above goes forward. 60 to 79 gets one rewrite. Below 60, or none on "clear" or "true and proven", is dropped. Score the current first screen as well, for comparison.
+Run the same checks on each version first, and fix what fails before scoring. Full, half or none for each, with a reason. 80 and above goes forward. 60 to 79 gets one rewrite. Below 60, or none on "clear" or "true and proven", is dropped. Score the current first screen as well, for comparison.
 
 ## Step 8. Say how to choose
 | Situation | Choose by |
@@ -138,6 +142,7 @@ Full, half or none for each, with a reason. 80 and above goes forward. 60 to 79 
 - No claim lacks proof or a "to confirm" mark.
 - The customer phrases used are listed with their source.
 - The options also work as page title and link preview.
+- Every fault found on the current screen is fixed in all three versions, or listed under still open.
 - The current version's strengths, if any, were kept.
 
 After it ships, repeat the five second test and line up ads, page title, app store text and social profiles with the new words.
@@ -145,7 +150,7 @@ After it ships, repeat the five second test and line up ads, page title, app sto
 ## Output
 Written parts are short bullets. Diagnosis, scores and words are tables.
 1. **What the page says now** to a stranger, and what is missing, in three sentences.
-2. **Diagnosis table.** `Question | Answer given | Pass or fault | How known`
+2. **Diagnosis table.** `Question | Answer given | Pass or fault | How known`, followed by the faults from the checks as `Words now | Where | Fault | Fix`
 3. **Word sheet**, the ten most useful phrases.
 4. **Frame**, marked working draft, and the difference scores.
 5. **Three first screens** in full, each with its angle.

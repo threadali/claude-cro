@@ -64,3 +64,28 @@ Bookkeeping software for freelancers. It sends invoices, chases late payers and 
 - **Translating word for word.** The scene that works in one language may be odd in another. Write each from the frame.
 - **Personalised headlines** that fill in a name or city need a good default when the data is missing.
 - **Search.** The page title should carry the category word even when the headline is about a feeling.
+
+## Finding words when there are few customers
+In this order. Stop at 20 phrases.
+1. **The last ten sales emails or chats.** Copy the first message each person sent. People state the need best before anyone answers.
+2. **Reviews of the business,** the middle scores as well as the top. A three star review names both the reason to buy and the doubt.
+3. **Support questions from the first week of use.** They show what people expected.
+4. **Reviews of rivals.** For wishes and complaints only. Never for claims about yourself.
+5. **Public questions** in forums and groups where these buyers talk. Copy the wording and note the place. Do not post while pretending to be a customer.
+6. **Three calls with recent buyers.** Ask "what was going on on the day you started looking?" and then keep quiet.
+
+## Going from a phrase to a headline
+A worked path, with an invented phrase marked as a sample.
+1. **Phrase.** "I spend every Sunday night on invoices." (sample)
+2. **What it holds.** A time, a chore and a feeling.
+3. **What the product does about it.** Sends invoices when a job is marked done.
+4. **Plain statement.** "Invoices go out by themselves when the job is done."
+5. **Turned to the result.** "Get your Sunday nights back."
+6. **Category added below.** "Invoicing for sole traders. Mark the job done and the invoice is sent."
+7. **Checks.** True for all plans? Would a rival say it? Did more than one customer say it? If one person said it, it is a draft.
+
+## Fix order for a weak first screen
+1. **Minutes.** Add the category word to the line below. Name the audience. Rewrite the button. Remove the slider.
+2. **An hour.** Move one proof up. Replace a stock picture with a real one. Match the page title and share text.
+3. **A day.** Collect words, fill the frame, write three versions, ask five people.
+4. **Needs a yes.** A new promise, a named rival, a narrower audience, a changed offer or guarantee.
