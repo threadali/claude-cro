@@ -54,3 +54,28 @@ Fill every figure from the real terms.
 - **Trial end by time zone.** State the date, and end it at the end of that day for the customer.
 - **Analytics split.** A person who confirms on a phone after starting on a desktop looks like two. Join on the account.
 - **Test accounts** left in the data raise sign up and lower first use. Mark them.
+
+## How to make the fixes, smallest first
+**Minutes, in the page or form tool**
+1. **Say the terms beside the button.** Length, card or no card, what happens at the end. Works when a stranger can repeat all three after one look.
+2. **Make a field optional, then watch it.** Check first that the sales tool does not require it, or new accounts will fail to arrive there.
+3. **Rewrite errors and email wording** from the table above.
+
+**Hours, with a developer**
+4. **Send a known email to sign in** with the address filled in. Works when nobody has to type it twice.
+5. **Set the autofill values** so a password manager saves the email and the password together. Works when signing out and in again takes one press.
+6. **Turn the used or expired link into a page** with one button that sends a new one.
+7. **Add events for each step** before any larger change, or nobody will know whether it helped.
+
+**Days**
+8. **Let people in before the email is confirmed.** List every action that reaches another person or costs money. Block only those until the address is confirmed. Remind inside the product with the address shown and a way to correct it. Decide with the owner what happens to accounts that never confirm, and hold them, do not delete them unasked.
+9. **Move questions behind the account.** Create the account after email and password, then ask one question per screen, saving each answer as it is given. Works when closing the window after question one still leaves a usable account.
+10. **Join two accounts of one person.** Ask them to prove control of both, show what each holds, keep both sets of work, and record the join so that it can be undone.
+
+**Needs a yes from the business**
+- Adding or removing the card, the phone number or an outside sign in
+- Any change to password, email or abuse rules, with the person who answers for security
+- Trial length, limits, or what happens to work when a trial ends
+- Deleting old unconfirmed accounts
+
+After each change that touches sign in, open an account made before the change. New accounts nearly always work. Old ones are where it breaks.

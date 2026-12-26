@@ -11,7 +11,9 @@ Sign up is the gap between "I want to try this" and using the product. This skil
 
 **Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
-**File in this skill.** [references/screens-and-methods.md](references/screens-and-methods.md) holds screen by screen checks, wording, sign in options, email checks and quirks. Open it at step 4.
+**Files in this skill**
+- [references/screens-and-methods.md](references/screens-and-methods.md) holds screen by screen settings, wording, the way to make each fix and the quirks. Open it at steps 4 and 6.
+- [references/flow-checks.md](references/flow-checks.md) holds every check with its fault and fix, from the first button to the first messages, with a block for each kind of sign up. Run it after step 2 and use it to score.
 
 ## Ground rules
 - **Done without asking.** Reading the public pages, opening the form, testing errors without completing the send, writing the new flow.
@@ -105,7 +107,7 @@ Ask "can the account exist without this?"
 | Holds money, health or other people's data | Confirm first, and make it quick with a code on the same screen |
 | Heavy abuse today | Confirm first, or a stronger silent check |
 
-Check every remaining screen against the reference file. With a saved copy of the sign up page, the script `../form-optimization/scripts/form_fields.py` lists missing labels, autofill and keyboard faults. If that skill is not installed, write `skipped: field script (form-optimization not installed)` and check by hand.
+Now go through all of [references/flow-checks.md](references/flow-checks.md), on a phone and then a desktop. Checks with a star need a real account. Without one, mark them not checked and leave their part of step 7 "not scored" when they are more than half of it. With a saved copy of the sign up page, the script `../form-optimization/scripts/form_fields.py` lists missing labels, autofill and keyboard faults. If that skill is not installed, write `skipped: field script (form-optimization not installed)` and check by hand.
 
 ## Step 5. Card before the trial or not
 Asking for a card usually gives fewer trials, and a larger share of them pay. Not asking does the reverse. Compare **paying accounts per 100 visitors after the first or second bill**, with refunds and support load beside it.
@@ -144,6 +146,7 @@ Half marks when it works with effort. 80 and above, test refinements. 60 to 79, 
 - Success is defined at first use and payment.
 - Security and legal needs are listed and kept.
 - Each trade is shown for the business to choose.
+- Every fault from the flow checks has a fix or stands under still open, and starred lines that were not run are listed.
 
 After release, run each sign in option through to first use on both devices, check that old accounts still open, and compare whole groups by joining week.
 
@@ -155,7 +158,7 @@ Written parts are short bullets. Flow, checks and actions are tables.
 4. **New flow**, screen by screen. Heading, fields, help, button, errors, next.
 5. **Checks table.** `Check | Found | Pass or fault | Fix`
 6. **Score**, now and proposed.
-7. **Action list.** `Priority | Change | Who | Effort | Metric`
+7. **Action list**, in the order of the fix methods. `Priority | Change | Who | Effort | Metric`
 8. **Measures.** Start, account, first use, paid, by joining week, and for how long.
 9. **Still open.**
 
