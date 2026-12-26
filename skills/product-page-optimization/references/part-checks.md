@@ -94,6 +94,29 @@ Each line gives the check, then the fault, then the fix. Mark each one pass, fau
 - **The nearest alternative** is shown. Fault when the page is a dead end. Fix with two or three.
 - **The page stays** when the item will return. Fault when it is deleted or sent to the homepage. Fix by keeping it, or pointing to the true replacement when it is gone for good.
 
+## Before and behind the page
+These score under the part they affect. A wrong price goes to title and price, a wrong picture to pictures.
+- **The category card agrees with the page.** Compare name, picture, price and rating. Fault when the card shows a variant that is sold out or dearer inside. Fix the lead variant.
+- **The page's structured data agrees with the page.** Read the product block in the source. Fault when price, stock or rating differs, or when a rating is there with no visible reviews. Fix the app or theme that writes it, and check that only one does.
+- **The shopping feed agrees with the page.** Compare title, price, delivery and picture for five products. Fault on any difference. Fix in the product record.
+- **The search result reads like this product.** Fault when title and description are the template's default. Fix with type, key attribute and one buying fact.
+- **Filters and site search find it.** Search it by the word buyers use in reviews. Fault when it does not show. Fix with that word in the title or as a synonym.
+- **Price and button appear before late scripts.** Load on a slow phone setting. Fault when the button waits for a review or chat app. Fix the loading order.
+- **A returning shopper finds it again.** Fault when recently viewed items and saved lists are missing on a store where people compare for days. Fix with a simple list.
+
+## How to walk the variants without missing one
+1. Write the options as a grid, colours down and sizes across.
+2. Choose each pair once on a phone. In each square note price, stock line and whether the picture changed.
+3. Add the dearest, the cheapest and one sold out choice to the cart and compare with the page.
+4. Copy the address after each choice. When it does not change, ads cannot point at a variant.
+5. With more than about 30 pairs, do every colour once, every size once, and each pair that sells most.
+
+## How to read a page's hidden facts
+- View the source and search for `application/ld+json`. The product block lists name, price, currency, stock and rating as machines read them.
+- On Shopify, adding `.js` to the end of a product address usually shows the stored variants with their prices and whether each can be bought. Compare it with the page.
+- Open the largest gallery picture in its own tab. The size of the file and of the picture tell you whether zoom can show detail.
+- To see another country, use the store's own currency or country picker, then repeat the price and delivery checks.
+
 ## Rewriting a description
 1. Write the deciding doubt at the top of a blank page.
 2. First sentence. Who it is for and what it lets them do.
