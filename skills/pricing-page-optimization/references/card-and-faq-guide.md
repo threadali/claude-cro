@@ -2,15 +2,15 @@
 
 ## The card, line by line
 - **Name.** Says who it is for. Fault on Bronze, Pro, Plus with no line to explain. Fix with a customer word.
-- **One line.** The kind of customer and the main result. Fault when it lists features.
-- **Price.** The figure, per what, billed how, tax. Fault when any is in a footnote.
-- **Billed total.** Beside the monthly figure, readable without zoom.
-- **Limits.** Users, volume, projects, storage, and what happens past them. Stop, extra charge or a message.
-- **Differences.** Three to five, in the customer's words. "Chases late invoices for you", not "Automated dunning".
-- **"Everything in Solo, plus"** only when it is fully true.
-- **Button.** "Start free trial", "Buy Team", "Talk to sales". Fault when all say "Get started" and lead to different things.
-- **Line under the button.** Card needed or not, trial length, how to stop.
-- **Sales plan.** From figure or what sets the price, who will reply and when, what to have ready.
+- **One line.** The kind of customer and the main result. Fault when it lists features. Fix with "For [who], to [do what]".
+- **Price.** The figure, per what, billed how, tax. Fault when any is in a footnote. Fix by moving it beside the figure.
+- **Billed total.** Beside the monthly figure. Fault when it needs zoom or a hover. Fix the size and place.
+- **Limits.** Users, volume, projects, storage. Fault when the card does not say what happens past them. Fix with stop, extra charge or a message.
+- **Differences.** Three to five, in the customer's words. Fault on "Automated dunning". Fix with "Chases late invoices for you".
+- **"Everything in Solo, plus"** only when it is fully true. Fault when one item is missing from the higher plan. Fix the list.
+- **Button.** "Start free trial", "Buy Team", "Talk to sales". Fault when all say "Get started" and lead to different things. Fix each label.
+- **Line under the button.** Fault when card, trial length or how to stop is unsaid. Fix with the true one that worries people most.
+- **Sales plan.** Fault on a bare "Contact us". Fix with a from figure or what sets the price, who will reply and when, what to have ready.
 
 ## Wording for the money
 | Fact | Unclear | Clear |

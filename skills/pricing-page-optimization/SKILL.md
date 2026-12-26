@@ -13,6 +13,7 @@ People who open a pricing page are close to deciding. They leave when they canno
 
 **Files in this skill**
 - [references/card-and-faq-guide.md](references/card-and-faq-guide.md) holds the checks for each part of a plan card, wording for the money, the question list, and quirks. Open it at step 4.
+- [references/page-checks.md](references/page-checks.md) holds every other check with its fault and fix, a block for each case, the order of fixes and one finding written up. Open it at step 4.
 - `scripts/plan_diff.py` shows which features really differ and works out the billed totals and savings.
 
 ## Ground rules
@@ -83,7 +84,7 @@ Put a feature per row and a plan per column, with rows named `price monthly` and
 To find the deciding ones, ask why customers moved up a plan. With no data, use what sales is asked, and say so.
 
 ## Step 4. Check and score
-Checks for each line are in the reference file.
+Check the cards with [references/card-and-faq-guide.md](references/card-and-faq-guide.md) and everything else with [references/page-checks.md](references/page-checks.md), including the block for the case. Each group there names the part its faults score into.
 
 | Part | Points | Full marks when |
 |---|---|---|
@@ -127,6 +128,8 @@ Offer two or three sets of plan names. Names say who it is for (Solo, Team, Agen
 - Each customer type reaches the right plan on the new page.
 - Price, period, tax, renewal and trial end are stated once each and agree with checkout and terms.
 - Every "popular", saving and deadline is true today.
+- The sums were worked out by hand for one small and one large customer, and match checkout as far as it was opened.
+- Every fault from the checks has a fix or stands under still open, and unchecked lines are named.
 - Unknown facts are blanks in one list, with who confirms them.
 - The price level was not touched, and any question about it was set aside in one line.
 
@@ -141,7 +144,7 @@ Written parts are short bullets. Checks, comparison and actions are tables.
 5. **Money table.** `Plan | Shown | Billed | When | Renews | Fees`
 6. **New cards as text**, with name options.
 7. **Questions and answers**, unknowns marked "business to confirm".
-8. **Action list.** `Priority | Change | Who | Effort | Metric`
+8. **Action list**, in the fix order of the checks file. `Priority | Change | Who | Effort | Metric`
 9. **Test ideas**, two or three.
 10. **Still open**, and anything set aside as a pricing question.
 
