@@ -62,7 +62,7 @@ Every line is a check, its fault and its fix. Go through groups 1 to 6 before la
 ## 8. By kind of test
 **Email and messages**
 - **Everyone is split before the send,** at random and not by alphabet or sign up date. Fault when A is the older half of the list. Fix with a random split.
-- **It is judged on orders or replies per person sent.** Fault when opens decide, since some mail programs open images by themselves. Fix the metric.
+- **It is judged on orders or replies per person sent.** Fault when opens decide, since some mail programs, Apple Mail among them, can load images whether or not the message is read. Fix the metric.
 - **Both go out at the same hour.** Fault when time of day differs too. Fix the schedule.
 
 **Adverts**

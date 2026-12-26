@@ -175,7 +175,7 @@ Written parts are short bullets. Match, sections and actions are tables.
 9. **Still open.** Facts and proof to confirm, each with a default.
 
 ## Illustration
-**Dropbox, using its widely known early message of keeping your files with you anywhere.** The ad and page lines below are invented for teaching.
+**An invented file storage service.** The business, the ad and the page lines are made up for teaching.
 - **Ad.** "Your files on every device. Start free."
 - **Page that fails.** Headline "Collaboration for the modern enterprise". The outcome, the audience and "free" are all missing, so match is a gap on three rows.
 - **Page that keeps the promise.** Headline "Your files, on every device". Line "Save it on your laptop, open it on your phone". Button "Start free" with a risk line that states the true free limit.

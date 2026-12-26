@@ -61,7 +61,7 @@ Text that is on the page and hidden from view
 [...document.querySelectorAll('p,li,td,h2,h3,h4')].filter(e => e.textContent.trim() && (!e.offsetParent || e.closest('details:not([open])'))).map(e => e.textContent.trim().slice(0, 100))
 ```
 
-- The small target list includes links inside sentences, which WCAG 2.2 excuses. Report only the ones that stand alone.
+- The small target list includes links inside sentences, which WCAG 2.2 excuses. It also excuses small targets with enough space around them. Report only the ones that stand alone and crowd a neighbour.
 - The hidden text list also returns text inside pinned blocks. It is a reading list, not a fault list.
 - Chat and forms from outside tools often sit in a frame, which these lines cannot see into. Check those by hand.
 - To see the page as a slow phone does, open the browser's developer tools, choose a phone in the device bar and a slow network in the network panel, turn the cache off and reload.

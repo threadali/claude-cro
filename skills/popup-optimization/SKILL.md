@@ -171,7 +171,7 @@ Written parts are short bullets. Findings, plan and measures are tables.
 ## Illustration
 **Booking.com, long known for lines such as rooms left and people looking.** A teaching example, not a check of its present site.
 - **The idea to keep.** A message shown at the moment it helps the decision.
-- **The risk.** Several messages at once, or counts that are not plain about what they count. In December 2019 the European Commission announced that Booking.com had agreed to make such messages clearer.
+- **The risk.** Several messages at once, or counts that are not plain about what they count. In December 2019 the European Commission announced that Booking.com had agreed to make such messages clearer, for example that "last room available" speaks only of its own site.
 - **For a small hotel.** One bar on the room page. "2 rooms left for your dates", taken from the live booking system, and nothing when there are plenty.
 
 ## Hand-offs

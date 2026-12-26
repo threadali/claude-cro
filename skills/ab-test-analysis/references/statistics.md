@@ -7,7 +7,7 @@ Each part gives the sum, when it holds, and a worked example that was run with t
 z        = (rate_b - rate_a) / sqrt( p * (1 - p) * (1/n_a + 1/n_b) )          p is the two versions pooled
 interval = (rate_b - rate_a) +- 1.96 * sqrt( rate_a*(1-rate_a)/n_a + rate_b*(1-rate_b)/n_b )
 ```
-**It holds when** people are counted once, do not affect one another, were assigned at random, and the result is read once at the planned end. It also needs enough conversions. A common working rule is at least ten people who converted, and ten who did not, in each version.
+**It holds when** people are counted once, do not affect one another, were assigned at random, and the result is read once at the planned end. It also needs enough conversions. A common textbook rule is at least ten people who converted, and ten who did not, in each version. Some books accept five.
 
 **Too few conversions.** 2 of 200 against 9 of 200 gives p 0.032 in the script. An exact test (Fisher) on the same counts gives 0.062. With counts this small, trust the exact test and call it undecided. The script does not include one.
 
