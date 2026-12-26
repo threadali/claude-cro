@@ -15,7 +15,8 @@ This is not legal advice. It names the kind of rule that applies and where to lo
 
 **Files in this skill**
 - [references/patterns.md](references/patterns.md) holds each pattern with how to spot it, how to prove it, and the honest version. Open it at step 4.
-- [references/rules-by-region.md](references/rules-by-region.md) holds the legal pointers with dates. Open it at step 6.
+- [references/walk-checks.md](references/walk-checks.md) holds the tick list in the order a customer meets the flow, each line with its fault, level and fix, and a table for hard cases. Use it at steps 2 and 4.
+- [references/rules-by-region.md](references/rules-by-region.md) holds the legal pointers with dates, and where each regulator publishes its own guidance. Open it at step 6.
 - `scripts/pressure_finder.py` points at suspect wording and code, and compares two saved copies of a page.
 
 ## Ground rules
@@ -90,7 +91,7 @@ python scripts/pressure_finder.py first.html --compare second.html
 Save the page twice, the second time from a new private window some minutes later. The script points. Judge by reading and by the system behind the claim. A clean result does not clear the page.
 
 ## Step 4. Check the patterns
-Go through [references/patterns.md](references/patterns.md), which groups them as false pressure, hidden cost, stacked defaults, blocked exits, unequal choice, false proof and disguise. Record each as **found**, **not found**, **not verified** or **does not apply**.
+Go through [references/patterns.md](references/patterns.md), which groups them as false pressure, hidden cost, stacked defaults, blocked exits, unequal choice, false proof and disguise. Then tick every line of [references/walk-checks.md](references/walk-checks.md) that belongs to the steps walked, so that nothing between two screens is missed. Record each as **found**, **not found**, **not verified** or **does not apply**.
 
 ## Step 5. Rate each finding
 | Level | Condition | Do |
@@ -105,7 +106,7 @@ Move a finding up one level when it affects children or people under stress, or 
 **Fairness score, out of 100.** Truth of claims 30, cost shown from the start 20, leaving as easy as joining 20, equal choices and clean defaults 15, clear renewal and trial terms 15. Give full points when nothing is found, half when only "soften" or "not verified" items remain, none when a "stop" or "fix" item sits in that part. Any "stop" item means **not fit to launch** whatever the total. 85 and above with no "stop" or "fix" is fit to launch.
 
 ## Step 6. Mark what needs a lawyer
-Use [references/rules-by-region.md](references/rules-by-region.md). For each item give the country, the kind of rule, the name to look up, and the date of the pointer. Say that it may have changed. If you have web access, check the official source and note the date. If not, write `skipped: legal update check (no access)`.
+Use [references/rules-by-region.md](references/rules-by-region.md). For each item give the country, the kind of rule, the name to look up, and the date of the pointer. Say that it may have changed. Point to the regulator's own guidance and do not quote the law from memory. If you have web access, check the official source and note the date. If not, write `skipped: legal update check (no access)`.
 
 ## Step 7. Write the honest version
 - Keep the true reason to act and drop the false one.
@@ -127,6 +128,7 @@ Expect some results to fall when a trick is removed. Say so, and show the other 
 ## Step 8. Check before handing over
 - Every claim about time, stock, demand and saving has a source or says "not verified".
 - Yes, no and leave were each walked, or the gap is listed.
+- Every line of the walk checks is marked, and lines that were not walked are listed.
 - Each finding has the exact words, place, time and a honest version.
 - True urgency is marked "fine" and kept.
 - Each regulated item is on the lawyer list, with the country.

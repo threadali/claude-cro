@@ -42,3 +42,20 @@ Canada, Australia, India and others have consumer laws covering false savings, l
 - Is our cancel path good enough for each country we sell to?
 - Which fees must be in the first price?
 - What records of consent, stock and price history should we keep, and for how long?
+
+## Read the regulator first
+Regulators publish plain guides for businesses, with examples. Read the current one before asking a lawyer, and note the date on the page. Search on the regulator's own site for the words in the last column. Articles by agencies and tool sellers are not a source.
+
+| Where | Who | Search their site for |
+|---|---|---|
+| United States | Federal Trade Commission, business guidance | dark patterns, negative option, endorsements, free trials |
+| United Kingdom | Competition and Markets Authority | online choice architecture, price transparency, fake reviews |
+| United Kingdom | Advertising Standards Authority and CAP, advice for advertisers | reference pricing, countdown clocks, free claims |
+| United Kingdom | Information Commissioner's Office | cookies, valid consent, design and children |
+| European Union | European Commission, consumer protection pages | unfair commercial practices guidance, price reduction guidance |
+| European Union | European Data Protection Board | deceptive design patterns, consent |
+| Each EU country | The national consumer authority | its own guide, as it does the enforcing |
+| Australia | Australian Competition and Consumer Commission | false or misleading claims, pricing, subscriptions |
+| Canada | Competition Bureau | drip pricing, ordinary selling price |
+
+In the report write "Guidance read, [regulator], [title], page dated [date], opened [date]". Give the title and the link. Do not turn its wording into a ruling on this page. Without web access write `skipped: regulator guidance (no access)` and leave the item on the lawyer list.
