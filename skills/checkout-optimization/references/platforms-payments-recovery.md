@@ -1,13 +1,13 @@
 # Platforms, payments and recovery
 
-Settings move. Check the current admin before giving a click path, and say when you could not.
+Settings move. The Shopify and WooCommerce paths were checked against their help pages on 26 December 2026. Check the current admin before giving a click path, and say when you could not.
 
 ## Shopify
-- **Guest checkout.** Settings, Checkout, customer contact and sign in options. Make sure sign in is not required.
-- **Limits.** Text, colours, logo, contact and address field settings are open to all plans. Changing the information, delivery and payment steps with app blocks needs the Plus plan. The old `checkout.liquid` file for those steps has been retired, so advice built on it is out of date.
-- **Delivery.** Settings, Shipping and delivery. Check a rate exists for every country in Markets, or shoppers meet "no shipping available".
-- **Express buttons** can appear on the product page, cart and checkout. On the product page they skip the cart, so codes, notes and cart offers may be missed.
-- **Unfinished checkouts** are listed under Orders, and reminder emails live in the marketing automations or notifications area. Turn off duplicates if an email app also sends them.
+- **Guest checkout.** Settings, Checkout, customer contact method. Make sure sign in is not required. When it is, buttons such as Apple Pay also vanish from the cart.
+- **Limits.** Standard settings such as contact and address fields are open from the Basic plan up. Apps that change the information, delivery and payment steps need the Plus plan. The old `checkout.liquid` file no longer works for those steps, so advice built on it is out of date.
+- **Delivery.** Settings, Shipping and delivery. A shopper can pick a country only when it is in an active market and in a shipping zone with a rate. Check both for each country you sell to.
+- **Express buttons** can appear on the product page, cart and checkout. On the product page "Buy it now" skips the cart, so notes and offers shown only there are missed. A discount code can still be typed at checkout.
+- **Unfinished checkouts** are listed under Orders, Abandoned checkouts. The reminder emails are under Apps, Messaging, Automations. Turn off duplicates if an email app also sends them.
 - **Markets** controls currency, duties and local prices. Walk it as each country, not only the home one.
 
 ## WooCommerce
@@ -22,13 +22,13 @@ Settings move. Check the current admin before giving a click path, and say when 
 Ask who owns the payment page, whether steps can be reordered, where step events come from, and how a test order is made.
 
 ## Payment habits worth checking
-Starting points for the main markets. Confirm with the payment provider's own country guide.
+Starting points for the main markets, from general trade knowledge and not from one source. Confirm with the payment provider's own country guide.
 
 | Country | Shoppers commonly expect, besides cards |
 |---|---|
 | United Kingdom | PayPal, Apple Pay, Google Pay, pay later |
 | Germany | PayPal, invoice or pay later (Klarna), direct debit |
-| Netherlands | iDEAL, moving to Wero |
+| Netherlands | iDEAL, moving to Wero by the end of 2027 as planned |
 | Belgium | Bancontact |
 | Poland | BLIK, bank transfer services |
 | Sweden, Denmark | Swish in Sweden, MobilePay in Denmark, Klarna |
@@ -82,7 +82,7 @@ Subject: What stopped you?
 - Text messages need their own consent in many countries.
 
 ## Quirks
-- Wallet buttons show only on supporting devices and browsers, so "I cannot see Apple Pay" on Windows is not a fault.
+- Wallet buttons show only on supporting devices and browsers. Apple Pay can also appear on Windows, as a code to scan with an iPhone or iPad on version 18 or later, when the store's setup supports it. If it is missing there, ask the payment provider before calling it a fault.
 - Analytics loses orders when the shopper does not return from an outside payment page to the confirmation page. Compare with the store's count.
 - Payment providers listed as a traffic source mean the visit was split. Exclude them as referrers.
 - In app browsers, such as inside social apps, often lack autofill, wallets and saved sign ins. Walk the path there if social is a main source.

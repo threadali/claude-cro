@@ -158,10 +158,10 @@ Written parts are short bullets. Steps, fixes and measures are tables.
 8. **Still open**, with defaults.
 
 ## Illustration
-**Amazon's 1-Click, a widely known feature that places an order with saved details.**
+**Amazon's Buy Now, which uses the shopper's default card and address.**
 - **The idea to borrow.** Returning buyers should not type what the store already knows.
 - **What a small store has instead.** Wallet buttons that carry address and card, offered on the cart. The effect is close and no saved card is needed.
-- **What not to copy.** Buying in one press with no visible total. An unknown store needs the full cost and the returns line in view, or doubts and refunds follow.
+- **What to be careful with.** A press that places the order before the total is seen. An unknown store needs the full cost and the returns line in view, or doubts and refunds follow.
 
 ## Hand-offs
 | When | Run next | Give it |
