@@ -11,7 +11,9 @@ A popup interrupts. It earns that interruption only when the offer is worth more
 
 **Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
-**File in this skill.** [references/setup-guide.md](references/setup-guide.md) holds the build checks, wording for each goal, the message after sign up, how to run a held back group, and tool quirks. Open it at steps 5 to 7.
+**Files in this skill**
+- [references/setup-guide.md](references/setup-guide.md) holds the build settings, wording for each goal, the message after sign up, how to run a held back group, the order of the work and tool quirks. Open it at steps 5 to 7.
+- [references/popup-checks.md](references/popup-checks.md) holds every check with its fault and fix, from who sees it to what the numbers mean, with a block for bars, slide ins, questions, games and app banners. Open it at step 2 for what is live and at step 8 for the new one.
 
 ## Ground rules
 - **Done without asking.** Looking at the live site in new and returning windows, reading popup reports, writing the plan and wording.
@@ -59,6 +61,8 @@ Open the site in a private window on a phone and a desktop, then come back in th
 **Places a quick pass misses.** The second page of the visit, the return next day, visitors who come from the email itself, a popup under the cookie notice, the chat bubble on top of the close button, the phone with the keyboard open, the sideways phone, and an old campaign still running in a second tool.
 
 More than one interruption in a visit is a finding, whatever each one does.
+
+Take each popup, bar and chat opening through [references/popup-checks.md](references/popup-checks.md) and note the faults. Lines that need a sign up wait for permission, and are marked not checked without it.
 
 ## Step 3. Decide whether it should be a popup
 Stop at the first match.
@@ -147,6 +151,8 @@ Write the stop rule before launch. "Off at once if revenue per visitor is clearl
 - Two or three versions are written in full, including the no and the message after.
 - The offer works, the code applies, and the deadline if any is real.
 - Held back share and stop rule are set.
+- Every fault found on the live popups is fixed in the plan, or stands under still open.
+- The held back group is large enough to answer the question, or the report says it is not.
 - Older campaigns that would clash are listed for switching off.
 
 After it goes live, walk it as new, returning, subscribed and phone visitor, by keyboard, and with the cookie notice open. Check the next day that a no was remembered.
@@ -154,7 +160,7 @@ After it goes live, walk it as new, returning, subscribed and phone visitor, by 
 ## Output
 Written parts are short bullets. Findings, plan and measures are tables.
 1. **Verdict** in three sentences. Popup or not, and why.
-2. **What happens now**, from step 2.
+2. **What happens now**, from step 2, then the faults. `Popup | Page and width | Fault | Fix`
 3. **Plan.** `Audience | Left out | Pages | Trigger | Format | Offer | Limits | Phone`
 4. **Versions**, two or three. Headline, line, field, button, no, after.
 5. **Score**, now and planned.

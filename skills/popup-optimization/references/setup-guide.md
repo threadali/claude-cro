@@ -68,3 +68,16 @@ Blanks are for confirmed facts.
 - **Fake sign ups** come through open forms. A silent check, plus a confirmed sign up, keeps the list healthy.
 - **Caching** can show or hide it for the wrong people. Decide in the browser, not in the cached page.
 - **Links from your own email.** Add a rule for that source, or subscribers get asked to subscribe.
+
+## Order of the work
+1. **Today, in the tool.** Switch off anything on arrival, on checkout or past its date, after asking its owner. Set the close to show at once. Change the no to "No thanks".
+2. **An hour.** Set exclusions, memory after a no, and one interruption a visit across all tools. Write the two or three versions.
+3. **A day.** Build the phone version, the message after the yes and the first email. Walk every line of [popup-checks.md](popup-checks.md).
+4. **Two weeks or more.** Run with the held back group for the planned time, then read it once.
+5. **Needs a yes.** A discount, a reward for answering, a new tool, anything that adds people to a list.
+
+## Can the held back group answer the question?
+Work it out before launch, as small shops often cannot.
+- Take the order rate of eligible visitors and the smallest change worth knowing. Run the size script from `ab-test-design`, then multiply the total by 1.56 for an 80 and 20 split, or by 2.78 for 90 and 10.
+- **Sample figures.** At 4.5 percent and a 10 percent change, an equal split needs 69,794 eligible visitors in total. An 80 and 20 split needs about 109,000.
+- When that takes longer than about eight weeks, do one of three things. Hold back half for a shorter time, aim only to catch a large change and say so, or judge by the cost of the discount and the quality of the contacts and state that the effect on sales is unknown.
