@@ -11,7 +11,9 @@ A shopper on a product page cannot pick the item up. The page has to do that wor
 
 **Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
-**File in this skill.** [references/part-checks.md](references/part-checks.md) holds the checks for each part, what each kind of product must show, how to rewrite a description, and store quirks. Open it at step 4.
+**Files in this skill**
+- [references/part-checks.md](references/part-checks.md) holds every check for each part with its fault and fix, how to rewrite a description, and store quirks. Open it at step 4.
+- [references/cases-and-fixes.md](references/cases-and-fixes.md) holds extra checks for each kind of product, the fix methods from smallest to largest, which products to fix first, a shot list and one finding written up. Open it at steps 4 and 7.
 
 ## Ground rules
 - **Done without asking.** Reading the page, opening every tab, choosing every option, adding to cart and removing it, reading reviews.
@@ -77,7 +79,7 @@ On a phone at about 390 px, note where each is answered and how many screens dow
 Each is **by the button**, **on the page but far**, **on another page** or **not answered**. Every one that is not by the button is a finding.
 
 ## Step 4. Check each part
-Use [references/part-checks.md](references/part-checks.md) and score as you go. With a saved page, `../cro-audit/scripts/page_facts.py` counts pictures without alt text, dead links and how many words come before the price. If that skill is not installed, write `skipped: page counts (cro-audit not installed)`.
+Use [references/part-checks.md](references/part-checks.md), then the block for the kind of product in [references/cases-and-fixes.md](references/cases-and-fixes.md), and score as you go. With a saved page, `../cro-audit/scripts/page_facts.py` counts pictures without alt text, dead links and how many words come before the price. If that skill is not installed, write `skipped: page counts (cro-audit not installed)`.
 
 | Part | Points | Full marks when |
 |---|---|---|
@@ -120,12 +122,13 @@ Take the three products a shopper would most likely open next. List the facts an
 6. Title and description, as options
 7. Everything lower down
 
-Rewrite the title and the opening of the description in two or three versions, using only confirmed facts, with a blank for each missing one. The method is in the reference file.
+Rewrite the title and the opening of the description in two or three versions, using only confirmed facts, with a blank for each missing one. The method is in the part checks file. The way to make each other change is in [references/cases-and-fixes.md](references/cases-and-fixes.md), with the shot list to hand to whoever takes the pictures.
 
 ## Step 8. Check before handing over
 - All five questions can be answered without leaving the first two phone screens, once the changes are made.
 - Each fact in the new copy has a source.
 - Each change says template or single product, and who makes it.
+- Every variant was chosen at least once, and the lines that could not be checked are named.
 - Facts are in text as well as in pictures, for search, shopping feeds and screen readers.
 - Structured data, feed, page and cart will all show the same price, stock and rating.
 

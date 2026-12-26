@@ -1,72 +1,98 @@
 # Checks for each part
 
-Each line gives the check, the usual fault and the fix.
+Each line gives the check, then the fault, then the fix. Mark each one pass, fault, not checked or does not apply. The groups match the parts scored in step 4 of the skill. Open the page on a phone first.
 
 ## Pictures and video
-- **First picture** shows the whole product, clear on a phone. Fault when it is a mood shot or a set where the item for sale is unclear.
-- **Set.** Normally five to nine. Whole, back or side, scale, in use, deciding detail, contents of the box, size drawing. Add what the case needs.
-- **Scale** uses something everyone knows. A hand, door, laptop or person with stated height.
-- **Each variant** has its own picture, and choosing it changes the gallery.
-- **Phones.** Pinch or press to zoom, swipe works, and part of the next picture or a count shows there is more.
-- **Text in pictures** is readable at phone size and also appears as page text.
-- **Truth.** Colour and contents match what is sent. Drawn or generated pictures never stand in for the only view of the real item.
-- **Video** starts on press, is silent until asked, and shows movement, size or use within the first seconds.
-- **Alt text** says what the picture shows.
+- **First picture** shows the whole product, clear on a phone. Fault when it is a mood shot or a set where the item for sale is unclear. Fix by moving a plain view to first place.
+- **The set covers the questions.** Normally five to nine. Whole, back or side, scale, in use, deciding detail, contents of the box, size drawing. Fault when three are the same angle. Fix with a shot list from the case.
+- **Scale** uses something everyone knows. Fault when size can only be read as a number. Fix with a hand, door, laptop or person with stated height.
+- **Each variant** has its own picture. Choose every one. Fault when the gallery stays on another colour. Fix by assigning a picture to each.
+- **Zoom works on a phone.** Pinch and double press. Fault when the picture is too small to show the weave or the ports. Fix with a larger file and zoom turned on.
+- **More pictures are hinted at.** Fault when nothing shows that the gallery moves. Fix with part of the next one, or a count.
+- **Swiping the gallery does not trap the page.** Fault when a downward swipe gets stuck. Fix the gallery setting.
+- **Text in pictures** can be read at phone size and is also on the page. Fault when sizes live only in an image. Fix by typing them out.
+- **Numbers in pictures match the facts table.** Read every one. Fault on any difference. Fix after asking which is right.
+- **Truth.** Colour and contents match what is sent. Fault when props look included or a drawn picture is the only view. Fix with a real photo and a "not included" line.
+- **Video** starts on press and is silent until asked. Fault when a logo fills the first seconds. Fix by opening on the product moving, worn or used.
+- **The right picture is shared.** Send the link to yourself in a chat app. Fault when the preview shows a logo or another item. Fix the sharing image.
+- **Alt text** says what the picture shows. Fault on a file name or a row of keywords. Fix with one plain sentence.
 
 ## Title and price
-- **Title** has type, key attribute and model. Fault on an internal code or a string of keywords.
-- **Price** is next to the title and changes with the variant. "From" shows only until a choice is made.
-- **Sale price.** The earlier price was really charged. In the European Union the reference is the lowest price of the 30 days before the reduction (Directive 98/6/EC, Article 6a). Other places have their own rule.
-- **Tax** matches the market. Unit price where goods are sold by weight or volume.
-- **Instalments** are small, secondary and state the terms.
+- **Title** has type, key attribute and model. Fault on an internal code or a string of keywords. Fix in the order a shopper would say it.
+- **The title matches the ad and the category card.** Fault when a visitor sees three names for one thing. Fix with one name everywhere.
+- **Price** is next to the title and changes with the variant. Fault when "from" stays after a choice. Fix the variant price display.
+- **Sale price.** The earlier price was really charged. Fault when it never was. Fix by removing it. In the European Union the reference is the lowest price of the 30 days before the reduction (Directive 98/6/EC, Article 6a). Other places have their own rule.
+- **Tax** matches the market. Fault when a private buyer sees a price without it. Fix the display setting.
+- **Unit price** is given where goods are sold by weight or volume. Fault when packs cannot be compared. Fix with price per kilo, litre or piece.
+- **Pack size is part of the price.** Fault when "12.00" could mean one or six. Fix with "12.00 for 6".
+- **Instalments** are small, secondary and state the terms. Fault when the monthly figure is larger than the price. Fix the size and order.
+- **What the price includes** is plain. Fault when batteries, fitting or a stand are extra and unsaid. Fix with one line under the price.
 
 ## Variants
-- All choices visible as buttons when there are up to about eight. Long lists may be a menu.
-- Colour has a name beside the swatch.
-- Sold out choices are marked and can still be opened for a notice.
-- Nothing chosen in advance when a wrong pick is likely, such as size. The button then says "Choose a size".
-- The link keeps the variant, so an ad for blue opens blue.
+- **Choices are visible** as buttons when there are up to about eight. Fault when three sizes hide in a menu. Fix the picker. Long lists may stay a menu.
+- **Colour has a name** beside the swatch. Fault when two blues cannot be told apart. Fix with the name on press and in the title line.
+- **Sold out choices** are marked and can still be opened for a notice. Fault when they vanish, since shoppers think the size was never made. Fix the picker setting.
+- **An impossible pair is explained.** Choose a colour, then a size it lacks. Fault when the button simply dies. Fix with "Not made in blue".
+- **Nothing is chosen in advance** when a wrong pick is likely, such as size. Fault when the smallest is ready to buy. Fix by starting empty, with "Choose a size" on the button.
+- **The link keeps the variant.** Copy it into a new window. Fault when an ad for blue opens red. Fix the address or the ad link.
+- **The size guide is beside the picker.** Fault when it is in a tab lower down. Fix the place.
+- **Made to order choices** show their effect on price and date. Fault when they appear in the cart. Fix on the page.
 
 ## Buy box
-- One filled button. Wallet buttons come second and do not push it down.
-- On phones, a bar with price and button appears once the first button scrolls away, and does not cover chat, cookies or the picker.
-- After pressing, clear confirmation, the item and total, and two ways on. View cart, keep shopping.
-- Quantity limits are explained before the press.
-- Stock line only when true. "In stock, sent today if ordered by 2 pm" is more useful than "Hurry".
+- **One filled button.** Fault when the wallet button, wish list and "Buy now" weigh the same. Fix by filling one.
+- **It is within reach on a phone.** Count screens from the top. Fault when it starts below the second. Fix by moving long text and badges under it.
+- **A bar with price and button** appears once the first button scrolls away. Fault when it covers chat, cookies or the picker, or adds the wrong variant. Fix its rules.
+- **After pressing**, there is clear confirmation with item and total. Fault when only a small number changes. Fix with a drawer or message and two ways on, view cart or keep shopping.
+- **A press with nothing chosen** points at the missing choice. Fault when nothing happens. Fix by moving to the picker with a message.
+- **Quantity limits** are explained before the press. Fault when the cart cuts the number in silence. Fix with a line by the box.
+- **Stock line** only when true. Fault on "Only 2 left" that never changes. Fix with "In stock, sent today if ordered by 2 pm" when that holds.
+- **Badges near the button are few and real.** Fault when a row of icons pushes the button down. Fix by keeping the one that answers a doubt.
 
 ## Delivery and returns by the button
-- "Delivery 4.95, free over 50. Arrives Tue 4 to Thu 6."
-- "Return within 30 days. Return postage is free" or the true cost.
-- Large items. To the door or room, date choice, old item taken away.
-- Abroad. Duties included or not.
+- **Cost and date together.** Fault when the shopper must open a policy page. Fix with "Delivery 4.95, free over 50. Arrives Tue 4 to Thu 6."
+- **Returns in one line.** Fault when "easy returns" gives no days or cost. Fix with "Return within 30 days. Return postage is free" or the true cost.
+- **Items that cannot be returned** say so here. Fault when it is only in the terms. Fix beside the button.
+- **Large items.** Fault when door or room, date choice and removal of the old one are unsaid. Fix with three short lines.
+- **Abroad.** Fault when duties are not mentioned. Fix by visitor's country.
+- **The same terms as the policy page.** Fault on any difference. Fix the wrong one after asking.
 
 ## Reviews
-- Score and count beside the title, linking to the full list.
-- Spread of ratings visible, filter by rating and by topic, newest easy to reach.
-- Buyer photos and useful details such as height and size bought.
-- Replies to poor reviews say what was done.
-- "Verified" means checked, and rewarded reviews say so.
-- Reviews for a different model or bundle are not shown as this product's.
+- **Score and count** sit beside the title and lead to the list. Fault when stars show no count. Fix the setting.
+- **Spread** is visible, with a filter by rating. Fault when low scores are hard to find. Fix the filter, as buyers look for them.
+- **Newest** is easy to reach. Fault when the first ones shown are years old. Fix the order.
+- **Buyer photos and details**, such as height and size bought. Fault when the form never asks. Fix the review request.
+- **Replies to poor reviews** say what was done. Fault on a pasted apology. Fix with the action taken.
+- **"Verified" means checked**, and rewarded reviews say so. Fault when nobody can explain the label. Fix or remove it.
+- **Reviews belong to this item.** Fault when they come from another model or bundle. Fix by separating them.
+- **No reviews yet** is handled plainly. Fault on five empty stars. Fix by hiding the stars and showing the guarantee or a tested fact.
 
 ## Description
-- Opens with who it is for and the main result.
-- Facts in a table. Size, weight, material, care, contents, guarantee, origin when known.
-- Claims are specific. "Holds 65 litres, room for a week with a tent", not "spacious".
-- Says when not to buy it, with the better choice.
-- No text left from the maker, another shop or a template.
+- **It opens with who it is for and the main result.** Fault when it opens with the brand's story. Fix with the method below.
+- **Facts are in a table.** Size, weight, material, care, contents, guarantee, origin when known. Fault when they are buried in sentences. Fix by lifting them out.
+- **Units suit the visitor.** Fault when only inches or only centimetres show. Fix with both.
+- **Claims are specific.** Fault on "spacious". Fix with "Holds 65 litres, room for a week with a tent".
+- **It says when not to buy it.** Fault when a known poor fit is hidden, because it comes back as a return. Fix with the better choice.
+- **No borrowed text.** Search one odd sentence in quotes. Fault when it is on many shops. Fix by writing your own.
+- **Care and life are covered.** Washing, refills, spare parts. Fault when an ongoing cost is unsaid. Fix with the item and its price.
+- **Tab names say what is inside.** Fault on "Details" and "More". Fix with "Size and weight", "Delivery and returns".
 
 ## Help with choosing
-- Size guide opens on the page, uses the visitor's units, and says how to measure.
-- Table against the next model up and down, showing only what differs.
-- Real questions with dated answers from the store.
+- **Size guide** opens on the page and says how to measure. Fault when it is a brand wide chart that does not fit this item. Fix with this item's sizes.
+- **Table against the next model** up and down shows only what differs. Fault when 30 equal rows hide the two that matter. Fix by cutting them.
+- **Questions** are real, with dated answers from the store. Fault when open ones stand for months. Fix by answering, then moving the common ones up the page.
+- **A person can be asked.** Fault on costly or technical items with no contact. Fix with a line near the facts.
 
 ## Cross sells
-- Things needed to use it first ("fits this pack"), then alternatives.
-- Below the buy box, and never between the picker and the button.
+- **Needed items come first** ("fits this pack"), then alternatives. Fault when socks are offered with a sofa. Fix by hand for the best sellers.
+- **They sit below the buy box.** Fault when they come between the picker and the button. Fix the order.
+- **They are in stock and fit this variant.** Press each. Fault on a dead or wrong one. Fix the rule.
+- **A bundle saves what it says.** Add the single prices. Fault when the sum is wrong. Fix the figure.
 
 ## Out of stock
-- Expected date if known, a notice by email used only for that, nearest alternative.
-- The page stays when the item will return. When it is gone for good, point to the replacement.
+- **A date or an honest "not known".** Fault when it says only "Sold out". Fix with the expected week.
+- **A notice by email** used only for that. Fault when it signs people up for more. Fix the consent.
+- **The nearest alternative** is shown. Fault when the page is a dead end. Fix with two or three.
+- **The page stays** when the item will return. Fault when it is deleted or sent to the homepage. Fix by keeping it, or pointing to the true replacement when it is gone for good.
 
 ## Rewriting a description
 1. Write the deciding doubt at the top of a blank page.
