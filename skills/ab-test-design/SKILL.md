@@ -14,8 +14,11 @@ A test is only worth running if it can tell a real change from noise. That is de
 **Files in this skill**
 - [references/setup-and-quality.md](references/setup-and-quality.md) holds the launch checks, the tracking checks, the variant brief template and the tool quirks.
 - [references/example-plan.md](references/example-plan.md) shows a full plan and a no go answer. Open it before writing the output.
+- [references/plan-checks.md](references/plan-checks.md) holds every check on the plan with its fault and fix, with a block for each kind of test. Run it at step 6 and use it to score.
+- [references/statistics.md](references/statistics.md) holds each formula with what it assumes, and what to do with uneven splits, partial reach, groups and "no worse than" questions. Open it at step 5.
 - `scripts/sample_size.py` gives visitors and run time for a chosen lift.
 - `scripts/detectable_lift.py` turns it round. It shows the lift a page can detect in each number of weeks, and sizes money metrics.
+- `scripts/peeking.py` shows how often a test with no real difference gives a false winner when it is read several times.
 
 ## Ground rules
 - **Done without asking.** Running the calculators, writing the plan, checking a preview link.
@@ -116,6 +119,7 @@ A lift of 20 percent on 3 percent means 3.6 percent.
 
 - Count only visitors who reach the changed part. If the change sits low on the page and a third see it, trigger entry there and size on that third.
 - Round up to whole weeks, at least two, so each weekday counts evenly. Add the time a typical buyer takes to decide.
+- Look up the case in the statistics file when the split is uneven, only some visitors reach the change, accounts are assigned instead of people, or the aim is "no worse than today". The table above does not cover those.
 - Above eight weeks, people clear cookies and seasons shift, so the two groups blur.
 
 **When the run time is too long,** pick one and say which.
@@ -129,7 +133,7 @@ A lift of 20 percent on 3 percent means 3.6 percent.
 | A costly or risky change | A user test with five people on each version, then a staged release |
 
 ## Step 6. Brief the variant and check the setup
-Fill the variant brief and run every launch check in [references/setup-and-quality.md](references/setup-and-quality.md). The ones that ruin most often if skipped.
+Go through [references/plan-checks.md](references/plan-checks.md) for the plan. Then fill the variant brief and run every launch check in [references/setup-and-quality.md](references/setup-and-quality.md). The ones that ruin most often if skipped.
 - The same person sees the same version on return.
 - The conversion fires once in each version, on the main phones and browsers.
 - The original does not flash before the variant appears.
@@ -146,7 +150,7 @@ Fill the variant brief and run every launch check in [references/setup-and-quali
 | Interval crosses zero and is wide | Undecided. Bolder version or drop |
 | Primary down, interval clear of zero | Keep the original and record why |
 
-**Stop early only for harm.** A broken variant, a jump in errors or failed payments, a legal problem. A good looking number is never a reason. Checking daily and stopping at the first significant reading turns noise into winners. If the testing tool uses sequential statistics made for continuous reading, follow that tool's rule from the start, write it in the plan, and do not mix it with this calculator.
+**Stop early only for harm.** A broken variant, a jump in errors or failed payments, a legal problem. A good looking number is never a reason. Checking daily and stopping at the first significant reading turns noise into winners. With 14 daily readings, about 22 in 100 tests with no real difference would announce one (`scripts/peeking.py --looks 14`). If the testing tool uses sequential statistics made for continuous reading, follow that tool's rule from the start, write it in the plan, and do not mix it with this calculator.
 
 ## Step 8. Score the plan
 | Part | Points | Full marks when |
@@ -159,6 +163,15 @@ Fill the variant brief and run every launch check in [references/setup-and-quali
 | Decision rule | 5 | Written, dated and shared |
 
 Give half marks for a part that is present but rests on an assumption. 80 and above is ready to launch. 60 to 79 needs the named gaps closed. Below 60 is not a test yet. No calculator output, no decision rule or an unsplit audience means no go whatever the total.
+
+## Step 9. Check before handing over
+- The decision is go or no go, with a reason a manager can repeat.
+- Calculator output is pasted, and the baseline has a source and dates.
+- Every fault from the plan checks is fixed, owned by someone, or listed under open questions.
+- The metric is written so that two people would count the same number.
+- The end date falls after whole weeks and leaves everyone the same time to convert.
+- The rule covers a win, a loss, a flat result and a broken guardrail.
+- Nothing has been launched. The person confirms first.
 
 ## Output
 Written parts are short bullets. Metrics, size and checks are tables.
@@ -189,4 +202,4 @@ Written parts are short bullets. Metrics, size and checks are tables.
 | The variant adds urgency, fees or trials | `dark-pattern-check` | The variant brief |
 
 ## Limits
-Say where the baseline and traffic came from, that the size assumes a two sided test on a rate with an equal split, that money metrics are noisier and need the second script, and that setup in the live tool was not seen unless shown.
+Say where the baseline and traffic came from, that the size assumes a two sided test on a rate, read once, with an equal split and people who do not affect each other, that money metrics are noisier and need the second script, and that setup in the live tool was not seen unless shown.
