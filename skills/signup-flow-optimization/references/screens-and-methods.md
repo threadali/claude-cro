@@ -1,0 +1,56 @@
+# Screens and methods
+
+## Before the form
+- The button names the result ("Start free trial"). Fault when it opens something else.
+- Trial length, what is included, card needed or not, and what happens at the end sit beside it.
+- The plan chosen on the pricing page is still chosen here.
+
+## The form
+- **Fields.** Email, then password or link. `autocomplete="email"` or `username`, and `new-password`.
+- **Password.** Rules in view before typing and ticked off live. A show button. Pasting is allowed. Long phrases are accepted. NIST guidance (SP 800-63B) favours length and checks against known leaked passwords over forced symbols and regular changes.
+- **Outside sign in.** Offer the one to three the audience uses. Google suits most, Microsoft suits offices, Apple suits iPhone apps, GitHub suits developers. Company single sign on belongs behind "Use company sign in".
+- **Say what is taken** from the outside account, and ask for the least.
+- **Existing account** link is visible, and entering a known email leads to sign in with the email filled.
+- **Progress** shown when there is more than one screen.
+- **Nothing else** on the page competes. A short reminder of the benefits is fine.
+
+## Wording
+| Moment | Text |
+|---|---|
+| Heading | "Create your account. Free for 14 days, no card" |
+| Password help | "At least 12 characters. A short sentence works well" |
+| Known email | "You already have an account with this email. Sign in, or reset your password" |
+| Leaked password | "This password has appeared in a leak elsewhere. Choose another" |
+| Email sent | "We sent a code to ana@example.com. It works for 10 minutes. Change email / Send again" |
+| Expired link | "This link has expired. Send a new one" |
+| Card screen | "Today 0. First charge 29.00 on 12 June. Cancel in Settings any time before then. We will email you three days before" |
+| Skipped question | "Skip for now. You can add this later" |
+
+Fill every figure from the real terms.
+
+## Email check
+- A code typed on the same screen avoids switching devices. A link is easier on one device. Offer both when possible.
+- The message arrives within a minute, comes from the main domain, has one button and shows the code in the subject.
+- Show the address used with a way to correct it. A typing slip is the usual reason mail never arrives.
+- Send again after a short wait, and the older code says clearly that it was replaced.
+
+## Questions after the account
+- Each changes something the person sees next. If nothing changes, cut it.
+- One per screen, three at most, choices and not typing, with a skip.
+- Say why. "So we can set up the right template."
+
+## First screen in the product
+- One clear task, with the time it takes.
+- Sample data that can be deleted in one press, marked as a sample.
+- A short checklist of up to five items is fine. A forced tour of the menus is not.
+- The empty state says what this place is for and has the button that fills it.
+
+## Quirks
+- **Office mail scanners open links.** A link that works once may be used up by the scanner before the person sees it. Make the link open a page with a confirm button, or use a code.
+- **Email inside social apps.** In app browsers can block outside sign in windows. Google refuses its sign in inside embedded browsers. Offer email there.
+- **Two accounts for one person.** Google first, password later. Join them after proving the email, and never without proof.
+- **Apple's hidden address.** People may sign up with a relay address. Mail to it works only from registered senders, and matching with other lists fails.
+- **Plus addresses and new domain endings** are valid. Rejecting them turns real people away.
+- **Trial end by time zone.** State the date, and end it at the end of that day for the customer.
+- **Analytics split.** A person who confirms on a phone after starting on a desktop looks like two. Join on the account.
+- **Test accounts** left in the data raise sign up and lower first use. Mark them.
