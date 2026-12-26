@@ -217,7 +217,7 @@ All sets install the same way and work together. The hub that lists them all is 
 | [Answerable](https://github.com/threadali/claude-aeo) | AEO and getting named in AI answers |
 | [Click Magnet](https://github.com/threadali/claude-ads-skills) | Paid ads |
 | [Human Touch](https://github.com/threadali/claude-copywriting) | Copywriting that reads like a person |
-| [Measured](https://github.com/threadali/claude-ga4-analytics) | Analytics and conversion tracking |
+| [Measured](https://github.com/threadali/claude-tracking-analytics) | Analytics and conversion tracking |
 | [Inbox Ready](https://github.com/threadali/claude-email-marketing) | Email marketing |
 | [Fast Lane](https://github.com/threadali/claude-page-speed) | Web performance and Core Web Vitals |
 | [Pixel Perfect](https://github.com/threadali/claude-design-skills) | Design |
