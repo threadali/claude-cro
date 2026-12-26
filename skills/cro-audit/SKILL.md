@@ -4,7 +4,6 @@ description: Audit one page or a whole funnel for conversion and return every fi
 metadata:
   version: 1.1.0
 ---
----
 
 # CRO audit
 
