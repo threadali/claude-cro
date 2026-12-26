@@ -13,6 +13,8 @@ A test result is a range, not a single number, and it only counts if the test it
 
 **Files in this skill**
 - [references/reading-results.md](references/reading-results.md) holds the causes of a failed split, the plain wording for each number, answers to the questions bosses ask, and the write up template.
+- [references/result-checks.md](references/result-checks.md) holds every check on the run, people, counting, result, guardrails, segments and wording, each with its fault and fix. Run groups 1 to 3 at step 2 and the rest as you reach each step.
+- [references/statistics.md](references/statistics.md) holds what each script assumes, with worked examples. Open it for small counts, segments, a changed split, money, or an argument about a number.
 - `scripts/ab_significance.py` reads a conversion rate and checks the split.
 - `scripts/money_test.py` reads revenue per visitor.
 - `scripts/before_after.py` compares weeks before and after a change that was never split.
@@ -67,6 +69,8 @@ Restate in four lines. The hypothesis with primary metric and guardrails *as wri
 python scripts/ab_significance.py --visitors-a 10480 --conversions-a 314 --visitors-b 10391 --conversions-b 372
 ```
 
+The table is the short form. Mark every line of groups 1 to 3 in [references/result-checks.md](references/result-checks.md) before going on.
+
 Use `python3` where `python` is not found. Add `--split 0.6` when the control was meant to get 60 percent, and `--alpha 0.025` for two variants against one control.
 
 When the split check fails, stop. No lift, no interval and no "but it looks good" goes in the report. The likely causes are in the reference file.
@@ -92,7 +96,7 @@ Take each one with its written limit. For money run
 python scripts/money_test.py --n-a 10480 --orders-a a.txt --n-b 10391 --orders-b b.txt
 ```
 
-Each file holds one order value per line. Without order data, two averages alone cannot be tested. Say `skipped: revenue test (needs each order value or the standard deviation)` and do not claim that revenue rose, fell or held.
+Each file holds one value per line, the total for one buyer. Add up several orders by one person first. Without order data, two averages alone cannot be tested. Say `skipped: revenue test (needs each order value or the standard deviation)` and do not claim that revenue rose, fell or held.
 
 - Orders up and revenue per visitor flat usually means smaller baskets, more discount use, or noise. Compare average order value and discount share.
 - One huge order can decide a revenue test. Read it with and without.
@@ -101,7 +105,7 @@ Each file holds one order value per line. Without order data, two averages alone
 
 ## Step 5. Look at segments last, for ideas only
 - Read only splits named in the plan, normally device and new or returning.
-- A gap between segments matters only when the *difference between the two lifts* is larger than chance. One segment being significant and the other not is no proof that they differ.
+- A gap between segments matters only when the *difference between the two lifts* is larger than chance. One segment being significant and the other not is no proof that they differ. The sum and an example are in the statistics file.
 - With 20 segments, about one will look significant at 0.05 with no real effect.
 - Write each as a hypothesis for the next test. Never ship to one device because of it, unless the other is clearly harmed by a fault you can reproduce.
 
@@ -133,6 +137,7 @@ One row per week with `period,visitors,conversions`. The script widens the range
 
 ## Step 8. Write it up and log it
 Use the template in the reference file. Before handing over, check that
+- every line of the result checks is marked, and each fault is mended or stated
 - the validity table comes before the result
 - every figure can be traced to pasted script output
 - the primary metric is the one in the plan
@@ -167,4 +172,4 @@ Written parts are short bullets. Checks and results are tables.
 | A win from pressure or missing information | `dark-pattern-check` | The variant wording |
 
 ## Limits
-Say whether a written plan existed, where the counts came from, whether they are people or visits, that the rate test is two sided, and which guardrails could not be tested.
+Say whether a written plan existed, where the counts came from, whether they are people or visits, that the rate test is two sided and read once, and which guardrails could not be tested.
