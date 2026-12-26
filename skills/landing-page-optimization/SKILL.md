@@ -13,6 +13,7 @@ A landing page has one job. It takes a visitor who clicked a promise and gets th
 
 **Files in this skill**
 - [references/section-guide.md](references/section-guide.md) holds the checks and the writing method for every section, with wording patterns. Open it at step 5.
+- [references/page-checks.md](references/page-checks.md) holds every check with its fault and fix, checks for each case, the places a quick pass misses and the order of fixes. Run it at step 7 and use it to score.
 - [references/traffic-sources.md](references/traffic-sources.md) holds what each traffic source needs from the page, and a filled example. Open it at step 1.
 - `scripts/message_match.py` lists which words, numbers and prices of an ad are missing from the page.
 
@@ -128,7 +129,8 @@ Write each section with the method in [references/section-guide.md](references/s
 - Mark the one you would pick and why in one line, and leave the choice open.
 - Check every pair against the ad again. A better headline that no longer matches is worse.
 
-## Step 7. Check the form and the follow through
+## Step 7. Run the page checks and the follow through
+Go through groups 1 to 8 of [references/page-checks.md](references/page-checks.md) and the block for the case, on a phone width first. For a rebuild, run them twice. Once on the current page to find the faults, once on the outline to be sure none was carried over. Write each fault as place, exact words, fix. Then check what follows the click.
 - Fields are what the first reply needs. Use `form-optimization` when there are more than about five.
 - The message after sending says what happens, who will do it and when, and matches the promise on the page.
 - The first email or call uses the same words as the page.
@@ -154,6 +156,7 @@ Score the current page and the proposed one, and mark the second "if the open fa
 - Every claim has real proof or a visible placeholder.
 - One action, one wording, repeated.
 - Every section is labelled with its question.
+- Every fault from the page checks is fixed in the outline or stands in the action list. Lines that could not be checked are named.
 - The person can build from the outline without asking what goes where.
 - Placeholders and unconfirmed facts are listed, so none goes live by accident.
 
@@ -167,7 +170,7 @@ Written parts are short bullets. Match, sections and actions are tables.
 4. **Outline.** `Order | Section | Question answered | Content | Proof used`
 5. **Headline options**, three, and **button options**, two.
 6. **Score sheet**, current and proposed.
-7. **Action list.** `Priority | Change | Who | Effort | What it should affect`
+7. **Action list**, in the fix order of the checks file. `Priority | Change | Who | Effort | What it should affect`
 8. **Test ideas**, two or three hypotheses.
 9. **Still open.** Facts and proof to confirm, each with a default.
 
