@@ -2,7 +2,7 @@
 name: pricing-page-optimization
 description: Fix a pricing page so visitors can choose a plan and act, with plan names that say who each is for, a recommended plan, a short comparison of what differs, an honest monthly and annual display, the questions to answer under the plans and the right button for each plan. Use when asked for pricing page optimization, pricing page CRO, a pricing page review or teardown, how to present plans or tiers, which plan to highlight, an annual versus monthly toggle, a pricing page FAQ, why people visit pricing and leave, or whether to show prices at all. It covers how prices are shown, not what the price should be.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Pricing page optimization
@@ -11,65 +11,155 @@ People who open a pricing page are close to deciding. They leave when they canno
 
 **Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
-## Before you start (restate in four lines)
-1. The plans, prices, billing periods and what each includes.
-2. Who buys each plan today and which plan the business wants most people on.
-3. Numbers if any. Visits to pricing, clicks per plan, sign ups or sales per plan, the monthly to annual split.
-4. What cannot change. The prices themselves, the number of plans, the billing system.
+**Files in this skill**
+- [references/card-and-faq-guide.md](references/card-and-faq-guide.md) holds the checks for each part of a plan card, wording for the money, the question list, and quirks. Open it at step 4.
+- `scripts/plan_diff.py` shows which features really differ and works out the billed totals and savings.
 
-## The method
-1. **Try to choose.** Read the page as each kind of customer and time how long it takes to know which plan is yours.
-2. **Check the plan row** against the table.
-3. **Cut the comparison down.** List what actually differs between plans. Lead with the three to five differences that drive the choice and fold the full table away below.
-4. **Check the money.** The amount that will be charged, when, in which currency, with or without tax, and what happens at renewal.
-5. **List the doubts** under the plans as questions with short answers.
-6. **Give each plan the right button** for the next real step.
-7. **Write the changes** in order, then the test ideas.
+## Ground rules
+- **Done without asking.** Reading the page, switching currency and billing period, opening the first screen behind each button, running the script.
+- **Asked first.** Starting a trial, sending a sales form, any edit to prices, plans, terms or billing.
+- **Never done.**
+  - Recommending a price level. Say it is a pricing question and stop.
+  - Marking a plan "most popular" when it is not.
+  - A crossed out price that was never charged, or a deadline that does not end.
+  - A decoy plan that nobody should buy.
+  - Hiding renewal, overage, set up fees or notice periods.
+  - Answering a billing question from guesswork. Mark it "business to confirm".
+  - Promising a lift.
 
-## The plan row
-| Part | What good looks like |
+## Where facts come from
+1. The billing system or checkout, for what is really charged.
+2. The terms, for renewal, cancelling and refunds.
+3. The product's plan limits.
+4. The pricing page itself.
+5. Sales and support, for the questions people ask.
+
+Compare plan names, prices, limits and trial length on the pricing page, home page, checkout, terms, help pages and app store. List every difference with both places and ask which is right. Until answered, the new page carries a blank.
+
+## Step 1. Restate the job and pick the case
+Restate in four lines. Plans, prices and billing periods, who buys each and which one the business wants most people on, numbers (visits, clicks and sales per plan, yearly share), and what cannot change.
+
+| Case | What the page must do | Special checks |
+|---|---|---|
+| SaaS, self serve | Let people choose alone | Limits, billed total, trial end |
+| SaaS with a sales plan | Route big buyers without hiding the rest | What "Contact us" leads to, a from figure |
+| Usage based | Let people estimate a bill | Calculator or three worked bills, spending cap |
+| Services and agencies | Give the order of size | From price, example projects, what changes it |
+| Membership or subscription box | Make the commitment plain | First and later price, skip, cancel |
+| One product, one price | Justify it | No plan row. What is included, guarantee |
+| Free plan plus paid | Show when free stops being enough | The real limit and what happens at it |
+| Several products | Choose product first, then plan | Bundles explained by sum |
+
+**Ask only when the answer changes the work.** Default in brackets.
+- Which plan do most customers buy, and do they stay? (Mark no plan as popular until known.)
+- Can plan names change? (Yes as options, since names touch billing and help pages.)
+- Can prices be shown? (Yes, or a from figure.)
+
+## Step 2. Try to choose
+Take three real kinds of customer. For each, start at the top on a phone and note
+- seconds until you know which plan is theirs
+- the first fact you had to hunt for
+- what they would be charged today and in a year
+- the doubt that would stop them.
+
+More than about 30 seconds to a choice, or a choice you cannot defend, is a finding. Then press each plan's button and check that plan, price and period are carried to the next screen.
+
+**Places a quick pass misses.** Footnotes and stars, what the switch is set to on arrival, the comparison table on a phone, tooltips, tax shown only at checkout, the seat minimum, what is left out of the trial, prices in a second currency, the logged in upgrade page, and old prices in blog posts or ads.
+
+## Step 3. Find what really differs
+```
+python scripts/plan_diff.py plans.csv
+```
+Put a feature per row and a plan per column, with rows named `price monthly` and `price yearly` for the money. Then sort the rows that differ.
+
+| Kind of difference | Where it goes |
 |---|---|
-| Number of plans | Three or four in view. More than that go behind "see all plans" or a short chooser |
-| Names | Say who the plan is for ("Solo", "Team", "Agency"), not metals or adjectives |
-| One line under each name | The kind of customer and the main thing they get |
-| Recommended plan | One plan marked, with a true reason ("most teams choose this"). Only if it is true |
-| Price | The number to pay, per what, billed how. The billed total sits beside any "per month" figure |
-| Annual and monthly | A switch that shows the saving in money. The default is the one most customers pick, and the other is one tap away |
-| Feature list | Short, in the customer's words, grouped, with the differences easy to spot. "Everything in Team, plus" saves repetition |
-| Limits | Seats, usage and overage costs stated on the plan, not in the terms |
-| Button | The next real step for that plan ("Start free trial", "Buy now", "Talk to sales") |
-| Top plan with no price | A "from" figure or the things that set the price, and what happens after the form |
+| Decides the choice for most people (users, volume, one key ability) | On the cards. Three to five in all |
+| Matters to some | In the full comparison, grouped |
+| Same everywhere | One line, "All plans include" |
+| Nobody asks about it | Cut from the page, keep in help |
+| Two plans with nothing between them | Tell the business. The page cannot fix it |
 
-## Questions to answer under the plans
-- Can I cancel, and how
-- What happens when the trial ends, and do you need my card to start
-- Can I change plan later, and what happens to what I have paid
-- Are there set up fees, overage charges or taxes on top
-- Do you offer refunds
-- Which plan is right for my case (two or three short examples)
-- Is my data safe and who owns it
+To find the deciding ones, ask why customers moved up a plan. With no data, use what sales is asked, and say so.
 
-## Rules that matter
-- Show the price wherever the business can. A hidden price costs trust and sends buyers to rivals who show theirs. When prices truly depend on scope, show a starting figure or example projects.
-- "Per month" beside an annual charge always shows the amount billed and when it renews.
-- A crossed out price must be one that was really charged. A discount with a deadline must really end.
-- Do not invent a decoy plan nobody should buy. Every plan must be a fair choice for someone.
-- A free plan or trial says what happens at the end, in the same place as the button.
-- Feature names nobody outside the company understands get plain words or a short note.
-- On phones the plans stack. The recommended plan comes first and the comparison becomes a per plan list.
-- What the price should be is a pricing question, not a page question. Say so and stop there.
-- Never promise a lift.
+## Step 4. Check and score
+Checks for each line are in the reference file.
 
-## Output format
-1. Verdict in three sentences.
-2. The plan row table with pass or fail and the fix for each part.
-3. The short comparison. The differences that drive the choice.
-4. The rewritten plan cards as text, with names, one line each, price display and button, as options to confirm.
-5. The questions and answers to add, with any answer you could not know marked "business to confirm".
-6. Two or three test ideas written as hypotheses.
+| Part | Points | Full marks when |
+|---|---|---|
+| Choosing | 25 | Three customer types each find their plan in seconds, with names and one line each |
+| Money | 25 | Amount billed, when, currency, tax, renewal and fees are on the card or right below |
+| Differences | 15 | Three to five deciding differences, the rest folded |
+| Recommended plan and order | 5 | One, true, with its reason |
+| Buttons and next screen | 10 | Name the real step and carry the choice |
+| Questions answered | 10 | The real doubts, with facts confirmed |
+| Proof | 5 | Suits each plan's buyer, near the cards |
+| Phone and access | 5 | Cards stack well, switch and table usable by touch and keyboard |
 
-## Related skills
-`dark-pattern-check` (discounts, renewals and free trials), `trust-signals`, `signup-flow-optimization`, `ab-test-design`, `cro-audit`.
+Half marks when present but hard to find. 85 and above, test ideas. 65 to 84, ship fixes. Below 65, rebuild the plan row. **Caps.** A yearly charge shown only as a monthly figure, a fee found only in the terms, or a price that differs at checkout caps the score at 49.
+
+## Step 5. Make the judgement calls
+| Question | Choose | When |
+|---|---|---|
+| How many plans in view | 3, sometimes 4 | More go behind "see all plans" or a two question chooser |
+| Which period first | The one most customers pick | Always show the billed total for both |
+| Saving shown as | Money ("save 58 a year") | Percent as well when the sum is small |
+| Order | Cheapest first | Default. Dearest first can be tested, not assumed |
+| Highlight | The plan most customers of this kind buy and keep | True today, and the reason is given |
+| Highlight unknown | None, or "Best for teams of 2 to 10" | That describes fit, not popularity |
+| Price or no price | Show it | A from figure and what sets it, when scope decides |
+| Free plan | Quieter, but plainly there | It is a real offer |
+| Full comparison | Folded below | Always reachable, never the only place for a limit |
+
+## Step 6. Write the new page
+1. A heading that helps choose. "Pick a plan by team size", not "Simple pricing".
+2. The switch, with the saving in money.
+3. The cards as text. Name, who it is for, price with billed total, three to five lines, limits, button, line on trial or cancelling.
+4. "All plans include".
+5. One proof that suits a buyer at this point.
+6. The questions, hardest first.
+7. The full comparison.
+8. One last way to get help choosing.
+
+Offer two or three sets of plan names. Names say who it is for (Solo, Team, Agency) and avoid metals. Note that renaming touches invoices, help pages and existing customers.
+
+## Step 7. Check before handing over
+- Each customer type reaches the right plan on the new page.
+- Price, period, tax, renewal and trial end are stated once each and agree with checkout and terms.
+- Every "popular", saving and deadline is true today.
+- Unknown facts are blanks in one list, with who confirms them.
+- The price level was not touched, and any question about it was set aside in one line.
+
+After release, buy or start each plan in test mode, compare the first invoice with the card, check the phone view, and update other pages that carry old names or prices.
+
+## Output
+Written parts are short bullets. Checks, comparison and actions are tables.
+1. **Verdict** in three sentences.
+2. **Choosing test.** `Customer | Plan found | Seconds | Doubt left`
+3. **Plan row check.** `Part | Now, with quote | Pass or fault | Fix | Points`
+4. **Deciding differences.** `Difference | Plan 1 | Plan 2 | Plan 3`
+5. **Money table.** `Plan | Shown | Billed | When | Renews | Fees`
+6. **New cards as text**, with name options.
+7. **Questions and answers**, unknowns marked "business to confirm".
+8. **Action list.** `Priority | Change | Who | Effort | Metric`
+9. **Test ideas**, two or three.
+10. **Still open**, and anything set aside as a pricing question.
+
+## Illustration
+**A gym with a monthly price and a yearly contract, a situation most people know.** All numbers illustrative.
+- **Card before.** "Only 25 a month."
+- **What is missing.** 12 month minimum, 40 joining fee, 300 owed over the year.
+- **Card after.** "25 a month for 12 months. 40 to join. 340 in the first year. Or 35 a month, stop any time."
+- **Why it can hold up.** People who would have left on finding the contract choose the second line, and fewer who sign feel tricked. Watch sign ups, early cancellations and complaints together.
+
+## Hand-offs
+| When | Run next | Give it |
+|---|---|---|
+| Sales, trials, renewals on the page | `dark-pattern-check` | The new card wording |
+| Buttons lead to sign up | `signup-flow-optimization` | Plan carried or not, trial facts |
+| Proof is thin | `trust-signals` | Buyer type for each plan |
+| Several sound layouts | `ab-test-design` | Paid orders and revenue per visitor |
+| Visitors leave and nobody knows why | `conversion-research` | Page and question to ask |
 
 ## Limits
-Say whether you saw the live page, that billing behaviour was taken from the page and not tested, and which facts the business still has to confirm.
+Say whether you saw the live page, which countries and currencies, that billing was read and not tested, which facts the business must confirm, and that the price level was not reviewed.
