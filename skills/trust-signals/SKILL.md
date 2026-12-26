@@ -159,10 +159,10 @@ Written parts are short bullets. Claims, faults, doubts and collection are table
 9. **Still open.**
 
 ## Illustration
-**Zappos, widely known for free returns within a year.**
+**Zappos, a shoe shop whose returns page promises free returns in the United States within 60 days** (read 26 December 2026).
 - **The doubt.** "Shoes bought online may not fit."
 - **Why this proof fits.** It takes the risk away from the shopper, which no testimonial can do. It answers the exact fear at the moment of choosing a size.
-- **For a small shop.** The same shape at a size it can afford, such as 60 days with a printed label in the box, stated beside the size picker. It must be honoured, or the reviews will soon say otherwise.
+- **For a small shop.** The same shape at a size it can afford, such as 30 days with a printed label in the box, stated beside the size picker. It must be honoured, or the reviews will soon say otherwise.
 
 ## Hand-offs
 | When | Run next | Give it |

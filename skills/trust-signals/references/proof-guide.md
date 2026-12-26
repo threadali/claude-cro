@@ -52,7 +52,7 @@ Ask after the moment of value. Delivery plus time to use it, job finished, first
 > Hi [name], you have had [product] for two weeks. Would you leave an honest review, good or bad? It helps others decide. [link to profile]
 > It helps most if you mention what you use it for and anything that surprised you.
 
-- Same message to everyone, one reminder, no reward tied to a good score.
+- Same message to everyone, one reminder, no reward tied to a good score. For Google reviews offer no reward at all, since its policy bans any incentive.
 - Sending happy people to the public page and unhappy ones to a private form is filtering. Google's review policy forbids it, and so may the law.
 - Reply to poor ones within a few days. What happened, what was put right, how to reach a person. No private details.
 
@@ -74,11 +74,11 @@ Ask by call or email, and write down the exact words.
 | A sample or trial | Let them judge |
 | The terms | A guarantee you can honour |
 | Standards | Materials or parts with their own checkable certificates |
-| First customers | "Our first 20 customers get [x] in return for honest feedback", labelled as such |
+| First customers | "Our first 20 customers get [x] in return for honest feedback", labelled as such. Use it on your own site and not for Google reviews, where any incentive is banned |
 | Openness | "We opened in March. Here is what we have done so far" |
 
 ## Rules to know about
-Pointers, not legal advice. Check the current text.
+Pointers, not legal advice. Checked against official pages on 26 December 2026. Check the current text.
 - **European Union.** A shop that shows consumer reviews must say whether and how it checks that they come from real buyers. Fake reviews are banned (Directive (EU) 2019/2161).
 - **United Kingdom.** The Digital Markets, Competition and Consumers Act 2024 bans fake reviews and hiding that a review was rewarded.
 - **United States.** The Federal Trade Commission's rule on consumer reviews and testimonials (16 CFR Part 465, in force since October 2024) bans fake reviews, paying for a set opinion and suppressing bad ones.
