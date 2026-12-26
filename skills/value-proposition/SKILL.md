@@ -2,63 +2,171 @@
 name: value-proposition
 description: Sharpen what a page offers and why someone should choose it, with a five second test, a value proposition built from customer words, three headline and subheadline options from different angles and a check that a competitor could not say the same thing. Use when asked to fix or write a value proposition, write or test a headline, improve a hero section, explain what makes a product different, fix a page that people do not understand, a unique selling proposition, positioning on a homepage or landing page, or why visitors leave in the first few seconds.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Value proposition
 
-If a visitor cannot tell what is on offer and why it is the better choice, nothing further down the page matters. This skill turns what the business knows about its customers into a first screen that a stranger understands in five seconds.
+If a visitor cannot tell what is on offer and why it is the better choice, little further down the page matters. This skill turns what the business knows about its customers into a first screen that a stranger understands in five seconds.
 
 **Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
-## Before you start (restate in five lines)
-1. Who the customer is and the job they want done.
-2. What they use today instead (a rival, a spreadsheet, doing nothing).
-3. What is different about this offer, and whether the customer cares about that difference.
-4. The proof that exists. Numbers, reviews, names, years, guarantees.
-5. Where the words will go (homepage, landing page, product page) and what traffic arrives there.
+**File in this skill.** [references/workbook.md](references/workbook.md) holds the customer word sheet, the five second test script, headline patterns by angle, a list of empty words with repairs, and worked before and after lines. Open it at steps 2, 4 and 6.
 
-## The method
-1. **Collect the customer's words.** Reviews, survey answers, sales calls and support tickets. With none available, say so and mark every line as a draft to be checked with customers. `conversion-research` shows how to collect them.
-2. **Run the five second test on the current page.** Show the first screen for five seconds and ask what the company sells, who it is for and what to do next. Do it with five people who do not know the business, or reason through it honestly when no one is available and say that no one was asked.
-3. **Fill the frame.** For (who) that (need), (product) is the (category) that (outcome). Unlike (alternative), it (difference), shown by (proof). This is a working tool and never appears on the page.
-4. **Turn the frame into a first screen.** A headline, a supporting line, up to three short benefit points, one piece of proof and a call to action.
-5. **Write three versions from different angles** using the table below.
-6. **Run the four checks** on each version and drop any that fail.
-7. **Say how to choose.** A five second test with five to ten people is enough to drop the weak one. A headline A/B test needs the traffic that `ab-test-design` works out.
+## Ground rules
+- **Done without asking.** Reading the site, rivals' public pages and public reviews, writing options.
+- **Asked first.** Showing drafts to customers, publishing, changing the offer, naming a rival on the page.
+- **Never done.**
+  - Inventing a difference, number, customer phrase or award.
+  - Offering one headline as the answer. The person picks.
+  - Promising something the product does for only some buyers, without saying so.
+  - Quoting a made up test. If nobody was asked, say so.
 
-## Angles
+## Where facts come from
+1. Customers' own words. Reviews, calls, surveys, tickets.
+2. The product as it works today.
+3. Proof that can be shown.
+4. Rivals' current pages, with the date read.
+5. The team's view of why people buy.
+
+When the team says people buy for one reason and customers name another, show both with counts, lead with the customers' reason, and ask. When the site, sales deck and product disagree on what it does, list the versions and leave the claim out until settled.
+
+## Step 1. Restate the job and pick the case
+Restate in five lines. The customer and the job they want done, what they use today, what is different and whether they care, the proof, and where the words go with what traffic arrives.
+
+| Case | Lead with | Trap |
+|---|---|---|
+| Known problem, many rivals | The difference, with proof | Saying what all of them say |
+| Known problem, few know you | The outcome plus the category word | A clever name with no category |
+| New kind of product | The old way it replaces | Teaching a new term in the headline |
+| Several kinds of customer | The job they share, then paths for each | A line vague enough for everyone |
+| Local service | Service, place, speed or price certainty | "Quality you can trust" |
+| Shop with many products | What kind of shop and why here | A rotating sale banner |
+| Company brand page | What you do, for whom | A mission line |
+| Two sided marketplace | The side this page is for | Speaking to both at once |
+
+**Ask only when the answer changes the work.** Default in brackets.
+- Which customer matters most? (The one who buys most and stays.)
+- What would they do if you did not exist? (Take the most common answer in reviews, or doing nothing.)
+- Is the main difference true for all plans? (Assume no, and qualify it.)
+
+## Step 2. Collect the words
+Aim for 20 or more phrases from at least 10 people. Sort each one in the word sheet as wanted, worried, tired of, chose because, or compared with. Keep exact wording, source and date.
+- Phrases said by three or more people are candidates for the headline.
+- Phrases with a time, number or scene ("I stopped dreading tax time") beat adjectives.
+- Look for the word customers use for the product itself. It often differs from yours.
+
+With no customer words, write `skipped: customer words (none supplied)`, use public reviews of rivals for doubts and wishes only, and mark each option "draft, check with customers".
+
+## Step 3. Diagnose the current first screen
+Run the five second test with five people who do not know the business, using the script in the workbook. With nobody available, reason it through and write "reasoned, nobody asked".
+
+| Question | Pass when | Fault points to |
+|---|---|---|
+| What do they sell? | 4 of 5 say it in their own words | Missing category word |
+| Who is it for? | 4 of 5 name the right people | Missing audience |
+| Why this one? | 3 of 5 repeat a specific reason | No difference, or it is too low |
+| What would you do next? | 4 of 5 name the button | Weak or competing actions |
+
+**Places a quick pass misses.** The page title and description in search results, the link preview in chats, the first line of the app store page, the text beside the logo, the picture (which may tell another story), the headline cut off on a phone, and other pages where visitors land first.
+
+## Step 4. Fill the frame
+For **(who)** that **(need)**, **(product)** is the **(category)** that **(outcome)**. Unlike **(what they use now)**, it **(difference)**, shown by **(proof)**.
+
+This is a working tool and never appears on the page. Check each slot.
+
+| Slot | Good | Fault |
+|---|---|---|
+| Who | People you could pick out of a crowd | "Businesses" |
+| Need | A moment or task | "Growth" |
+| Category | A word they would search | A term you made up |
+| Outcome | Something they would tell a friend | A feature |
+| What they use now | The real habit, often a spreadsheet or nothing | Only named rivals |
+| Difference | True, wanted and hard to copy | "Easy to use" |
+| Proof | A fact that opens | An adjective |
+
+**Test the difference.** List the top three to five candidates and give each 0 to 2 for wanted (customers mention it), true (provable today), and rare (rivals do not say it). Lead with one that scores 5 or 6. If none reaches 4, say plainly that wording cannot fix it, and suggest a change to the offer, such as a guarantee, speed promise or narrower audience.
+
+## Step 5. Compare with the alternatives
+Read the first screens of three to five rivals. Write each headline, the promise under it and the proof.
+- A promise that three of them make is the price of entry. Do not lead with it.
+- A thing customers ask for and nobody promises is an opening, if you can do it.
+- Look at how the category is named, and use the common word.
+- Never copy wording. Note the date read.
+
+## Step 6. Write three first screens
+Each from a different angle, with a headline, a line below, up to three short points, one proof, a button and a risk line.
+
 | Angle | Leads with | Fits when |
 |---|---|---|
-| Outcome | The result the customer gets | The problem is well known and the outcome is wanted |
-| Pain removed | The thing they are tired of | The customer feels the problem daily |
-| Proof | A number, a name or a count of customers | Trust is the main doubt |
-| Difference | What rivals cannot say | The visitor is comparing options |
-| Speed or ease | How little time or effort it takes | The task is seen as hard or slow |
+| Outcome | The result they get | The problem is known and the outcome wanted |
+| Pain removed | The thing they are tired of | They feel it every week |
+| Proof | A number, name or count | Trust is the main doubt |
+| Difference | What rivals cannot say | They are comparing |
+| Speed or ease | How little time or effort | The task is seen as hard |
+| For whom | The audience by name | The audience is narrow and used to general tools |
 
-## The four checks
-- **The swap check.** Put a competitor's name on the headline. If it still reads true, it says nothing.
-- **The so what check.** Read each claim and ask "so what". Keep asking until the answer is something the customer wants.
-- **The spoken check.** Read it aloud. If nobody would say it to a friend, rewrite it.
-- **The customer word check.** At least the key phrase comes from something a customer said.
+- Headlines are normally 4 to 12 words, and longer when a true qualifier needs it.
+- The headline holds one idea. The second goes below.
+- Category word appears in the headline or the line below.
+- Start with the reader or the result, not with the company name or "Welcome".
+- Read it as cut off on a phone at about 390 px. The first words must carry the sense.
 
-## Rules that matter
-- Clear beats clever. A visitor should never have to work out what a headline means.
-- One idea per headline. The second idea goes in the line below.
-- Do not open with the company name, "Welcome" or a mission statement.
-- A number in a headline must be true, current and backed on the page.
-- The headline must fit the traffic. A visitor from a search for a problem needs the problem named. A visitor who knows the brand needs the reason to act now.
-- The person picks the version. Options are suggestions until confirmed.
+## Step 7. Score each version
+| Check | How | Points |
+|---|---|---|
+| **Clear** | A stranger can say what it is and who for | 25 |
+| **Swap** | Put a rival's name on it. It should stop being true | 20 |
+| **So what** | Ask "so what" of each claim until the answer is something they want. It should already say that | 15 |
+| **Customer word** | The key phrase, or its close meaning, came from a customer | 15 |
+| **True and proven** | Every claim has proof on the page | 15 |
+| **Spoken** | You could say it to a friend without blushing | 10 |
 
-## Output format
-1. What the current first screen says to a stranger, and what is missing.
-2. The filled frame, marked as a working draft.
-3. Three first screen versions, each with headline, supporting line, benefit points, proof and button text, and the angle used.
-4. The result of the four checks for each version.
-5. How to choose between them with the traffic available.
+Full, half or none for each, with a reason. 80 and above goes forward. 60 to 79 gets one rewrite. Below 60, or none on "clear" or "true and proven", is dropped. Score the current first screen as well, for comparison.
 
-## Related skills
-`conversion-research`, `landing-page-optimization`, `trust-signals`, `ab-test-design`.
+## Step 8. Say how to choose
+| Situation | Choose by |
+|---|---|
+| Need to drop a weak one | Five second test with 5 to 10 people per version, each sees one |
+| Two strong versions, enough traffic | A/B test on the goal, sized by `ab-test-design` |
+| Little traffic | Ship the top scorer, compare whole weeks before and after |
+| Ads are running | Try the angles as ad texts first. Clicks show interest, not sales |
+| Sales calls happen daily | Say each line on calls for a week and note which one gets "tell me more" |
+
+## Step 9. Check before handing over
+- Each version uses a different angle and names it.
+- No claim lacks proof or a "to confirm" mark.
+- The customer phrases used are listed with their source.
+- The options also work as page title and link preview.
+- The current version's strengths, if any, were kept.
+
+After it ships, repeat the five second test and line up ads, page title, app store text and social profiles with the new words.
+
+## Output
+Written parts are short bullets. Diagnosis, scores and words are tables.
+1. **What the page says now** to a stranger, and what is missing, in three sentences.
+2. **Diagnosis table.** `Question | Answer given | Pass or fault | How known`
+3. **Word sheet**, the ten most useful phrases.
+4. **Frame**, marked working draft, and the difference scores.
+5. **Three first screens** in full, each with its angle.
+6. **Score table** for the current screen and the three.
+7. **Recommendation** in one line, left open for the person to pick.
+8. **How to choose** with the traffic there is.
+9. **Still open.** Facts and proof to confirm.
+
+## Illustration
+**The first iPod, remembered for "1,000 songs in your pocket".**
+- **Frame.** For people who love music and carry it, a music player that holds a whole collection. Unlike CD and small players, it fits in a pocket and takes the lot.
+- **Why it works.** A number, a scene and a size, all in words people use. The storage figure in gigabytes was the feature. The songs were the outcome.
+- **Swap check.** At that time few rivals could have said it and been believed. Today any phone could, so the same line would fail. A value proposition has a use by date.
+
+## Hand-offs
+| When | Run next | Give it |
+|---|---|---|
+| The first screen is agreed | `landing-page-optimization` | The chosen version and frame |
+| Proof is missing | `trust-signals` | Claims to back |
+| No customer words | `conversion-research` | The blanks in the word sheet |
+| Two versions tie | `ab-test-design` | Both, with traffic and rate |
 
 ## Limits
-Say whether real customer words were available, whether the five second test was run with people or reasoned, and which proof points still need to be confirmed by the business.
+Say whether real customer words were used, whether the five second test was run or reasoned, when rivals were read, and which facts the business still has to confirm.
