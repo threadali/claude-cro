@@ -12,7 +12,8 @@ Ideas are cheap and traffic is not. A site can only run so many honest tests in 
 **Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 **Files in this skill**
-- [references/running-the-program.md](references/running-the-program.md) holds the scoring examples, meeting rhythm, log, and what to do when the plan meets real life.
+- [references/running-the-program.md](references/running-the-program.md) holds the scoring examples, meeting rhythm, log, how much testing a page can carry, a worked quarter, and what to do when the plan meets real life.
+- [references/plan-checks.md](references/plan-checks.md) holds every check on the ideas, piles, scores, traffic, calendar and monthly review, each with its fault and fix, and a block for each kind of program. Open it from step 2 on.
 - `scripts/score_backlog.py` adds up scores, sizes each test on its page's traffic and lays out the weeks.
 
 ## Ground rules
@@ -108,6 +109,8 @@ Columns are listed at the top of the script. Use the visitors who would really s
 | 5 to 8 weeks | Plan only high scores. It blocks the page for a long time |
 | Over 8 weeks | No test. Bolder version, busier page, or ship and compare |
 
+The script places tests by rank and page only. It does not know that two pages share the same shoppers, that a score is under 15, or that weeks should stay free. Correct for these by hand, as in the worked quarter in the program file.
+
 Roughly, tests a page can carry in a quarter is 13 divided by run time plus one week between. Say the number plainly, and cut the list to it. If a page can carry none, say that as well.
 
 ## Step 6. Lay out the quarter
@@ -132,6 +135,7 @@ Roughly, tests a page can carry in a quarter is 13 divided by run time plus one 
 Half marks for a part based on assumed numbers. 80 and above, start. 60 to 79, close the gaps first. Below 60, spend the first month on tracking, fixes and research.
 
 ## Step 8. Check before handing over
+- Groups 1 to 6 of the plan checks are marked, and each fault is mended or listed under still open.
 - Every idea given appears in one pile, with a reason.
 - Each score has its reason, and nobody's title is one.
 - The number of tests matches the traffic sums.

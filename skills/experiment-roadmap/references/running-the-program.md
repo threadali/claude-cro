@@ -51,3 +51,44 @@
 - **Averages hide the peak.** A shop that earns a third of its year in six weeks should learn before them.
 - **Shared templates.** A test on one product page may run on all of them, which gives more traffic and more risk.
 - **Tool limits.** Some tools count each visitor against a paid monthly limit. Check it before planning the quarter.
+
+## How much testing a page can carry
+Weeks for one test with two versions, worked out with the formula in the script (95 percent confidence, 80 percent power, equal split, at least two weeks). It assumes that each monthly visitor is a new person, so real runs on sites with many regulars take longer.
+
+| Current rate and lift to detect | 3,000 a month | 10,000 | 30,000 | 100,000 |
+|---|---|---|---|---|
+| 1%, lift of 20% | 124 | 38 | 13 | 4 |
+| 1%, lift of 40% | 34 | 11 | 4 | 2 |
+| 3%, lift of 20% | 41 | 13 | 5 | 2 |
+| 3%, lift of 40% | 11 | 4 | 2 | 2 |
+| 5%, lift of 20% | 24 | 8 | 3 | 2 |
+| 10%, lift of 20% | 12 | 4 | 2 | 2 |
+
+Anything over 8 is not a test. Read along the row to see why a busier page, a step nearer the money (with its higher rate) or a bolder change rescues an idea.
+
+## A worked quarter
+Six ideas from an invented shop, all figures illustrative, run with `python scripts/score_backlog.py ideas.csv --weeks 13 --builds-month 2`.
+
+```
+ #  Idea                                Page         Ev Re Im Ea  Sum  Weeks  Note
+ 1  Returns line by the total           checkout      5  5  4  5   19      4  weeks 1 to 4
+ 2  Delivery cost on product page       product       4  5  4  4   17      6  weeks 1 to 6
+ 3  Guest checkout first                checkout      4  4  5  2   15      6  weeks 6 to 11
+ 4  Size help beside the picker         product       4  3  4  3   14      4  weeks 8 to 11
+ 5  New homepage headline               home          1  4  3  5   13      8  research first, no evidence yet
+ 6  Comparison table                    pricing       3  3  3  3   12     20  too little traffic for a test (6,719 per version)
+```
+
+The script places what fits. A person still has to read it.
+- **Ideas 1 and 2 overlap, and both are judged on orders.** The same shoppers pass both pages. The careful choice is to run them one after the other. That leaves room for about two tests and not four.
+- **Idea 4 scores 14,** which is "next in line" in step 4. It keeps its place only if nothing at 15 or above is ready.
+- **Nothing is left free.** Weeks 12 and 13 are the only slack, less than a fifth. Drop idea 4 and use the time for research.
+- **Idea 5 needs an afternoon and not a test.** A five second test gives it evidence.
+- **Idea 6 is shipped and compared,** if the question from sales is well founded.
+- **What to tell the owner.** "Two trustworthy answers this quarter, starting with the returns line. The rest are fixes and research."
+
+## Giving a no without losing people
+- Thank them for the problem, and separate it from the cure.
+- Show the row, the lowest score and what would raise it.
+- Offer the cheapest next step with a date.
+- Tell them when the list is next looked at, and keep to it.
