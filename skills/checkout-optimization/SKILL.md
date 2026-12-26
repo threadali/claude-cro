@@ -65,7 +65,7 @@ On a phone first, as a new customer, from a product page to the payment screen. 
 **Places a quick pass misses.** The cart drawer as well as the cart page, a mixed cart with one sold out item, a wrong discount code, an address in a second country, the order summary folded away on phones, the express buttons with a discount applied, the message after a declined card, and the delivery promise in the confirmation email.
 
 ## Step 3. Find the leak
-Lay out the counts. `conversion-research` has `funnel_loss.py` for this. Then read the losses with this table.
+Lay out the counts. The script `../conversion-research/scripts/funnel_loss.py` does this from a CSV with a column per device. If that skill is not installed, work the sums out by hand. Then read the losses with this table.
 
 | Loss between | Usual causes | Not always a fault |
 |---|---|---|

@@ -131,7 +131,7 @@ Keep a random share of eligible visitors who never see it, normally 10 to 20 per
 | Sign ups that open or buy in 30 days | Are they real? |
 | Unsubscribes and spam complaints | Did we promise something else? |
 
-Read the difference with `ab-test-analysis`, giving the planned share in `--split`.
+Read orders with `../ab-test-analysis/scripts/ab_significance.py`, giving the planned share in `--split`, and revenue with `money_test.py` in the same folder.
 
 | Result | Do |
 |---|---|
@@ -165,7 +165,7 @@ Written parts are short bullets. Findings, plan and measures are tables.
 ## Illustration
 **Booking.com, long known for lines such as rooms left and people looking.** A teaching example, not a check of its present site.
 - **The idea to keep.** A message shown at the moment it helps the decision.
-- **The risk.** Several messages at once, or counts that are not plain about what they count. European consumer authorities have pressed travel sites on exactly this.
+- **The risk.** Several messages at once, or counts that are not plain about what they count. In December 2019 the European Commission announced that Booking.com had agreed to make such messages clearer.
 - **For a small hotel.** One bar on the room page. "2 rooms left for your dates", taken from the live booking system, and nothing when there are plenty.
 
 ## Hand-offs

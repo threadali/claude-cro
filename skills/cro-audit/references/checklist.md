@@ -75,10 +75,4 @@ Mark each line pass, fault, not checked or does not apply. Each line reads **che
 - **Phone numbers open the dialler.** Fault when the number is plain text or an image.
 
 ## Extra checks by page type
-- **Homepage.** Each main visitor type finds its path in one press. The menu words match the words visitors use. The main action is not "Contact us" when people come to learn a price.
-- **Local service.** Towns served, opening hours, call out or minimum fee, reviews from the same area, and what to do outside hours.
-- **Product.** Total cost, delivery date and returns sit beside the button. See `product-page-optimization`.
-- **Pricing.** The billed total sits beside any monthly figure. See `pricing-page-optimization`.
-- **B2B.** A page the visitor can forward to a colleague, with security, set up time and contract terms for the people who were not in the room.
-- **Donation.** What a given amount pays for, one off or monthly clearly separated, and nothing ticked in advance.
-- **Blog or guide.** One next step that fits the topic, placed where the reader finishes a thought.
+Walk the matching path in [page-type-walkthroughs.md](page-type-walkthroughs.md) as well.

@@ -13,6 +13,7 @@ Walk the path a visitor takes, find where and why they stop, and return a ranked
 
 **Files in this skill**
 - [references/checklist.md](references/checklist.md) holds every check with its fault and its fix. Open it at step 4.
+- [references/page-type-walkthroughs.md](references/page-type-walkthroughs.md) holds the path to walk for each kind of page. Open the matching part at step 2.
 - [references/fix-methods.md](references/fix-methods.md) holds the way to make each kind of fix, and the quirks that spoil audits. Open it at step 7.
 - `scripts/page_facts.py` counts links, buttons, fields, headings, images and suspect phrases in a saved page.
 
@@ -88,7 +89,7 @@ python scripts/page_facts.py saved-page.html --goal quote --goal tel:
 `--goal` takes a word found in the text or link of the page's one action. The script counts and points. It cannot see layout, colour or meaning, so read the text around every phrase it raises before reporting it. With no page access, work from the pasted copy and list the checks that were not possible.
 
 ## Step 3. Find the leak in numbers
-- Lay the steps out with people reaching each one in the same period. `conversion-research` has a script for this, `funnel_loss.py`.
+- Lay the steps out with people reaching each one in the same period. The script `../conversion-research/scripts/funnel_loss.py` does this from a CSV.
 - Work out the loss in people first and in percent second. The step losing the most people who were close to paying gets the deepest look.
 - Split by phone and desktop, then by source. A group converting at half the rate of another points at a cause.
 - Check the numbers before trusting them.

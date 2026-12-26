@@ -105,7 +105,7 @@ Ask "can the account exist without this?"
 | Holds money, health or other people's data | Confirm first, and make it quick with a code on the same screen |
 | Heavy abuse today | Confirm first, or a stronger silent check |
 
-Check every remaining screen against the reference file.
+Check every remaining screen against the reference file. With a saved copy of the sign up page, the script `../form-optimization/scripts/form_fields.py` lists missing labels, autofill and keyboard faults. If that skill is not installed, write `skipped: field script (form-optimization not installed)` and check by hand.
 
 ## Step 5. Card before the trial or not
 Asking for a card usually gives fewer trials, and a larger share of them pay. Not asking does the reverse. Compare **paying accounts per 100 visitors after the first or second bill**, with refunds and support load beside it.

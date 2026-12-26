@@ -77,7 +77,7 @@ On a phone at about 390 px, note where each is answered and how many screens dow
 Each is **by the button**, **on the page but far**, **on another page** or **not answered**. Every one that is not by the button is a finding.
 
 ## Step 4. Check each part
-Use [references/part-checks.md](references/part-checks.md) and score as you go.
+Use [references/part-checks.md](references/part-checks.md) and score as you go. With a saved page, `../cro-audit/scripts/page_facts.py` counts pictures without alt text, dead links and how many words come before the price. If that skill is not installed, write `skipped: page counts (cro-audit not installed)`.
 
 | Part | Points | Full marks when |
 |---|---|---|

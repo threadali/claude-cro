@@ -13,6 +13,7 @@ A test is only worth running if it can tell a real change from noise. That is de
 
 **Files in this skill**
 - [references/setup-and-quality.md](references/setup-and-quality.md) holds the launch checks, the tracking checks, the variant brief template and the tool quirks.
+- [references/example-plan.md](references/example-plan.md) shows a full plan and a no go answer. Open it before writing the output.
 - `scripts/sample_size.py` gives visitors and run time for a chosen lift.
 - `scripts/detectable_lift.py` turns it round. It shows the lift a page can detect in each number of weeks, and sizes money metrics.
 

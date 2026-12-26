@@ -13,6 +13,7 @@ A landing page has one job. It takes a visitor who clicked a promise and gets th
 
 **Files in this skill**
 - [references/section-guide.md](references/section-guide.md) holds the checks and the writing method for every section, with wording patterns. Open it at step 5.
+- [references/traffic-sources.md](references/traffic-sources.md) holds what each traffic source needs from the page, and a filled example. Open it at step 1.
 - `scripts/message_match.py` lists which words, numbers and prices of an ad are missing from the page.
 
 ## Ground rules
