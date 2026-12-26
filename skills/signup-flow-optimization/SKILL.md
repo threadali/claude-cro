@@ -163,7 +163,7 @@ Written parts are short bullets. Flow, checks and actions are tables.
 9. **Still open.**
 
 ## Illustration
-**Duolingo, widely known for letting people try a lesson before creating a profile.**
+**Duolingo, which moved its sign up screen back a few steps and reported about 20 percent more daily users** (its growth lead in First Round Review).
 - **What it shows.** Value first, account second. The account then has a purpose, which is keeping progress.
 - **When it carries over.** Products where a result needs no private data, such as editors, calculators, search and learning.
 - **When it does not.** Banking or health, where identity comes first. There the lesson becomes "show the steps and time needed before asking".

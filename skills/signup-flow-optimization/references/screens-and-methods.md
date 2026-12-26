@@ -7,7 +7,7 @@
 
 ## The form
 - **Fields.** Email, then password or link. `autocomplete="email"` or `username`, and `new-password`.
-- **Password.** Rules in view before typing and ticked off live. A show button. Pasting is allowed. Long phrases are accepted. NIST guidance (SP 800-63B) favours length and checks against known leaked passwords over forced symbols and regular changes.
+- **Password.** Rules in view before typing and ticked off live. A show button. Pasting is allowed. Long phrases are accepted. NIST guidance (SP 800-63B, revision 4, read 26 December 2026) asks for at least 15 characters when the password is the only check and 8 when there is a second one. It wants a check against known leaked passwords, and no forced symbols or regular changes.
 - **Outside sign in.** Offer the one to three the audience uses. Google suits most, Microsoft suits offices, Apple suits iPhone apps, GitHub suits developers. Company single sign on belongs behind "Use company sign in".
 - **Say what is taken** from the outside account, and ask for the least.
 - **Existing account** link is visible, and entering a known email leads to sign in with the email filled.
