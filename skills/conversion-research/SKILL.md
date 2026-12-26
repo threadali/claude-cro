@@ -13,6 +13,7 @@ Numbers show where people leave. Watching and asking show why. This skill does b
 
 **Files in this skill**
 - [references/methods.md](references/methods.md) holds the way to run each method, the coding sheet for recordings, question wording and tool quirks. Open the part you need.
+- [references/evidence-checks.md](references/evidence-checks.md) holds every check on the evidence with its fault and fix, method by method, then for the problem list and for each kind of business. Run it before step 7.
 - `scripts/funnel_loss.py` counts the loss per step and compares groups.
 
 ## Ground rules
@@ -126,7 +127,7 @@ Read at least 50 items from the business's own reviews and 50 about rivals, then
 **Places a quick pass misses.** Refund and return reasons, one line answers to order emails, failed payment logs, zero result searches, questions under a product, comments on ads, calls that ended in "I will think about it", and the words people use in the subject line of a support email.
 
 ## Step 7. Build and rank the problem list
-One row per problem, in the visitor's terms ("Cannot tell whether the course has a payment plan"), not as a missing feature.
+First run the group for each method you used in [references/evidence-checks.md](references/evidence-checks.md). Drop, repair or mark down any source that fails. Then write one row per problem, in the visitor's terms ("Cannot tell whether the course has a payment plan"), not as a missing feature.
 
 | Points | Sources that agree | How near the money | People affected | How sure of the cause |
 |---|---|---|---|---|
@@ -143,6 +144,7 @@ Three to five, one per top problem. "Because we saw (evidence with count), we be
 - Every loss is given in people and in percent, with dates and source.
 - Every finding says how many sessions, answers or interviews it rests on.
 - Every quote is word for word, sourced, and free of personal data.
+- Each source passed its evidence checks, or its fault is stated beside the finding.
 - At least two kinds of source were used, or the report says why not.
 - The list says what would prove the top finding wrong.
 - What could not be learned is written down with the cheapest next step.
@@ -153,9 +155,10 @@ Written parts use short bullets. The funnel, problem list and word bank are tabl
 2. **Funnel table.** `Step | People | From last step | Lost | Weaker group | Gap in people`
 3. **Problem list.** `Rank | Problem | Step | Who | Evidence with counts | Score | Fix, test or watch`
 4. **Word bank.** `Exact phrase | Type | Source and date | People who said it`
-5. **Hypotheses**, three to five.
-6. **Not learned yet**, with the next step for each.
-7. **Method note.** Dates, samples, sessions skipped, and each `skipped: <source> (<reason>)`.
+5. **Keep.** What buyers praised or used, so that no change removes it.
+6. **Hypotheses**, three to five.
+7. **Not learned yet**, with the next step for each.
+8. **Method note.** Dates, samples, sessions skipped, evidence faults, and each `skipped: <source> (<reason>)`.
 
 When nothing has been collected yet, return a dated plan. Each day has the method, the sample, the question it answers and the file it produces.
 
