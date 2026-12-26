@@ -2,7 +2,7 @@
 name: form-optimization
 description: Get more people to finish a lead, contact, quote, demo or booking form, with a keep, cut or ask later decision for every field, fixes for labels, validation and error messages, a multi step layout where it helps, mobile keyboard and autofill settings, and the tracking needed to see where people give up. Use when asked for form optimization, form CRO, form abandonment, too many form fields, a lead form or contact form that does not convert, multi step forms, form validation and error messages, form UX, or how to get better quality leads from a form.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Form optimization
@@ -11,73 +11,184 @@ A form is the last few seconds before a lead exists. This skill goes through it 
 
 **Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
-## Before you start (restate in four lines)
-1. The form, where it sits and what happens to a submission (who replies, how fast, through which tool).
-2. Every field in order, with required or optional.
-3. Numbers if any. Views, starts, completions, and the split by device.
-4. The real problem. Too few leads, or too many poor ones.
+**Files in this skill**
+- [references/field-guide.md](references/field-guide.md) holds the decision and exact settings for each common field, error wording, and build quirks. Open it at steps 3 and 5.
+- `scripts/form_fields.py` lists every field in a saved page with its missing label, type, autofill and keyboard settings.
 
-## The method
-1. **Fill it in yourself** on a phone and on a desktop. Make a mistake on purpose in each field and read the error.
-2. **Judge every field** with the three questions below and give it a decision.
-3. **Fix the order.** Easy questions first, contact details after the visitor has invested a little, anything sensitive last with a reason beside it.
-4. **Decide on steps.** One screen for up to about five easy fields. Several steps when there are more, when the questions branch, or when some are sensitive.
-5. **Fix the mechanics** using the table.
-6. **Fix what happens after.** The thank you screen says what happens next and when, and offers one useful next step.
-7. **Set up tracking** so the next review rests on numbers.
+## Ground rules
+- **Done without asking.** Reading the form, sending it empty, typing wrong values to see errors without completing the send, saving the page, running the script.
+- **Asked first.** Any complete send, even with test details, because it may reach a person or start emails. Any edit to the live form or to where it sends.
+- **Never done.**
+  - Deleting stored submissions or a field that already holds data. Hide or make it optional.
+  - Removing a field that the law or the service needs. Explain it instead.
+  - Ticking a marketing consent box in advance, or hiding consent inside the terms.
+  - Loosening bot or abuse protection without a replacement.
+  - Promising a completion rate.
 
-## Three questions for every field
-| Question | If the answer is no |
+## Where facts come from
+1. The form as used, on a phone and a desktop.
+2. Form tracking and the lead system. Starts, errors by field, completions, which leads were qualified.
+3. The person who replies to leads, for what each answer is used for.
+4. The saved page code, for settings.
+5. The business owner's opinion of what is needed.
+
+When sales says a field is vital and nobody can show the last time it changed a reply, record both views, propose "optional" or "ask later", and leave the choice to the business.
+
+## Step 1. Restate the job and pick the case
+Restate in four lines. The form and what happens to a send (who, how fast, which tool), each field in order, the numbers by device, and the real problem. Too few leads, or too many poor ones.
+
+| Case | Normal number of fields | Keep | Usual mistake |
+|---|---|---|---|
+| Newsletter or download | 1 to 2 | Email | Asking for phone and company |
+| Contact or question | 3 to 4 | Name, reply channel, message | A long topic list |
+| Local quote or call out | 3 to 5 | Name, phone, postcode, problem | Full address before a price |
+| B2B demo | 4 to 7 | Work email, company, size, need | Eleven fields all required |
+| Quote needing details | 6 to 15 in steps | What changes the price | One long page |
+| Booking | Date first, then contact | Date, party or service, contact | Contact details before availability |
+| Application, medical, finance | What the law needs, in steps with save | All needed fields | Asking the same thing twice |
+
+**Ask only when the answer changes the work.** Default in brackets.
+- Which answers are used in the first reply? (Name, contact and need.)
+- Too few leads or too weak? (Too few, with quality as the guardrail.)
+- May a test send be made? (No, stop before sending.)
+
+## Step 2. Read the numbers
+Completion is successes divided by starts. Start rate is starts divided by people who *saw* the form.
+
+| Pattern | Points to | Go to |
+|---|---|---|
+| Seen but not started | The ask, the look, or the argument above it | Steps 3 and 6, then `landing-page-optimization` |
+| Started, dropped at one field | That field | Step 3 |
+| Many errors on one field | Its rule or wording | Step 5 |
+| Send pressed, no success | A fault, blocked bot check or hidden error | Reproduce it now. Fix before anything else |
+| Phone completion well below desktop | Keyboard, autofill, covered button | Step 5 |
+| Success, no lead in the system | Delivery fault | Check spam, routing, required fields in the lead system |
+| Many leads, few qualified | Missing qualifying question or wrong traffic | Step 4 |
+
+No numbers means `skipped: form counts (not tracked)`, and step 7 becomes part of the fix.
+
+## Step 3. Decide on every field
+Ask three questions of each one.
+1. Do we use this in the first reply? No means ask later or cut.
+2. Is the form the only way to learn it? No means look it up, work it out, or ask on the call.
+3. Would a careful visitor hand it over at this point? No means optional, a reason beside it, or move it later.
+
+| Answers | Decision |
 |---|---|
-| Do we use this in the first reply | Ask later or cut |
-| Is the form the only way to learn it | Look it up, infer it or ask on the call |
-| Would a careful visitor hand this over at this point | Make it optional, explain why it is needed, or move it later |
+| Yes, yes, yes | **Keep** |
+| Yes, yes, no | **Keep with a reason**, or move to a later step |
+| Yes, no | **Work it out.** Company from the email address, city from the postcode |
+| No, but sales uses it before the call | **Ask later** on the thank you page or in the first reply |
+| No, nobody can say why | **Cut** |
+| Needed by law or safety | **Keep** and say why |
 
-Decisions are keep, make optional, ask later or cut.
+Then check for the hidden costs.
+- Two fields asking one thing (confirm email, first and last name that are never used apart).
+- A dropdown with no "other" or "not sure".
+- "How did you hear about us" required. Make it optional and after the send.
+- One free text box doing the work of three questions, or three questions that could be one box.
+- A required phone number with no reason. "So we can call about your booking" is a reason.
 
-## Mechanics
-| Part | What good looks like |
+## Step 4. Balance volume against quality
+Fewer fields usually bring more leads, and some of the added ones are weaker. State this trade each time a field is cut or added.
+
+| What the business reports | Do |
 |---|---|
-| Labels | Above the field and always visible. Placeholder text is never the label |
-| Layout | One column. Related short fields may share a row |
-| Field types | The email, phone and number keyboards open on phones. Autofill hints are set for name, email, phone and address |
-| Optional fields | Marked "optional" in words. Required is the default and needs no star |
-| Validation | Checked when the visitor leaves the field, never while typing. Accept spaces, dashes and country codes in phone numbers |
-| Errors | Beside the field, in plain words, saying how to fix it. Nothing already typed is lost |
-| Button | Says what happens ("Get my quote"). Shows that it is working after a tap and cannot be sent twice |
-| Reassurance | One true line near the button on what happens with the details and how soon someone replies |
-| Spam protection | A hidden trap field or a silent check first. A puzzle only when those fail |
-| Access | Every field has a real label, errors are announced to screen readers, the form works by keyboard alone, tap targets are thumb sized |
+| Too few leads, sales has time | Cut to the case's lower number |
+| Poor fit leads swamp sales | Keep **one** qualifying question (size, budget range, timing), with ranges and "not sure" |
+| Right people, slow replies | Leave the form. Fix the reply time |
+| Many fake sends | Add silent protection before adding fields |
+| Different kinds of enquiry | First question routes them, and each route has only its own fields |
 
-## Multi step forms
-- The first step is one easy question about the visitor's need, not their email.
-- Show progress as "step 2 of 4".
-- A back button keeps the answers.
-- Save contact details as soon as they are entered only with clear notice, and follow up on a half finished form only where the law and the visitor's consent allow it.
+Send poor fit answers to something useful, such as a price page or a guide, and never to a dead end.
 
-## Volume against quality
-Fewer fields bring more leads and often weaker ones. When sales cannot keep up or leads are poor, add one qualifying question (budget range, timing, company size) and measure down to qualified leads and sales, not form sends. State this trade off whenever you cut or add a field.
+## Step 5. Check the mechanics
+```
+python scripts/form_fields.py saved-page.html
+```
 
-## Tracking to ask for
-Form seen, first field touched, each step reached, each error shown by field, send attempted, send succeeded. Completion rate is successes divided by starts, split by device.
+Then test by hand, because the script cannot see wording or layout. On a phone and a desktop
+- **Labels.** Above the field, always visible. Fault when the hint text is the label.
+- **Layout.** One column. Only short linked fields share a row (expiry and code).
+- **Keyboards and autofill.** The right keyboard opens, and the phone fills name, email, phone and address in one press.
+- **Text size.** At least 16 px in fields. iPhones zoom the page when it is smaller.
+- **Optional.** Marked "(optional)" in words. When nearly all are required, mark only the optional ones.
+- **When it checks.** On leaving a field, not while typing. Once an error shows, it clears as soon as it is fixed.
+- **Errors.** Beside the field, saying how to fix it, not by colour alone. After a failed send, focus goes to the first one and nothing typed is lost.
+- **Tolerance.** Try spaces and dashes in the phone, a plus sign in the email, an accent and an apostrophe in the name, a foreign postcode, a trailing space.
+- **Button.** Says the result ("Get my quote"). Shows it is working, cannot send twice, and is not greyed out without a reason.
+- **Interruptions.** Lose the connection, go back, reload, turn the phone. Note what is lost.
+- **Access.** Complete it by keyboard alone. Errors and progress are announced to screen readers. Targets are at least 24 px and ideally about 44.
+- **Protection.** A hidden trap field, timing or a silent check first. A puzzle only when those fail.
+- **Reassurance.** One true line by the button on what happens with the details and when someone replies.
 
-## Rules that matter
-- Never remove a field that the law or the service needs. Say why it is there instead.
-- Never pre tick a marketing consent box.
-- Do not hide the form behind a popup on a page whose whole purpose is the form.
-- Changes to a form that feeds a sales system need a test send to the end of the chain.
-- Never promise a completion rate.
+**Places a quick pass misses.** The error for a taken email, the state after a failed bot check, the date picker for a birth year, the hidden second form in the popup or footer, the confirmation email landing in spam, and the version of the form shown on phones by the page builder.
 
-## Output format
-1. Verdict in three sentences.
-2. The field table. Field, current state, decision, reason.
-3. The mechanics table with pass or fail and the fix.
-4. The new form written out in order, with labels, help text, error wording and button text.
-5. The thank you screen wording.
-6. What to track and what to compare after the change.
+## Step 6. One page or steps
+| Condition | Layout |
+|---|---|
+| Up to about 5 easy fields | One screen |
+| 6 or more, or groups that differ in kind | Steps of 2 to 4 fields |
+| Later questions depend on earlier ones | Steps with branching |
+| Sensitive questions | Steps, sensitive ones last with a reason |
+| People need to gather papers | Steps with save and return, and a list of what is needed shown first |
 
-## Related skills
-`landing-page-optimization`, `signup-flow-optimization` (account creation), `checkout-optimization` (payment forms), `ab-test-design`.
+In steps, start with one easy question about their need and not their email. Show "Step 2 of 4". Back keeps the answers. Contact details entered in a half finished form are stored and followed up only with clear notice and where consent rules allow.
+
+## Step 7. Fix what happens after, and track it
+- The thank you message says who will reply, how and by when, and gives one useful next step.
+- The confirmation email repeats what was sent.
+- Send events for form seen, first field touched, step reached, error by field (never the value typed), send tried, send succeeded.
+- Carry the campaign and the page address into the lead record, so quality can be read by source.
+- Track qualified leads and sales, not only sends.
+
+## Step 8. Score the form
+| Part | Points | Full marks when |
+|---|---|---|
+| Every field earns its place | 30 | No field fails the three questions |
+| Order and layout | 10 | Easy first, one column, steps fit the table |
+| Labels, types, autofill, keyboards | 20 | Script shows no fault and a phone fills it cleanly |
+| Errors and tolerance | 20 | All tries in step 5 handled, nothing lost |
+| Button, reassurance, after sending | 10 | True, specific, with a reply time |
+| Tracking to qualified lead | 10 | Each event arrives, no personal values stored |
+
+Half marks for a part that works with effort. 80 and above, tune by testing. 60 to 79, ship the fixes. Below 60, rebuild. A form that clears on error, cannot be sent on a phone or loses leads after sending is capped at 39.
+
+## Step 9. Check before handing over
+- Each field has a decision and a reason. None says "review".
+- The new form is written in full, with labels, help, errors and button.
+- The trade between volume and quality is stated.
+- Anything needed by law or safety is still there.
+- The lead system still receives every field it requires. Cutting a field that it requires makes sends fail in silence.
+
+After release, with permission, send one test on each device through to the person who replies, check the confirmation email, then compare completion and qualified leads over whole weeks.
+
+## Output
+Written parts are short bullets. Fields, mechanics and actions are tables.
+1. **Verdict** in three sentences.
+2. **Field table.** `# | Field | Required now | Decision | Reason | New position`
+3. **Mechanics table.** `Check | Found | Pass or fault | Fix`
+4. **The new form, written out.** Label, help text, type and autofill, error wording, button.
+5. **After sending.** Thank you text and confirmation email.
+6. **Score**, now and proposed.
+7. **Action list.** `Priority | Fix | Who | Effort | What it should affect`
+8. **Tracking and comparison.** Events, and what to compare for how long.
+9. **Still open.**
+
+## Illustration
+**Typeform, known for showing one question at a time.**
+- **What can be borrowed.** A single easy opening question lowers the feeling of work, and each answer can choose the next question.
+- **What should not be copied blindly.** For a three field contact form, one question per screen adds presses and hides how short the form is. The table in step 6 gives one screen.
+- **Lesson.** The layout follows the number and kind of questions, not the look of a known brand.
+
+## Hand-offs
+| When | Run next | Give it |
+|---|---|---|
+| The page above the form is weak | `landing-page-optimization` | Start rate and form position |
+| The form creates an account | `signup-flow-optimization` | Field table |
+| The form takes payment | `checkout-optimization` | Mechanics table |
+| Two layouts are both sensible | `ab-test-design` | Qualified lead rate and daily starts |
+| Reasons for leaving are unknown | `conversion-research` | The field where people stop |
 
 ## Limits
-Say whether you used the live form or a description, which devices you tried, whether you saw the errors yourself, and that you could not see what happens to a submission after it is sent unless that was shown to you.
+Say whether you used the live form or a description, on which devices, which errors you saw yourself, that nothing was sent unless agreed, and that delivery after sending was not seen unless shown.
