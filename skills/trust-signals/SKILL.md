@@ -13,6 +13,7 @@ Visitors arrive with doubts. Each doubt needs its own kind of proof, placed at t
 
 **Files in this skill**
 - [references/proof-guide.md](references/proof-guide.md) holds the standard for each kind of proof, how to collect it with ready questions and messages, and proof for a business with none. Open it at steps 4 and 6.
+- [references/proof-checks.md](references/proof-checks.md) holds every check on scores, quotes, results, logos, badges, numbers, guarantees and signs of a real business, each with its fault and fix, and a block for each kind of business. Open it at step 2 and use it to score.
 - `scripts/claim_finder.py` lists the sentences in a saved page that make a claim.
 
 ## Ground rules
@@ -59,7 +60,7 @@ Read each sentence in place, then add what the script cannot see.
 
 **Places a quick pass misses.** Badges and seals, text inside pictures and video, customer logos, "as seen in" strips, star icons with no source, counters, the page title and description, the footer, button side notes, alt text, structured data ratings, and the checkout.
 
-Mark each claim.
+Take each piece of proof on the page through its group in [references/proof-checks.md](references/proof-checks.md). Then mark each claim.
 
 | Status | Condition | Action |
 |---|---|---|
@@ -136,6 +137,7 @@ For each gap give who to ask, when, how, and the words. The reference has the me
 - Set a number that suits sales, such as one case story a quarter, and an owner.
 
 ## Step 7. Check before handing over
+- Every fault from the proof checks has a fix or stands under still open.
 - Every claim has a status, and none is left "not backed" on the new page.
 - Every proof item was opened on a stated date, or is marked "supplied, not checked".
 - Placeholders read "needs real proof" and are listed.
@@ -145,15 +147,16 @@ For each gap give who to ask, when, how, and the words. The reference has the me
 After it goes live, open each link, compare score and count with the profile, and set a date to refresh them.
 
 ## Output
-Written parts are short bullets. Claims, doubts and collection are tables.
+Written parts are short bullets. Claims, faults, doubts and collection are tables.
 1. **Verdict** in three sentences, with claims backed out of claims made.
 2. **Claim table.** `# | Claim, quoted | Where | Status | Proof | Action`
 3. **Doubt table.** `Doubt | Evidence it exists | Proof chosen | Where | Real or needed`
-4. **Rewritten blocks**, with placeholders where proof is missing.
-5. **Score sheet.**
-6. **Collection plan.** `Gap | Who to ask | When | Message | Owner`
-7. **Before going live.** Permissions, checks, regulated claims for advice.
-8. **Still open.**
+4. **Faults in the proof shown now**, in the order of group 10 of the checks. `Proof | Where | Fault | Source opened, with date | Fix`
+5. **Rewritten blocks**, with placeholders where proof is missing.
+6. **Score sheet.**
+7. **Collection plan.** `Gap | Who to ask | When | Message | Owner`
+8. **Before going live.** Permissions, checks, regulated claims for advice.
+9. **Still open.**
 
 ## Illustration
 **Zappos, widely known for free returns within a year.**
