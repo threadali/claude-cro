@@ -30,7 +30,7 @@ Every line is a check, its fault and its fix. Finish groups 1 to 3 before anyone
 ## 4. The primary result
 - **It is the metric in the plan.** Fault when it changed along the way. Fix by reporting the planned one first.
 - **The rates are plausible.** Compare the control with the month before. Fault when it is twice or half as high. Fix by finding out why before going on.
-- **Both versions have enough conversions for the script.** Fault with fewer than about ten in either. Fix by using an exact test, or by calling it undecided.
+- **Both versions have enough conversions for the script.** Fault with fewer than about ten in either, a starting value for the floor. Fix by using an exact test, or by calling it undecided.
 - **The interval is reported, not only the lift.** Fault when a slide shows one number. Fix with the range in points and in relative terms.
 - **Several variants were allowed for.** Fault when the best of three is read at 0.05. Fix with `--alpha` divided by the number of comparisons.
 - **A surprising size was doubted.** Fault when a small change shows a very large lift and no one looked again. Fix by repeating group 3 on both versions.
