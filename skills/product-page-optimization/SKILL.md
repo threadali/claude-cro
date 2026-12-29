@@ -79,27 +79,27 @@ On a phone at about 390 px, note where each is answered and how many screens dow
 Each is **by the button**, **on the page but far**, **on another page** or **not answered**. Every one that is not by the button is a finding.
 
 ## Step 4. Check each part
-Use [references/part-checks.md](references/part-checks.md), then the block for the kind of product in [references/cases-and-fixes.md](references/cases-and-fixes.md), and score as you go. With a saved page, `../cro-audit/scripts/page_facts.py` counts pictures without alt text, dead links and how many words come before the price. If that skill is not installed, write `skipped: page counts (cro-audit not installed)`.
+Use [references/part-checks.md](references/part-checks.md), then the block for the kind of product in [references/cases-and-fixes.md](references/cases-and-fixes.md), and judge each part as you go. With a saved page, `../cro-audit/scripts/page_facts.py` counts pictures without alt text, dead links and how many words come before the price. If that skill is not installed, write `skipped: page counts (cro-audit not installed)`.
 
-| Part | Points | Full marks when |
-|---|---|---|
-| Pictures and video | 20 | Angles, scale, in use, deciding detail, zoom works on phones, every variant shown |
-| Title and price | 10 | Shopper's words with key attribute, honest price, unit price where expected |
-| Variants and buy box | 20 | Choices clear, sold out marked, one strong button within reach |
-| Delivery and returns | 15 | Cost, date and returns beside the button |
-| Reviews | 15 | Score with count near the title, spread, buyer photos, replies |
-| Description and facts | 10 | Benefit first, facts in a list or table, no contradictions |
-| Help with choosing | 5 | Guide, comparison, real questions |
-| Cross sells and out of stock | 5 | Relevant, below the button, a next step when sold out |
+| Part | Strong when |
+|---|---|
+| Pictures and video | Angles, scale, in use, deciding detail, zoom works on phones, every variant shown |
+| Title and price | Shopper's words with key attribute, honest price, unit price where expected |
+| Variants and buy box | Choices clear, sold out marked, one strong button within reach |
+| Delivery and returns | Cost, date and returns beside the button |
+| Reviews | Score with count near the title, spread, buyer photos, replies |
+| Description and facts | Benefit first, facts in a list or table, no contradictions |
+| Help with choosing | Guide, comparison, real questions |
+| Cross sells and out of stock | Relevant, below the button, a next step when sold out |
 
-Half marks when present but far away or weak. 85 and above, test. 65 to 84, ship fixes. Below 65, start with the template. A wrong fact about size, safety, contents or price, or a button that fails on phones, caps the score at 49.
+Write strong, weak or failing for each part, with the reason. Present but far away is weak. Then say whether to test, ship fixes, or start with the template. A wrong fact about size, safety, contents or price, or a button that fails on phones, means the page is not ready, whatever else is good.
 
 **Places a quick pass misses.** Text inside pictures, the second and later gallery images on a phone, what the page shows before any variant is chosen, price and picture after each variant, folded tabs, the review filter for low scores, unanswered questions, the sold out variant, the page in another currency, and the description fed to shopping ads.
 
 ## Step 5. Read reviews and return reasons
 - Read every review when there are fewer than about 100. Otherwise read all under four stars and the newest 50.
 - Tag each doubt or surprise. Size, colour, material, noise, assembly, delivery, use not expected.
-- Each tag with three or more people becomes a line on the page near the matching fact.
+- Each tag that several people share, usually three or more, becomes a line on the page near the matching fact. For safety or a wrong fact, one is enough to check it.
 
 | Return or complaint | What the page is missing |
 |---|---|
@@ -138,7 +138,7 @@ After release, choose every variant on a phone, add to cart, check the price car
 Written parts are short bullets. Questions, parts and changes are tables.
 1. **Verdict** in three sentences.
 2. **Five questions.** `Question | Where answered now | Verdict | Fix`
-3. **Parts table.** `Part | Found, with quote | Pass or fault | Fix | Points`
+3. **Parts table.** `Part | Found, with quote | Verdict | Fix`
 4. **Fact conflicts.** `Fact | Place and value | Other place and value | Who confirms`
 5. **Ranked changes.** `# | Change | Reason | Impact | Effort | Template or single | Who`
 6. **Shot list** for pictures.

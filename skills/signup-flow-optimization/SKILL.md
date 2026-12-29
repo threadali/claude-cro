@@ -13,7 +13,7 @@ Sign up is the gap between "I want to try this" and using the product. This skil
 
 **Files in this skill**
 - [references/screens-and-methods.md](references/screens-and-methods.md) holds screen by screen settings, wording, the way to make each fix and the quirks. Open it at steps 4 and 6.
-- [references/flow-checks.md](references/flow-checks.md) holds every check with its fault and fix, from the first button to the first messages, with a block for each kind of sign up. Run it after step 2 and use it to score.
+- [references/flow-checks.md](references/flow-checks.md) holds every check with its fault and fix, from the first button to the first messages, with a block for each kind of sign up. Run it after step 2 and judge the flow from it in step 7.
 
 ## Ground rules
 - **Done without asking.** Reading the public pages, opening the form, testing errors without completing the send, writing the new flow.
@@ -107,7 +107,7 @@ Ask "can the account exist without this?"
 | Holds money, health or other people's data | Confirm first, and make it quick with a code on the same screen |
 | Heavy abuse today | Confirm first, or a stronger silent check |
 
-Now go through all of [references/flow-checks.md](references/flow-checks.md), on a phone and then a desktop. Checks with a star need a real account. Without one, mark them not checked and leave their part of step 7 "not scored" when they are more than half of it. That half is a starting value. With a saved copy of the sign up page, the script `../form-optimization/scripts/form_fields.py` lists missing labels, autofill and keyboard faults. If that skill is not installed, write `skipped: field script (form-optimization not installed)` and check by hand.
+Now go through all of [references/flow-checks.md](references/flow-checks.md), on a phone and then a desktop. Checks with a star need a real account. Without one, mark them not checked and leave their part of step 7 "not judged" when they are more than half of it. That half is a starting value. With a saved copy of the sign up page, the script `../form-optimization/scripts/form_fields.py` lists missing labels, autofill and keyboard faults. If that skill is not installed, write `skipped: field script (form-optimization not installed)` and check by hand.
 
 ## Step 5. Card before the trial or not
 Asking for a card usually gives fewer trials, and a larger share of them pay. Not asking does the reverse. Compare **paying accounts per 100 visitors after the first or second bill**, with refunds and support load beside it.
@@ -127,18 +127,18 @@ With a card, the screen states today's charge (0), the first charge and its date
 - The promise on the page that brought them is what the first screen delivers.
 - The first email helps finish that task, and stops when it is done.
 
-## Step 7. Score the flow
-| Part | Points | Full marks when |
-|---|---|---|
-| Entry | 10 | The page before states what the trial includes, length and card |
-| Fields and steps | 25 | Only what the account needs, the rest moved |
-| Sign in and password | 15 | Two or three suitable options, clear rules, managers work |
-| Email check | 10 | Follows the risk table, arrives fast, works across devices |
-| Errors and awkward paths | 15 | All paths in step 2 end somewhere useful |
-| Card and terms | 10 | Charge, date and cancel are beside the button, or no card |
-| First use | 15 | A useful result in the first visit without help |
+## Step 7. Judge the flow
+| Part | Strong when |
+|---|---|
+| Entry | The page before states what the trial includes, length and card |
+| Fields and steps | Only what the account needs, the rest moved |
+| Sign in and password | Two or three suitable options, clear rules, managers work |
+| Email check | Follows the risk table, arrives fast, works across devices |
+| Errors and awkward paths | All paths in step 2 end somewhere useful |
+| Card and terms | Charge, date and cancel are beside the button, or no card |
+| First use | A useful result in the first visit without help |
 
-Half marks when it works with effort. 80 and above, test refinements. 60 to 79, ship fixes. Below 60, rebuild the flow. An unclear paid conversion or a dead end for existing accounts caps the score at 49.
+Write strong, weak or failing for each part, with the reason. A part that works only with effort is weak. Then say whether to test refinements, ship fixes, or rebuild the flow. An unclear paid conversion or a dead end for existing accounts means it is not ready, whatever else is good.
 
 ## Step 8. Check before handing over
 - Each field and step has a decision, reason and new place.
@@ -157,7 +157,7 @@ Written parts are short bullets. Flow, checks and actions are tables.
 3. **Trades to decide.** Phone, card, anything contested, with a recommendation.
 4. **New flow**, screen by screen. Heading, fields, help, button, errors, next.
 5. **Checks table.** `Check | Found | Pass or fault | Fix`
-6. **Score**, now and proposed.
+6. **Part verdicts**, now and proposed.
 7. **Action list**, in the order of the fix methods. `Priority | Change | Who | Effort | Metric`
 8. **Measures.** Start, account, first use, paid, by joining week, and for how long.
 9. **Still open.**

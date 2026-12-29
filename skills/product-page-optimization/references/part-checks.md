@@ -1,6 +1,6 @@
 # Checks for each part
 
-Each line gives the check, then the fault, then the fix. Mark each one pass, fault, not checked or does not apply. The groups match the parts scored in step 4 of the skill. Open the page on a phone first.
+Each line gives the check, then the fault, then the fix. Mark each one pass, fault, not checked or does not apply. The groups match the parts judged in step 4 of the skill. Open the page on a phone first.
 
 ## Pictures and video
 - **First picture** shows the whole product, clear on a phone. Fault when it is a mood shot or a set where the item for sale is unclear. Fix by moving a plain view to first place.
@@ -95,7 +95,7 @@ Each line gives the check, then the fault, then the fix. Mark each one pass, fau
 - **The page stays** when the item will return. Fault when it is deleted or sent to the homepage. Fix by keeping it, or pointing to the true replacement when it is gone for good.
 
 ## Before and behind the page
-These score under the part they affect. A wrong price goes to title and price, a wrong picture to pictures.
+These count under the part they affect. A wrong price goes to title and price, a wrong picture to pictures.
 - **The category card agrees with the page.** Compare name, picture, price and rating. Fault when the card shows a variant that is sold out or dearer inside. Fix the lead variant.
 - **The page's structured data agrees with the page.** Read the product block in the source. Fault when price, stock or rating differs, or when a rating is there with no visible reviews. Fix the app or theme that writes it, and check that only one does.
 - **The shopping feed agrees with the page.** Compare title, price, delivery and picture for five products. Fault on any difference. Fix in the product record.
@@ -124,6 +124,7 @@ These score under the part they affect. A wrong price goes to title and price, a
 4. Facts table.
 5. The honest limit.
 6. Read it beside the pictures and reviews. Remove anything they contradict.
+7. Read the old text once more. Every true fact, exact term and line buyers repeat is still there, or was dropped on purpose.
 
 > **Before.** "This premium, high quality backpack is designed with innovative features for the modern adventurer."
 > **After.** "A 65 litre pack for trips of [number] days. Fits backs from [x] to [y] cm. Measure yours in one minute. Weighs [weight] kg empty."

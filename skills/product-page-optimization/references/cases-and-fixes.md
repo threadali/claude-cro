@@ -1,6 +1,6 @@
 # Checks by kind of product, and how to make the fixes
 
-Use the block for the case picked in step 1. Score each fault under the part it belongs to.
+Use the block for the case picked in step 1. Count each fault under the part it belongs to.
 
 ## Checks by kind of product
 

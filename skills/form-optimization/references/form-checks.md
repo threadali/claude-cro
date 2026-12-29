@@ -1,6 +1,6 @@
 # Form checks
 
-Every line is a check, its fault and its fix. Mark each one pass, fault, not checked or does not apply, on a phone and on a desktop. The part in brackets is where a fault scores in step 8. Press send with real looking details only when that was agreed.
+Every line is a check, its fault and its fix. Mark each one pass, fault, not checked or does not apply, on a phone and on a desktop. The part in brackets is where a fault counts in step 8. Press send with real looking details only when that was agreed.
 
 ## 1. Before the first field (button, reassurance, after sending)
 - **The heading names the reward.** Fault on "Contact us" or "Fill in the form". Fix with what they get and when ("Get your quote today").

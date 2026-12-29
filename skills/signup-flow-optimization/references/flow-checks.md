@@ -1,6 +1,6 @@
 # Flow checks
 
-Every line is a check, its fault and its fix. Mark each one pass, fault, not checked or does not apply, on a phone and on a desktop. The part in brackets is where a fault scores in step 7. Lines that need a real account are marked with a star. Without permission to make one, write "not checked" beside them. For labels, keyboards, autofill and error wording inside the form, use the checks in `form-optimization` as well, and do not list the same fault twice.
+Every line is a check, its fault and its fix. Mark each one pass, fault, not checked or does not apply, on a phone and on a desktop. The part in brackets is where a fault counts in step 7. Lines that need a real account are marked with a star. Without permission to make one, write "not checked" beside them. For labels, keyboards, autofill and error wording inside the form, use the checks in `form-optimization` as well, and do not list the same fault twice.
 
 ## 1. The way in (entry)
 - **Every sign up button leads to the same start.** Press each one on the home page, pricing page, footer and blog. Fault when one opens an old form or the sign in screen. Fix the link.
@@ -89,7 +89,7 @@ Every line is a check, its fault and its fix. Mark each one pass, fault, not che
 - **They can be stopped without losing the needed ones.** Fault when leaving the tips also ends receipts and security notices. Fix by separating the lists.
 - **A reply reaches a person.**\* Fault on a no reply address in the first week, when questions are most likely. Fix the reply address.
 
-## 9. Counting (evidence, not scored)
+## 9. Counting (evidence, not judged as a part)
 - **Each step has its own event,** from the button to first use. Fault when only "account created" is counted. Fix before ranking steps.
 - **Outside sign in is counted with the method.** Fault when Google accounts appear with no start. Fix by sending the method with both events.
 - **The person is one person across devices.** Fault when confirming on a phone looks like a second visitor. Fix by joining on the account once it exists.

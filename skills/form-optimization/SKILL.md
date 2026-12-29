@@ -13,7 +13,7 @@ A form is the last few seconds before a lead exists. This skill goes through it 
 
 **Files in this skill**
 - [references/field-guide.md](references/field-guide.md) holds the decision and exact settings for each common field, error wording, and build quirks. Open it at steps 3 and 5.
-- [references/form-checks.md](references/form-checks.md) holds every check with its fault and fix, in ten groups, with a block for each kind of form. Run it at step 5 and use it to score.
+- [references/form-checks.md](references/form-checks.md) holds every check with its fault and fix, in ten groups, with a block for each kind of form. Run it at step 5 and judge the form from it in step 8.
 - [references/build-and-fix.md](references/build-and-fix.md) holds the method and code for each fix, smallest first, and how to settle a field with sales. Open it when writing the action list.
 - `scripts/form_fields.py` lists every field in a saved page with its missing label, type, autofill and keyboard settings.
 
@@ -144,17 +144,17 @@ In steps, start with one easy question about their need and not their email. Sho
 - Carry the campaign and the page address into the lead record, so quality can be read by source.
 - Track qualified leads and sales, not only sends.
 
-## Step 8. Score the form
-| Part | Points | Full marks when |
-|---|---|---|
-| Every field earns its place | 30 | No field fails the three questions |
-| Order and layout | 10 | Easy first, one column, steps fit the table |
-| Labels, types, autofill, keyboards | 20 | Script shows no fault and a phone fills it cleanly |
-| Errors and tolerance | 20 | All tries in step 5 handled, nothing lost |
-| Button, reassurance, after sending | 10 | True, specific, with a reply time |
-| Tracking to qualified lead | 10 | Each event arrives, no personal values stored |
+## Step 8. Judge the form
+| Part | Strong when |
+|---|---|
+| Every field earns its place | No field fails the three questions |
+| Order and layout | Easy first, one column, steps fit the table |
+| Labels, types, autofill, keyboards | Script shows no fault and a phone fills it cleanly |
+| Errors and tolerance | All tries in step 5 handled, nothing lost |
+| Button, reassurance, after sending | True, specific, with a reply time |
+| Tracking to qualified lead | Each event arrives, no personal values stored |
 
-Half marks for a part that works with effort. 80 and above, tune by testing. 60 to 79, ship the fixes. Below 60, rebuild. A form that clears on error, cannot be sent on a phone or loses leads after sending is capped at 39.
+Write strong, weak or failing for each part, with the reason. A part that works only with effort is weak. Then say whether to tune by testing, ship the fixes, or rebuild. A form that clears on error, cannot be sent on a phone or loses leads after sending fails, whatever else is good.
 
 ## Step 9. Check before handing over
 - Each field has a decision and a reason. None says "review".
@@ -173,7 +173,7 @@ Written parts are short bullets. Fields, mechanics and actions are tables.
 3. **Mechanics table.** `Check | Found | Pass or fault | Fix`
 4. **The new form, written out.** Label, help text, type and autofill, error wording, button.
 5. **After sending.** Thank you text and confirmation email.
-6. **Score**, now and proposed.
+6. **Part verdicts**, now and proposed.
 7. **Action list**, smallest first, using the methods in the build file. `Priority | Fix | Who | Effort | What it should affect`
 8. **Tracking and comparison.** Events, and what to compare for how long.
 9. **Still open.**

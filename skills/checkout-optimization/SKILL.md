@@ -84,19 +84,19 @@ Lay out the counts. The script `../conversion-research/scripts/funnel_loss.py` d
 Without counts write `skipped: step counts (not provided)` and rank by nearness to payment.
 
 ## Step 4. Check each step
-Go through [references/step-checks.md](references/step-checks.md), then the block for the case in [references/cases-and-fixes.md](references/cases-and-fixes.md). Score a fault from the case block under the step where the shopper meets it. The checks that matter most, by step.
+Go through [references/step-checks.md](references/step-checks.md), then the block for the case in [references/cases-and-fixes.md](references/cases-and-fixes.md). Count a fault from the case block under the step where the shopper meets it. The checks that matter most, by step.
 
-| Step | Must be true | Points |
-|---|---|---|
-| Cart | Total with delivery and tax or a close estimate, delivery date, one clear button | 20 |
-| Account | Guest is first and plain. Account offered after the order | 15 |
-| Details | Only fields that deliver the order, address lookup, autofill works | 15 |
-| Delivery | Each choice with cost and date, cheapest and fastest obvious | 10 |
-| Payment | Local methods and wallets, clear declines, details kept, final total beside the button | 25 |
-| Review and confirmation | Editable, button names the act, order number and next steps | 5 |
-| Whole flow | No surprise costs, few distractions, cart kept, fast, usable by keyboard | 10 |
+| Step | Must be true |
+|---|---|
+| Cart | Total with delivery and tax or a close estimate, delivery date, one clear button |
+| Account | Guest is first and plain. Account offered after the order |
+| Details | Only fields that deliver the order, address lookup, autofill works |
+| Delivery | Each choice with cost and date, cheapest and fastest obvious |
+| Payment | Local methods and wallets, clear declines, details kept, final total beside the button |
+| Review and confirmation | Editable, button names the act, order number and next steps |
+| Whole flow | No surprise costs, few distractions, cart kept, fast, usable by keyboard |
 
-Full points when every check for the step passes on both devices, half when a willing shopper has to work around something, none when the "must be true" line fails. 85 and above, tune and test. 65 to 84, ship the fixes. Below 65, treat it as the store's first project. **Caps.** A cost first shown at the last step, a forced account, or a payment method that fails caps the score at 49.
+A step is **strong** when every check passes on both devices, **weak** when a willing shopper has to work around something, and **failing** when the "must be true" line fails. The nearer a step is to payment, the more its verdict weighs. Then say whether to tune and test, ship the fixes, or treat it as the store's first project. A cost first shown at the last step, a forced account, or a payment method that fails means the checkout is not ready, whatever else is good.
 
 ## Step 5. Decide the hard calls
 | Question | Choose | When |
@@ -114,7 +114,7 @@ Full points when every check for the step passes on both devices, half when a wi
 | Trust marks | Beside the card fields | They are real. One line is enough |
 
 ## Step 6. Rank the fixes
-Score impact 1 to 5 (orders at stake and nearness to payment) and effort 1 to 5. Mark who can make it: **setting**, **theme or app**, **higher plan**, **developer**, **payment provider**, **business decision**. Order by quickest true gain.
+Call impact (orders at stake and nearness to payment) and effort high, medium or low, with the reason. Mark who can make it: **setting**, **theme or app**, **higher plan**, **developer**, **payment provider**, **business decision**. Order by quickest true gain.
 1. Settings. Guest checkout, wallet buttons, delivery table, countries, code box.
 2. Words. Delivery cost and date on product and cart, returns line, decline messages, button.
 3. Theme or app. Address lookup, sticky total, threshold message.
@@ -150,7 +150,7 @@ After changes, run every payment method in test mode on a phone and a desktop, i
 Written parts are short bullets. Steps, fixes and measures are tables.
 1. **Verdict** in three sentences with the biggest leak.
 2. **Step table.** `Step | People | Lost | What the shopper meets | Fault | Fix`
-3. **Score sheet** by step.
+3. **Verdict by step**, with the reason.
 4. **Ranked fixes.** `# | Fix | Step | Evidence | Impact | Effort | Who can make it`
 5. **New wording** for delivery, button, errors and declines.
 6. **Recovery plan** with each message, its delay and stop rule.

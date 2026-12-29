@@ -1,6 +1,6 @@
 # Checks for each step
 
-Each line gives the check, then the fault, then the fix. Mark each one pass, fault, not checked or does not apply, on a phone and on a desktop. The groups match the steps scored in step 4 of the skill.
+Each line gives the check, then the fault, then the fix. Mark each one pass, fault, not checked or does not apply, on a phone and on a desktop. The groups match the steps judged in step 4 of the skill.
 
 ## Cart
 - **Total cost.** Look for items, delivery, tax and any fee. Fault when it says "calculated at checkout" and nothing more. Fix with a figure for the main country, or an estimate by postcode.
