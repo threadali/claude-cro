@@ -110,7 +110,7 @@ With no numbers, write `skipped: funnel counts (not provided)` and say the ranki
 ## Step 4. Run the checks
 Go through all seven areas in [references/checklist.md](references/checklist.md). Mark each line **pass**, **fault**, **not checked** or **does not apply**. A fault needs the exact words or element, where it sits, and the width.
 
-Then take the second pass in [references/deep-checks.md](references/deep-checks.md). Each group there names the area its faults score into, so the points below stay the same. How much of it to run depends on the job.
+Then take the second pass in [references/deep-checks.md](references/deep-checks.md). Each group there names the area its faults belong to. How much of it to run depends on the job.
 
 | Job | Run from the deep checks |
 |---|---|
@@ -120,41 +120,39 @@ Then take the second pass in [references/deep-checks.md](references/deep-checks.
 | A pasted copy only | Groups 10 and 11. List the rest as not checked |
 | Numbers look odd in step 3 | Group 14 first, before anything else |
 
-| Area | The question | Points |
-|---|---|---|
-| Offer and headline | Is it clear what I get and why here | 20 |
-| Message match | Does the page keep the promise that sent me | 15 |
-| Call to action | Is there one obvious next step | 15 |
-| Trust and proof | Why should I believe this | 15 |
-| Objections | Are my doubts answered before the ask | 10 |
-| Friction | How much work is the action | 15 |
-| Mobile and speed | Does it work on my phone right now | 10 |
+| Area | The question |
+|---|---|
+| Offer and headline | Is it clear what I get and why here |
+| Message match | Does the page keep the promise that sent me |
+| Call to action | Is there one obvious next step |
+| Trust and proof | Why should I believe this |
+| Objections | Are my doubts answered before the ask |
+| Friction | How much work is the action |
+| Mobile and speed | Does it work on my phone right now |
 
-## Step 5. Score the page
-Give each area a share of its points.
+## Step 5. Judge the page
+Give each area a verdict and the reason for it.
 
-| Band | Share | What earns it |
-|---|---|---|
-| Strong | 90 to 100% | Every line that applies passes, seen on both widths |
-| Sound | 70 to 89% | Small faults, none that would stop a willing visitor |
-| Weak | 40 to 69% | At least one fault a willing visitor has to work around |
-| Failing | 0 to 39% | The area's question gets a "no" |
+| Verdict | What earns it |
+|---|---|
+| Strong | Every line that applies passes, seen on both widths |
+| Sound | Small faults, none that would stop a willing visitor |
+| Weak | At least one fault a willing visitor has to work around |
+| Failing | The area's question gets a "no" |
 
-- Score only what was checked. An area with more than half its lines not checked is written "not scored", and the total is given out of the points that were scored.
-- **Blocking faults cap the total at 49** whatever else is good. They are a conversion action that does not work, a promise in the ad that the page contradicts, a price or fee that first appears at the last step, and content that cannot be read on a phone.
-- 80 and above is ready for testing. 60 to 79 needs fixes shipped first. Below 60 needs the page rebuilt around one goal, usually with `landing-page-optimization`.
-- The score compares this page with itself over time. It does not predict a conversion rate, and the report says so.
+- Judge only what was checked. An area with most of its lines not checked is written "not judged".
+- **A blocking fault means the page is not ready,** whatever else is good. Blocking faults are a conversion action that does not work, a promise in the ad that the page contradicts, a price or fee that first appears at the last step, and content that cannot be read on a phone.
+- Then say in one sentence whether the page is ready for testing, needs fixes shipped first, or needs rebuilding around one goal (usually with `landing-page-optimization`), and which area decides it. Do not average. One failing area beside the action can outweigh six strong ones.
+- The verdict compares this page with itself over time. It does not predict a conversion rate, and the report says so.
 
 ## Step 6. Rank and sort
-Write each finding once, in the area where it does most harm. Then score it.
+Write each finding once, in the area where it does most harm. Then judge impact and effort.
 
-| Score | Impact | Effort |
+| | Impact | Effort |
 |---|---|---|
-| 5 | Most visitors meet it at the conversion step | A redesign or new system work |
-| 4 | Most visitors meet it on the first screen, or many at the conversion step | One to two weeks across people |
-| 3 | A large group meets it mid page | A few days for one person |
-| 2 | A small group, or a mild annoyance | Half a day |
-| 1 | Few would notice | Minutes in the page editor |
+| High | Most visitors meet it at the conversion step or on the first screen | A week or more across people, a redesign or new system work |
+| Medium | A large group meets it mid page | A few days for one person |
+| Low | A small group, a mild annoyance, or few would notice | Minutes to half a day |
 
 Evidence, strongest first
 1. Something broken that you saw
@@ -166,8 +164,8 @@ Evidence, strongest first
 | Condition | Pile |
 |---|---|
 | Broken, false, unlawful or contradicts the ad | **Fix now**, any effort |
-| Evidence 1 to 3 and effort 1 or 2 | **Fix now** |
-| Evidence 1 to 3 and effort 3 or more | **Change next** |
+| Evidence 1 to 3 and low effort | **Fix now** |
+| Evidence 1 to 3 and medium or high effort | **Change next** |
 | Evidence 4 or 5, cheap and harmless | **Fix now**, marked "common pattern" |
 | Evidence 4 or 5, costly, risky or argued about | **Test** if traffic allows, else **Change next** with a before and after check |
 | Needs a fact only the business has | **Waiting on you**, with the question |
@@ -203,16 +201,16 @@ The audit is done when all of these are true.
 - The top three fixes could be shipped by someone who reads nothing else.
 - Each quoted fault was looked at again on the live page just before writing up.
 
-After the fixes ship, walk the same path again on both widths, send one agreed test conversion to the end of the chain, rescore, and list what is still open.
+After the fixes ship, walk the same path again on both widths, send one agreed test conversion to the end of the chain, judge the areas again, and list what is still open.
 
 ## Output
-The written parts use short bullets. The score sheet and the action list are tables.
+The written parts use short bullets. The area verdicts and the findings are tables.
 1. **Verdict** in three sentences. The biggest leak, the likely cause, the first thing to do.
 2. **Brief and scope.** Case, widths, date, sources used, and each `skipped:` line.
-3. **Score sheet.** `Area | Points | Score | Main reason | Not checked`
+3. **Area verdicts.** `Area | Verdict | Main reason | Not checked`
 4. **Findings table.** `# | Area | Finding (quote and place) | Evidence | Fix | Impact | Effort | Pile | Who`
 5. **Top three fixes in full**, with current and proposed wording.
-6. **What already works**, so nobody removes it. Up to five bullets.
+6. **What already works**, so nobody removes it.
 7. **Test ideas**, one line each. Because we saw A, we believe B will change C.
 8. **What to measure.** The metric, the guardrail, the baseline period and the comparison period, in whole weeks.
 9. **Still open.** Questions with a recommended answer.
@@ -223,8 +221,8 @@ For a short client version, keep the verdict, the top five findings as one block
 **Google Search homepage, as commonly known.** This shows how one finding is reasoned. It is not an audit.
 - **Case.** A tool page where the conversion is one search.
 - **Offer and call to action.** The page is a logo and one large box, so the first screen answers "what do I do here" with no reading. Strong.
-- **The trap.** Copying that emptiness to an unknown brand. Google's visitors arrive knowing the offer. A new company's visitors do not, so the same blank page would fail "what is this" and lose most of its 20 offer points.
-- **The lesson.** Points are earned against what this visitor already knows, not against how a famous page looks.
+- **The trap.** Copying that emptiness to an unknown brand. Google's visitors arrive knowing the offer. A new company's visitors do not, so the same blank page would fail "what is this" and the offer area with it.
+- **The lesson.** Judge a page against what this visitor already knows, not against how a famous page looks.
 
 ## Hand-offs
 | When the audit shows | Run next | Give it |

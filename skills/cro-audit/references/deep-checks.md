@@ -1,6 +1,6 @@
 # Deep checks
 
-The second pass. The main checklist covers what a visitor meets on one page. This file covers what sits around it, which is where careful audits earn their keep. Mark each line pass, fault, not checked or does not apply. The area in brackets is where a fault scores, so the seven area total does not change.
+The second pass. The main checklist covers what a visitor meets on one page. This file covers what sits around it, which is where careful audits earn their keep. Mark each line pass, fault, not checked or does not apply. The area in brackets is where a fault counts.
 
 ## 8. Finding the way (friction)
 - **Menu words are plain.** Read each label and say what is behind it before pressing. Fault when "Solutions", "Discover" or "Resources" could hold anything. Fix with the thing itself ("Prices", "Repairs", "Case studies").
@@ -62,7 +62,7 @@ Take each fact below and collect it from the page, footer, contact page, search 
 - **A lead at the wrong hour is handled.** Think of Friday at 7 pm. Fault when nothing tells the visitor what happens then. Fix with the true next working time and an urgent route if there is one.
 - **A mistake can be corrected.** Fault when a booking or order cannot be changed without a hunt. Fix with a link or number in the confirmation.
 
-## 14. Counting (evidence, not scored)
+## 14. Counting (evidence, not judged as an area)
 These decide whether steps 3 and 6 can be trusted. Report them first when they fail.
 - **The conversion is recorded once per person.** Reload the thank you page. Fault when the count rises. Fix by firing on the real success and not on the page view.
 - **The analytics count is near the real count.** Compare one full month with the order or lead system. Fault when they differ by more than about a tenth with no known reason. Fix before ranking by rate.

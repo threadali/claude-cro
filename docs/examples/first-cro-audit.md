@@ -1,6 +1,6 @@
 # A first CRO audit
 
-One real request to the `cro-audit` skill, run through the installed plugin in Claude Code on 22 December 2026. The business and the page are made up, so the skill worked only from the description in the request. The reply is shown as it came back, with nothing edited. Your wording will differ from run to run.
+One real request to the `cro-audit` skill, run through the installed plugin in Claude Code on 22 December 2026. The business and the page are made up, so the skill worked only from the description in the request. The reply is shown as it came back, with nothing edited. Your wording will differ from run to run. The skill now rates impact and effort as high, medium or low, where this run used 1 to 5.
 
 ## The request
 
