@@ -59,14 +59,14 @@ Bookkeeping software for freelancers. It sends invoices, chases late payers and 
 "I got paid 9 days faster" belongs in a quote with the customer's name. It is one person's result and not a promise for the headline.
 
 ## Traps
-- **A headline by committee** gains a word for each person until it says nothing. One owner decides, with the scores in front of them.
+- **A headline by committee** gains a word for each person until it says nothing. One owner decides, with the reasons in front of them.
 - **Winning the click with a promise the product cannot hold** raises sign ups and refunds together. Watch both.
 - **Translating word for word.** The scene that works in one language may be odd in another. Write each from the frame.
 - **Personalised headlines** that fill in a name or city need a good default when the data is missing.
 - **Search.** The page title should carry the category word even when the headline is about a feeling.
 
 ## Finding words when there are few customers
-In this order. Stop at 20 phrases.
+In this order. Stop when new phrases repeat old ones, often at around 20.
 1. **The last ten sales emails or chats.** Copy the first message each person sent. People state the need best before anyone answers.
 2. **Reviews of the business,** the middle scores as well as the top. A three star review names both the reason to buy and the doubt.
 3. **Support questions from the first week of use.** They show what people expected.

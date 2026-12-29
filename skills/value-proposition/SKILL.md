@@ -53,7 +53,7 @@ Restate in five lines. The customer and the job they want done, what they use to
 - Is the main difference true for all plans? (Assume no, and qualify it.)
 
 ## Step 2. Collect the words
-Aim for 20 or more phrases from at least 10 people. Sort each one in the word sheet as wanted, worried, tired of, chose because, or compared with. Keep exact wording, source and date.
+Aim for around 20 phrases from ten or so people, and work with fewer when that is all there is. Sort each one in the word sheet as wanted, worried, tired of, chose because, or compared with. Keep exact wording, source and date.
 - Phrases said by three or more people are candidates for the headline.
 - Phrases with a time, number or scene ("I stopped dreading tax time") beat adjectives.
 - Look for the word customers use for the product itself. It often differs from yours.
@@ -65,10 +65,10 @@ Run the five second test with five people who do not know the business, using th
 
 | Question | Pass when | Fault points to |
 |---|---|---|
-| What do they sell? | 4 of 5 say it in their own words | Missing category word |
-| Who is it for? | 4 of 5 name the right people | Missing audience |
-| Why this one? | 3 of 5 repeat a specific reason | No difference, or it is too low |
-| What would you do next? | 4 of 5 name the button | Weak or competing actions |
+| What do they sell? | Nearly all say it in their own words | Missing category word |
+| Who is it for? | Nearly all name the right people | Missing audience |
+| Why this one? | Most repeat a specific reason | No difference, or it is too low |
+| What would you do next? | Nearly all name the button | Weak or competing actions |
 
 Then run every line of [references/first-screen-checks.md](references/first-screen-checks.md) on the current screen. The test tells you that people do not understand. The checks tell you which words cause it.
 
@@ -89,7 +89,7 @@ This is a working tool and never appears on the page. Check each slot.
 | Difference | True, wanted and hard to copy | "Easy to use" |
 | Proof | A fact that opens | An adjective |
 
-**Test the difference.** List the top three to five candidates and give each 0 to 2 for wanted (customers mention it), true (provable today), and rare (rivals do not say it). Lead with one that scores 5 or 6. If none reaches 4, say plainly that wording cannot fix it, and suggest a change to the offer, such as a guarantee, speed promise or narrower audience.
+**Test the difference.** List the candidates and ask three things of each. Is it wanted (customers mention it), true (provable today) and rare (rivals do not say it)? Lead with one that holds on all three, and say in words why it beats the others. If every candidate plainly fails one of the three, say that wording cannot fix it, and suggest a change to the offer, such as a guarantee, speed promise or narrower audience.
 
 ## Step 5. Compare with the alternatives
 Read the first screens of three to five rivals. Write each headline, the promise under it and the proof.
@@ -116,24 +116,24 @@ Each from a different angle, with a headline, a line below, up to three short po
 - Start with the reader or the result, not with the company name or "Welcome".
 - Read it as cut off on a phone at about 390 px. The first words must carry the sense.
 
-## Step 7. Score each version
-| Check | How | Points |
-|---|---|---|
-| **Clear** | A stranger can say what it is and who for | 25 |
-| **Swap** | Put a rival's name on it. It should stop being true | 20 |
-| **So what** | Ask "so what" of each claim until the answer is something they want. It should already say that | 15 |
-| **Customer word** | The key phrase, or its close meaning, came from a customer | 15 |
-| **True and proven** | Every claim has proof on the page | 15 |
-| **Spoken** | You could say it to a friend without blushing | 10 |
+## Step 7. Judge each version
+| Check | How |
+|---|---|
+| **Clear** | A stranger can say what it is and who for |
+| **Swap** | Put a rival's name on it. It should stop being true |
+| **So what** | Ask "so what" of each claim until the answer is something they want. It should already say that |
+| **Customer word** | The key phrase, or its close meaning, came from a customer |
+| **True and proven** | Every claim has proof on the page |
+| **Spoken** | You could say it to a friend without blushing |
 
-Run the same checks on each version first, and fix what fails before scoring. Full, half or none for each, with a reason. 80 and above goes forward. 60 to 79 gets one rewrite. Below 60, or none on "clear" or "true and proven", is dropped. Score the current first screen as well, for comparison.
+Run the same checks on each version first, and fix what fails before judging. Write holds, partly or fails for each check, with the reason. A version that fails "clear" or "true and proven" is dropped. One that is weak elsewhere gets one rewrite. Then say in words which is strongest and why. Judge the current first screen in the same way, for comparison.
 
 ## Step 8. Say how to choose
 | Situation | Choose by |
 |---|---|
 | Need to drop a weak one | Five second test with 5 to 10 people per version, each sees one |
 | Two strong versions, enough traffic | A/B test on the goal, sized by `ab-test-design` |
-| Little traffic | Ship the top scorer, compare whole weeks before and after |
+| Little traffic | Ship the one with the strongest reasons, compare whole weeks before and after |
 | Ads are running | Try the angles as ad texts first. Clicks show interest, not sales |
 | Sales calls happen daily | Say each line on calls for a week and note which one gets "tell me more" |
 
@@ -148,13 +148,13 @@ Run the same checks on each version first, and fix what fails before scoring. Fu
 After it ships, repeat the five second test and line up ads, page title, app store text and social profiles with the new words.
 
 ## Output
-Written parts are short bullets. Diagnosis, scores and words are tables.
+Written parts are short bullets. Diagnosis, comparison and words are tables.
 1. **What the page says now** to a stranger, and what is missing, in three sentences.
 2. **Diagnosis table.** `Question | Answer given | Pass or fault | How known`, followed by the faults from the checks as `Words now | Where | Fault | Fix`
-3. **Word sheet**, the ten most useful phrases.
-4. **Frame**, marked working draft, and the difference scores.
+3. **Word sheet**, the most useful phrases.
+4. **Frame**, marked working draft, and why this difference leads.
 5. **Three first screens** in full, each with its angle.
-6. **Score table** for the current screen and the three.
+6. **Comparison table** for the current screen and the three, with a reason for each check.
 7. **Recommendation** in one line, left open for the person to pick.
 8. **How to choose** with the traffic there is.
 9. **Still open.** Facts and proof to confirm.

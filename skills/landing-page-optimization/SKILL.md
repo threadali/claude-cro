@@ -13,7 +13,7 @@ A landing page has one job. It takes a visitor who clicked a promise and gets th
 
 **Files in this skill**
 - [references/section-guide.md](references/section-guide.md) holds the checks and the writing method for every section, with wording patterns. Open it at step 5.
-- [references/page-checks.md](references/page-checks.md) holds every check with its fault and fix, checks for each case, the places a quick pass misses and the order of fixes. Run it at step 7 and use it to score.
+- [references/page-checks.md](references/page-checks.md) holds every check with its fault and fix, checks for each case, the places a quick pass misses and the order of fixes. Run it at step 7 and judge the page from it in step 8.
 - [references/traffic-sources.md](references/traffic-sources.md) holds what each traffic source needs from the page, and a filled example. Open it at step 1.
 - `scripts/message_match.py` lists which words, numbers and prices of an ad are missing from the page.
 
@@ -104,22 +104,24 @@ At about 390 px wide with the cookie notice showing, these should be visible or 
 When all six do not fit, keep them in this order and shorten the picture first.
 
 ## Step 5. Order the sections by the visitor's questions
+First list what already works and must survive the rebuild. Facts, exact terms, lines customers repeat, proof that opens, and searches the page ranks for.
+
 | The visitor asks | Section | Cut it when |
 |---|---|---|
 | What is this and is it for me | First screen | Never |
 | Does it solve my problem | Their situation, then what changes | Visitors searched for the exact thing |
-| What exactly do I get | Three to six concrete items with the benefit of each | The offer is one simple item |
+| What exactly do I get | The concrete items, with the benefit of each | The offer is one simple item |
 | How does it work | Three steps with times | It is obvious |
 | Does it work | Results, reviews with source, numbers | Never, but keep it to the best |
-| How does it compare | The usual alternative, fairly | The visitor is not choosing |
+| How does it compare | The usual alternative, fairly, and who each one suits | The visitor is not choosing |
 | What does it cost and what is the catch | Price, what is not included, cancel terms | Never |
 | What happens after I click | Next steps with who and when | The purchase completes on the page |
-| What if I am still unsure | Four to eight real questions | No doubts are left |
+| What if I am still unsure | The real questions still open | No doubts are left |
 | Where do I start | The same action in the same words | The page is one screen long |
 
 Label each current section with the question it answers. No label means cut or merge it. Two sections with one label means merge. Then put the biggest doubt, taken from customer words, straight after the first screen.
 
-**How long.** Add up what applies. Unknown brand, high price, new kind of product, long commitment, more than one person decides. None or one suits a short page of three to five sections. Two or three suits a medium page. Four or more needs the full set.
+**How long.** An unknown brand, a high price, a new kind of product, a long commitment and more than one person deciding each leave more to explain. With none of them a short page of roughly three to five sections usually does the job. A short page that already works stays about as short.
 
 Write each section with the method in [references/section-guide.md](references/section-guide.md).
 
@@ -136,26 +138,27 @@ Go through groups 1 to 8 of [references/page-checks.md](references/page-checks.m
 - The first email or call uses the same words as the page.
 - A page that copies another page carries a canonical link to the original. Do not hide paid pages from search by habit, and never block an ad platform's checker from reading the page.
 
-## Step 8. Score the page
-| Part | Points | Full marks when |
-|---|---|---|
-| Message match | 25 | Every row in step 2 is a match |
-| First screen | 20 | The six parts are present on a phone and a stranger can say what is offered |
-| One action | 15 | One goal, one wording, exits down to legal and proof |
-| Section order | 10 | Every section answers a question, the main doubt comes early |
-| Proof | 15 | Every main claim has real, sourced proof beside it |
-| Price, terms and next steps | 10 | Stated before the ask |
-| Phone | 5 | Reads, scrolls and presses cleanly at about 390 px |
+## Step 8. Judge the page
+| Part | Strong when |
+|---|---|
+| Message match | Every row in step 2 is a match |
+| First screen | The six parts are present on a phone and a stranger can say what is offered |
+| One action | One goal, one wording, exits down to legal and proof |
+| Section order | Every section answers a question, the main doubt comes early |
+| Proof | Every main claim has real, sourced proof beside it |
+| Price, terms and next steps | Stated before the ask |
+| Phone | Reads, scrolls and presses cleanly at about 390 px |
 
-Half marks when a part is there but weak. 85 and above can take paid traffic and be tested. 65 to 84 ships after the named fixes. Below 65 is rebuilt before more money goes into the ads. A gap in offer or price, or a form that does not work, caps the score at 49.
+Write strong, weak or failing for each part, with the reason. Message match and the first screen weigh most, because a visitor who does not recognise the promise reads no further. Then give one verdict. It can take paid traffic and be tested, it ships after the named fixes, or it is rebuilt before more money goes into the ads. A gap in offer or price, or a form that does not work, means it is not ready, whatever else is good.
 
-Score the current page and the proposed one, and mark the second "if the open facts are confirmed".
+Judge the current page and the proposed one, and mark the second "if the open facts are confirmed".
 
 ## Step 9. Check before handing over
 - The headline, offer, price and terms match the source word for word where it matters.
 - Every claim has real proof or a visible placeholder.
 - One action, one wording, repeated.
 - Every section is labelled with its question.
+- Everything on the list of what must survive is still there, or its loss is named.
 - Every fault from the page checks is fixed in the outline or stands in the action list. Lines that could not be checked are named.
 - The person can build from the outline without asking what goes where.
 - Placeholders and unconfirmed facts are listed, so none goes live by accident.
@@ -169,9 +172,9 @@ Written parts are short bullets. Match, sections and actions are tables.
 3. **Remove list.** `Item | Why | Remove, move or keep`
 4. **Outline.** `Order | Section | Question answered | Content | Proof used`
 5. **Headline options**, three, and **button options**, two.
-6. **Score sheet**, current and proposed.
+6. **Part verdicts**, current and proposed.
 7. **Action list**, in the fix order of the checks file. `Priority | Change | Who | Effort | What it should affect`
-8. **Test ideas**, two or three hypotheses.
+8. **Test ideas**, as many as the evidence supports.
 9. **Still open.** Facts and proof to confirm, each with a default.
 
 ## Illustration

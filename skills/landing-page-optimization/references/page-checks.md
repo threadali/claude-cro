@@ -1,6 +1,6 @@
 # Page checks
 
-Every line is a check, its fault and its fix. Mark each one pass, fault, not checked or does not apply. Run groups 1 to 8 on every page, then the block for the case picked in step 1. The part in brackets is where a fault scores in step 8.
+Every line is a check, its fault and its fix. Mark each one pass, fault, not checked or does not apply. Run groups 1 to 8 on every page, then the block for the case picked in step 1. The part in brackets is where a fault counts in step 8.
 
 ## 1. Arrival (message match, phone)
 - **The ad's own link works.** Press the live ad or the exact final address with its tracking tags. Fault when it redirects to a homepage, a cookie wall or an error. Fix the final address in the ad account.

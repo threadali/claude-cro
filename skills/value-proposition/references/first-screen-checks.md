@@ -1,6 +1,6 @@
 # First screen checks
 
-Every line is a check, its fault and its fix. Run them on the current first screen at step 3, and on each new version at step 7. Mark each one pass, fault, not checked or does not apply. The part in brackets is the test in step 7 where a fault scores. Quote the exact words for every fault.
+Every line is a check, its fault and its fix. Run them on the current first screen at step 3, and on each new version at step 7. Mark each one pass, fault, not checked or does not apply. The part in brackets is the test in step 7 where a fault counts. Quote the exact words for every fault.
 
 ## 1. The headline (clear, swap, so what)
 - **It says something that can be pictured.** Close your eyes and try. Fault on "Unlock your potential". Fix with the thing, the act or the result.
@@ -105,4 +105,4 @@ Say so plainly, and stop rewriting, when one of these holds.
 - **The promise is clear and people still leave.** Look at price, proof or who the traffic is. Use `cro-audit`.
 - **The five second test passes and the ads bring the wrong people.** Fix the targeting.
 - **The best difference is not true yet.** Fix the product or service, then claim it.
-- **Every version scores below 60.** Go back to step 2 for words, not to step 6 for more versions.
+- **Every version fails "clear" or "true and proven".** Go back to step 2 for words, not to step 6 for more versions.

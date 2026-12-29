@@ -30,7 +30,7 @@ Each section has its job, the checks, the way to write it and the usual fault. P
 
 ## What you get
 **Job.** Make the offer concrete.
-- Three to six items. Each is a thing or a service, then what it does for the buyer.
+- Usually three to six items. Each is a thing or a service, then what it does for the buyer.
 - Quantities, sizes and limits are stated.
 - What is not included is stated when people commonly assume it.
 - Real screens or photos, one per item at most.
@@ -58,8 +58,8 @@ Each section has its job, the checks, the way to write it and the usual fault. P
 ## Comparison
 **Job.** Save the visitor from opening five tabs.
 - Compares with what they would really do. A rival, a spreadsheet, hiring someone, nothing.
-- Includes at least one row where the other choice wins.
-- Facts about named rivals are dated, sourced and checked before release.
+- Opens with the short answer, sets the same points side by side, and ends with who each one suits, the other choice included.
+- Facts about a named rival come from the rival's own page, with the date read, or from your own dated test with the method shown.
 
 ## Price and terms
 **Job.** Remove the fear of the unseen cost.
@@ -78,7 +78,7 @@ Each section has its job, the checks, the way to write it and the usual fault. P
 
 ## Questions
 **Job.** Clear the last doubts.
-- Four to eight, in the customer's wording, hardest first.
+- The ones customers really ask, in their wording, hardest first. As many as there are.
 - Each answer opens with the answer, then the detail.
 - Nothing essential lives only here.
 
