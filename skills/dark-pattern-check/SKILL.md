@@ -103,7 +103,7 @@ Go through [references/patterns.md](references/patterns.md), which groups them a
 
 Move a finding up one level when it affects children or people under stress, or touches a repeated charge.
 
-**Fairness score, out of 100.** Truth of claims 30, cost shown from the start 20, leaving as easy as joining 20, equal choices and clean defaults 15, clear renewal and trial terms 15. Give full points when nothing is found, half when only "soften" or "not verified" items remain, none when a "stop" or "fix" item sits in that part. Any "stop" item means **not fit to launch** whatever the total. 85 and above with no "stop" or "fix" is fit to launch.
+**Fairness verdict.** Judge five parts, truth of claims, cost shown from the start, leaving as easy as joining, equal choices and clean defaults, and clear renewal and trial terms. A part is clean when nothing is found, open when only "soften" or "not verified" items remain, and failing when a "stop" or "fix" item sits in it. **Fit to launch** means no "stop" item, no "fix" item, and no claim about price, charge, stock, time or reviews still "not verified". Anything else is **not fit to launch**, and the report says which item holds it back.
 
 ## Step 6. Mark what needs a lawyer
 Use [references/rules-by-region.md](references/rules-by-region.md). For each item give the country, the kind of rule, the name to look up, and the date of the pointer. Say that it may have changed. Point to the regulator's own guidance and do not quote the law from memory. If you have web access, check the official source and note the date. If not, write `skipped: legal update check (no access)`.

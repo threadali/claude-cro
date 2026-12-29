@@ -35,7 +35,7 @@ There is no slack in 28 days. If traffic dips, the end moves by a whole week, an
 5. **Variant.** Under the total, "Free returns for 30 days. Label in the box." Same size as the delivery line. Nothing else changes. On phones it stays above the button.
 6. **Checks.** Seen in all payment methods and both languages, terms confirmed by the owner, one test order for each version.
 7. **Decision rule.** Interval clear of zero and guardrails inside limits means ship. The return rate is read 30 days after the last entry, so the final decision waits for it. A flat result means keep the line only if the business wants to state it anyway.
-8. **Plan score.** 90. Ten points are lost because the 24 percent comes from one month.
+8. **Plan verdict.** Ready to launch. One weak spot, the 24 percent comes from a single month.
 
 **What makes it a good plan.** The return rate is the honest cost of this change, and it is in the plan from the start.
 

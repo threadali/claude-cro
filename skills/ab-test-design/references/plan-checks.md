@@ -1,6 +1,6 @@
 # Plan checks
 
-Every line is a check, its fault and its fix. Go through groups 1 to 6 before launch, group 7 while it runs, and the block in group 8 that fits. Mark each one pass, fault, not checked or does not apply. The part in brackets is where a fault scores in step 8. The launch checks in the setup file cover the build itself and are not repeated here.
+Every line is a check, its fault and its fix. Go through groups 1 to 6 before launch, group 7 while it runs, and the block in group 8 that fits. Mark each one pass, fault, not checked or does not apply. The part in brackets is where a fault counts in step 8. The launch checks in the setup file cover the build itself and are not repeated here.
 
 ## 1. The reason to test (evidence and hypothesis)
 - **The evidence can be opened.** Ask for the recording list, the answers or the count. Fault when it is "we all feel". Fix with an hour of `conversion-research`, or call it a guess and rank it lower.

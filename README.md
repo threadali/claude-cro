@@ -51,7 +51,7 @@ flowchart LR
   D --> A
 ```
 
-Every skill spells out the exact checks, what counts as a fault and how to fix it. Each one also carries a scoring sheet or rating, decision tables for the hard calls, a list of the places a quick look misses and a final check before you get the answer. Longer detail sits in a references folder that Claude opens only when it needs it.
+Every skill spells out the exact checks, what counts as a fault and how to fix it. Most end in a plain verdict with the reasons behind it. Each one also carries decision tables for the hard calls, a list of the places a quick look misses and a final check before you get the answer. Longer detail sits in a references folder that Claude opens only when it needs it.
 
 ### CRO audit and conversion research skills
 
@@ -96,7 +96,7 @@ Fourteen small scripts ship inside the skills. They use the Python standard libr
 |---|---|
 | `cro-audit/scripts/page_facts.py` | Links, buttons, form fields, dead links and suspect phrases in a saved page |
 | `conversion-research/scripts/funnel_loss.py` | Where a funnel loses people and which group loses more |
-| `experiment-roadmap/scripts/score_backlog.py` | Which ideas come first and which tests your traffic can carry this quarter |
+| `experiment-roadmap/scripts/score_backlog.py` | A rough order for your ideas and which tests your traffic can carry this quarter |
 | `landing-page-optimization/scripts/message_match.py` | Which words, numbers and prices of an ad are missing from the page |
 | `trust-signals/scripts/claim_finder.py` | Every sentence on a page that needs proof |
 | `pricing-page-optimization/scripts/plan_diff.py` | What really differs between plans and what each one bills |
@@ -147,7 +147,7 @@ The agent team is new and the full hand off has not been tested end to end yet. 
 
 One request to the `cro-audit` skill about a made up plumbing landing page. It gets 2,400 visitors a month from Google Ads and 31 quote requests. The ad promises an emergency plumber in 60 minutes and the page opens with a welcome line. The owner asked whether to A/B test a new headline.
 
-Three of the eight findings it returned, unedited.
+Three of the eight findings it returned, unedited. The run is from an earlier version that rated impact and effort from 1 to 5. The skill now says high, medium or low.
 
 | # | Area | Finding | Evidence | Fix | Impact | Effort | Pile |
 |---|---|---|---|---|---|---|---|

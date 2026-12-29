@@ -14,7 +14,7 @@ A test is only worth running if it can tell a real change from noise. That is de
 **Files in this skill**
 - [references/setup-and-quality.md](references/setup-and-quality.md) holds the launch checks, the tracking checks, the variant brief template and the tool quirks.
 - [references/example-plan.md](references/example-plan.md) shows a full plan and a no go answer. Open it before writing the output.
-- [references/plan-checks.md](references/plan-checks.md) holds every check on the plan with its fault and fix, with a block for each kind of test. Run it at step 6 and use it to score.
+- [references/plan-checks.md](references/plan-checks.md) holds every check on the plan with its fault and fix, with a block for each kind of test. Run it at step 6 and judge the plan from it in step 8.
 - [references/statistics.md](references/statistics.md) holds each formula with what it assumes, and what to do with uneven splits, partial reach, groups and "no worse than" questions. Open it at step 5.
 - `scripts/sample_size.py` gives visitors and run time for a chosen lift.
 - `scripts/detectable_lift.py` turns it round. It shows the lift a page can detect in each number of weeks, and sizes money metrics.
@@ -152,17 +152,17 @@ Go through [references/plan-checks.md](references/plan-checks.md) for the plan. 
 
 **Stop early only for harm.** A broken variant, a jump in errors or failed payments, a legal problem. A good looking number is never a reason. Checking daily and stopping at the first significant reading turns noise into winners. With 14 daily readings, about 22 in 100 tests with no real difference would announce one (`scripts/peeking.py --looks 14`). If the testing tool uses sequential statistics made for continuous reading, follow that tool's rule from the start, write it in the plan, and do not mix it with this calculator.
 
-## Step 8. Score the plan
-| Part | Points | Full marks when |
-|---|---|---|
-| Evidence and hypothesis | 25 | Counted evidence, a reason, a number that could fail |
-| Primary metric | 20 | Near money, arrives in time, counted per person |
-| Size and run time | 25 | Calculator output on a sourced baseline, 2 to 8 whole weeks |
-| Guardrails | 10 | Two or more, each with a stop limit |
-| Setup and tracking | 15 | Every launch check passed or owned by someone |
-| Decision rule | 5 | Written, dated and shared |
+## Step 8. Judge the plan
+| Part | Sound when |
+|---|---|
+| Evidence and hypothesis | Counted evidence, a reason, a number that could fail |
+| Primary metric | Near money, arrives in time, counted per person |
+| Size and run time | Calculator output on a sourced baseline, 2 to 8 whole weeks |
+| Guardrails | Two or more, each with a stop limit |
+| Setup and tracking | Every launch check passed or owned by someone |
+| Decision rule | Written, dated and shared |
 
-Give half marks for a part that is present but rests on an assumption. 80 and above is ready to launch. 60 to 79 needs the named gaps closed. Below 60 is not a test yet. No calculator output, no decision rule or an unsplit audience means no go whatever the total.
+Say for each part whether it is sound, rests on an assumption, or is missing. Ready to launch means every part is sound, or the assumptions left are named and could not change the go. Otherwise close the named gaps first. No calculator output, no decision rule or an unsplit audience means no go, whatever else is good.
 
 ## Step 9. Check before handing over
 - The decision is go or no go, with a reason a manager can repeat.
@@ -182,7 +182,7 @@ Written parts are short bullets. Metrics, size and checks are tables.
 5. **Variant brief.**
 6. **Launch checks.** `Check | Pass, fault or not checked | Owner`
 7. **Decision rule.**
-8. **Plan score** with the gaps to close.
+8. **Plan verdict** with the gaps to close.
 9. **Risks and open questions**, each with a recommended answer.
 
 ## Illustration
