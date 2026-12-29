@@ -1,6 +1,6 @@
 # Plan checks
 
-Every line is a check, its fault and its fix. Run groups 1 to 3 while scoring, groups 4 to 6 before handing the plan over, and group 7 each month. Mark each line pass, fault, not checked or does not apply. The part in brackets is where a fault scores in step 7.
+Every line is a check, its fault and its fix. Run groups 1 to 3 while scoring, groups 4 to 6 before handing the plan over, and group 7 each month. Mark each line pass, fault, not checked or does not apply. The part in brackets is where a fault counts in step 7.
 
 ## 1. Each idea (evidence)
 - **It starts from something a visitor meets.** Fault on "Add a video". Fix by asking what it should settle, and rewrite the row from the answer.
@@ -27,7 +27,7 @@ Every line is a check, its fault and its fix. Run groups 1 to 3 while scoring, g
 - **Ease includes design, build, checking, translation and clean up.** Fault when only the build is counted. Fix by asking the person who will do it.
 - **Two people scored apart first.** Fault when the first to speak set the number. Fix by writing scores down, then comparing.
 - **Not everything scores 4.** Fault when the list has no spread. Fix by ranking the ideas on one column at a time and scoring from top to bottom.
-- **The total was not tuned.** Fault when a favourite sits exactly on the line. Fix by going back to the evidence for each number.
+- **The total was not tuned.** Fault when a favourite's numbers rose with no new evidence. Fix by going back to the evidence for each number.
 
 ## 4. The traffic (fits the traffic)
 - **The visitors are people entering that page or step,** new to the test. Fault when page views or the whole site are used. Fix with unique people over the planned weeks. Monthly figures split by week run too high where many return.

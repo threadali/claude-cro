@@ -1,6 +1,6 @@
 # Evidence checks
 
-Bad research gives wrong answers with great confidence. Every line here is a check on the evidence, its fault and its fix. Run the group for each method you used before a finding goes into the problem list. Mark each line pass, fault, not checked or does not apply. A finding that rests on a faulted source loses that source when you score "sources that agree" in step 7.
+Bad research gives wrong answers with great confidence. Every line here is a check on the evidence, its fault and its fix. Run the group for each method you used before a finding goes into the problem list. Mark each line pass, fault, not checked or does not apply. A finding that rests on a faulted source loses that source when you weigh "sources that agree" in step 7.
 
 ## 1. The counts (steps 2 and 3)
 - **Each step counts people once.** Do the step twice yourself and look at the count. Fault when it rises by two. Fix by counting unique people, or unique orders.

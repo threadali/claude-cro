@@ -7,14 +7,14 @@ metadata:
 
 # Experiment roadmap
 
-Ideas are cheap and traffic is not. A site can only run so many honest tests in a quarter, so the order matters more than the list. This skill scores each idea on what is known, checks it against the traffic available and returns a plan the team can follow week by week.
+Ideas are cheap and traffic is not. A site can only run so many honest tests in a quarter, so the order matters more than the list. This skill weighs each idea on what is known, checks it against the traffic available and returns a plan the team can follow week by week.
 
 **Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 **Files in this skill**
 - [references/running-the-program.md](references/running-the-program.md) holds the scoring examples, meeting rhythm, log, how much testing a page can carry, a worked quarter, and what to do when the plan meets real life.
 - [references/plan-checks.md](references/plan-checks.md) holds every check on the ideas, piles, scores, traffic, calendar and monthly review, each with its fault and fix, and a block for each kind of program. Open it from step 2 on.
-- `scripts/score_backlog.py` adds up scores, sizes each test on its page's traffic and lays out the weeks.
+- `scripts/score_backlog.py` puts the ideas in a rough order, sizes each test on its page's traffic and lays out the weeks.
 
 ## Ground rules
 - **Done without asking.** Collecting ideas, scoring, sizing, drafting the plan.
@@ -81,7 +81,7 @@ Restate in four lines. The goal and its metric for the period, the ideas and the
 Fixes start today and have an owner and date. They never wait behind a test, though a fix on a page being tested is made in both versions or held to the end when harmless.
 
 ## Step 4. Score the test pile
-Score 1 to 5 and write the reason beside each number.
+Rate 1 to 5 and write the reason beside each number. The numbers feed the script and give a rough order. The reasons decide.
 
 | Score | Evidence | Reach | Impact | Ease |
 |---|---|---|---|---|
@@ -91,11 +91,11 @@ Score 1 to 5 and write the reason beside each number.
 | 2 | Seen on many other sites | A small group | A detail near the action | Two to three weeks |
 | 1 | Opinion or a rival has it | Few | A detail far from it | A month or more |
 
-Add the four, for a total from 4 to 20. Ties go to evidence, then impact.
-- **15 and above.** Plan it.
-- **11 to 14.** Next in line, or make it bolder or better proven.
-- **10 and below.** Park it.
-- **Evidence of 1 goes to research**, whatever the total. This stops a loud, easy idea from jumping the queue.
+The script adds the four and sorts by the sum. Read that order against the reasons, move an idea when they say so, and note why.
+- **Plan it.** The evidence is solid, many visitors meet the problem, and the change could settle something that stops them.
+- **Next in line.** One of those is thin. Make it bolder or better proven.
+- **Park it.** Little to gain even if it wins, or far more work than that gain is worth.
+- **Evidence of 1 goes to research**, whatever the sum. This stops a loud, easy idea from jumping the queue.
 
 ## Step 5. Check each test against its traffic
 ```
@@ -105,11 +105,11 @@ Columns are listed at the top of the script. Use the visitors who would really s
 
 | Run time | Do |
 |---|---|
-| 2 to 4 weeks | Good. Plan it |
-| 5 to 8 weeks | Plan only high scores. It blocks the page for a long time |
+| 2 to 4 weeks | Good for an idea worth planning |
+| 5 to 8 weeks | Plan only the strongest ideas. It blocks the page for a long time |
 | Over 8 weeks | No test. Bolder version, busier page, or ship and compare |
 
-The script places tests by rank and page only. It does not know that two pages share the same shoppers, that a score is under 15, or that weeks should stay free. Correct for these by hand, as in the worked quarter in the program file.
+The script places tests by rank and page only. It does not know that two pages share the same shoppers, that an idea belongs in "next in line", or that weeks should stay free. Correct for these by hand, as in the worked quarter in the program file.
 
 Roughly, tests a page can carry in a quarter is 13 divided by run time plus one week between. Say the number plainly, and cut the list to it. If a page can carry none, say that as well.
 
@@ -122,17 +122,17 @@ Roughly, tests a page can carry in a quarter is 13 divided by run time plus one 
 - Mark sales, holidays and launches first, then place the tests round them.
 - Put research beside the tests, so the next quarter has evidence.
 
-## Step 7. Score the plan itself
-| Part | Points | Full marks when |
-|---|---|---|
-| Evidence | 30 | Every planned test scores 3 or more on evidence, with its source |
-| Fits the traffic | 25 | Every run time is worked out and no page is double booked |
-| Fixes first | 15 | Each fix has owner and date, none waits on a test |
-| Fits the team | 10 | Builds a month within what they can ship |
-| Balance | 10 | At least one bold test and one research task |
-| Log and rhythm | 10 | Log in use, review dates set |
+## Step 7. Judge the plan itself
+| Part | Sound when |
+|---|---|
+| Evidence | Every planned test rests on more than opinion or what other sites do, with its source |
+| Fits the traffic | Every run time is worked out and no page is double booked |
+| Fixes first | Each fix has owner and date, none waits on a test |
+| Fits the team | Builds a month within what they can ship |
+| Balance | At least one bold test and one research task |
+| Log and rhythm | Log in use, review dates set |
 
-Half marks for a part based on assumed numbers. 80 and above, start. 60 to 79, close the gaps first. Below 60, spend the first month on tracking, fixes and research.
+Say for each part whether it is sound, rests on assumed numbers, or fails. Start when all are sound. Close named gaps first when some rest on assumptions. When the evidence or the traffic fails, spend the first month on tracking, fixes and research.
 
 ## Step 8. Check before handing over
 - Groups 1 to 6 of the plan checks are marked, and each fault is mended or listed under still open.
@@ -147,12 +147,12 @@ Half marks for a part based on assumed numbers. 80 and above, start. 60 to 79, c
 Written parts are short bullets. Piles, scores, weeks and log are tables.
 1. **Answer first.** What to do first and how many tests the traffic carries, in three sentences.
 2. **Fix now.** `# | Fix | Page | Owner | Effort | Date`
-3. **Test scores.** `Rank | Idea | Page | Evidence | Reach | Impact | Ease | Total | Run time | Decision`, with reasons under the table.
+3. **Test scores.** `Rank | Idea | Page | Evidence | Reach | Impact | Ease | Sum | Run time | Decision`, with reasons under the table.
 4. **Quarter.** `Week | Test running | Being built | Fixes shipped | Research | Dates to avoid`
 5. **Ship and compare**, with the weeks to compare.
 6. **Research list.** `Question | Cheapest way | Sample | Owner`
 7. **Parked**, with the reason.
-8. **Plan score** and gaps.
+8. **Plan verdict** and gaps.
 9. **Empty log.** `Date | Page | Hypothesis | Metric | Sample | Result with interval | Decision | Learned | Link`
 10. **Still open.**
 

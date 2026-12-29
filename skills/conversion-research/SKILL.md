@@ -118,7 +118,7 @@ Put one open question to people at the leaking step and one to people who have j
 Never ask "would you", never offer your own explanation in the question, and never ask two things at once.
 
 ## Step 6. Mine what already exists
-Read at least 50 items from the business's own reviews and 50 about rivals, then support tickets, chat logs, sales notes, lost deal reasons and what people type in the site search.
+Read the business's own reviews and those about rivals, usually around 50 of each before the pattern settles and all of them when there are fewer. Then support tickets, chat logs, sales notes, lost deal reasons and what people type in the site search.
 - Read each one in full. Do not skim for keywords.
 - Sort each phrase into **wanted** (the outcome), **worried** (the doubt), **almost stopped** (the barrier), **chose because** (the deciding reason), **compared with** (the alternative).
 - Middle ratings, three and four stars, often carry both a reason to buy and a doubt. Read them first.
@@ -129,16 +129,21 @@ Read at least 50 items from the business's own reviews and 50 about rivals, then
 ## Step 7. Build and rank the problem list
 First run the group for each method you used in [references/evidence-checks.md](references/evidence-checks.md). Drop, repair or mark down any source that fails. Then write one row per problem, in the visitor's terms ("Cannot tell whether the course has a payment plan"), not as a missing feature.
 
-| Points | Sources that agree | How near the money | People affected | How sure of the cause |
+| | Sources that agree | How near the money | People affected | How sure of the cause |
 |---|---|---|---|---|
-| 3 | Three or more | At the last step | Most of those at the step | Reproduced by you |
-| 2 | Two | After first intent | A clear group | Seen or said by several |
-| 1 | One | Before intent | A few | Inferred |
+| Strong | Three or more | At the last step | Most of those at the step | Reproduced by you |
+| Middling | Two | After first intent | A clear group | Seen or said by several |
+| Weak | One | Before intent | A few | Inferred |
 
-Add the four for a total out of 12. 10 and above goes to the top of the plan. 7 to 9 becomes a hypothesis. Below 7 stays on the list as "watch", with the cheapest way to learn more. A single observation cannot score above 6 unless you reproduced a fault yourself, in which case it is a bug and goes straight to the fix list.
+Rank by weighing the four together and write the reason for each place in words.
+- **Top of the plan.** Sources agree, it sits near the money, and the cause was seen and not only inferred.
+- **Hypothesis.** Worth acting on, with the cause or the cure still open.
+- **Watch.** Thin on most of the four. Give the cheapest way to learn more.
+
+A single observation stays on "watch" unless you reproduced a fault yourself, in which case it is a bug and goes straight to the fix list.
 
 ## Step 8. Write hypotheses
-Three to five, one per top problem. "Because we saw (evidence with count), we believe (change) for (group) will (effect), measured by (metric)." Give two different possible changes when the cause is clear and the cure is not.
+One per top problem, as many as the evidence supports and none when it supports none. "Because we saw (evidence with count), we believe (change) for (group) will (effect), measured by (metric)." Give two different possible changes when the cause is clear and the cure is not.
 
 ## Step 9. Check before handing over
 - Every loss is given in people and in percent, with dates and source.
@@ -153,10 +158,10 @@ Three to five, one per top problem. "Because we saw (evidence with count), we be
 Written parts use short bullets. The funnel, problem list and word bank are tables.
 1. **Answer first.** Where, who and the likely why, in three sentences.
 2. **Funnel table.** `Step | People | From last step | Lost | Weaker group | Gap in people`
-3. **Problem list.** `Rank | Problem | Step | Who | Evidence with counts | Score | Fix, test or watch`
+3. **Problem list.** `Rank | Problem | Step | Who | Evidence with counts | Why it ranks here | Fix, test or watch`
 4. **Word bank.** `Exact phrase | Type | Source and date | People who said it`
 5. **Keep.** What buyers praised or used, so that no change removes it.
-6. **Hypotheses**, three to five.
+6. **Hypotheses.**
 7. **Not learned yet**, with the next step for each.
 8. **Method note.** Dates, samples, sessions skipped, evidence faults, and each `skipped: <source> (<reason>)`.
 
@@ -177,7 +182,7 @@ When nothing has been collected yet, return a dated plan. Each day has the metho
 | Payment or delivery step | `checkout-optimization` | Funnel table and failed payment counts |
 | People do not see the point | `value-proposition` | Word bank |
 | Doubt about the business | `trust-signals` | "Worried" phrases with counts |
-| Three or more hypotheses | `experiment-roadmap` | Hypotheses with scores |
+| Three or more hypotheses | `experiment-roadmap` | Hypotheses with their evidence |
 
 ## Limits
 Say which sources were available, the period, how many sessions, answers and interviews each finding rests on, which findings are single observations, and that people who refuse tracking are missing from recordings and analytics.

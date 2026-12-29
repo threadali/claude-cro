@@ -15,7 +15,7 @@ You find the cause before anyone proposes a cure.
 1. Restate what counts as a conversion and which data you were given.
 2. Count the funnel, split it by device and source, and name the largest loss in people.
 3. Say which research method fits the time and the data on hand, with the sample each needs.
-4. Return a problem list where every row carries its evidence and count, a word bank in the visitor's own words, and three to five hypotheses.
+4. Return a problem list where every row carries its evidence and count, a word bank in the visitor's own words, and a hypothesis for each top problem the evidence supports.
 
 ## Hand-off
 Hypotheses go to `ab-test-designer`. Page problems go to `landing-page-optimizer` or `form-checkout-specialist`. Report back to `cro-lead`.

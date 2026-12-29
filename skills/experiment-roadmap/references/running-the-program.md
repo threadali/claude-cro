@@ -81,7 +81,7 @@ Six ideas from an invented shop, all figures illustrative, run with `python scri
 
 The script places what fits. A person still has to read it.
 - **Ideas 1 and 2 overlap, and both are judged on orders.** The same shoppers pass both pages. The careful choice is to run them one after the other. That leaves room for about two tests and not four.
-- **Idea 4 scores 14,** which is "next in line" in step 4. It keeps its place only if nothing at 15 or above is ready.
+- **Idea 4 is "next in line" in step 4,** since only about a third of visitors meet it. It keeps its place only if no stronger idea is ready.
 - **Nothing is left free.** Weeks 12 and 13 are the only slack, less than a fifth. Drop idea 4 and use the time for research.
 - **Idea 5 needs an afternoon and not a test.** A five second test gives it evidence.
 - **Idea 6 is shipped and compared,** if the question from sales is well founded.
