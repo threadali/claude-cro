@@ -1,6 +1,6 @@
 ---
 name: experiment-roadmap
-description: Turn a pile of ideas and audit findings into a ranked testing plan, with each idea scored on evidence, reach, impact and ease, sorted into fix now, test or research more, sized against the real traffic and laid out as a quarter of experiments with a results log. Use when asked what to test first, to prioritise A/B test ideas or CRO ideas, to build a CRO roadmap, an experimentation roadmap, a testing backlog or an optimisation plan, to score ideas with ICE or PIE, how many tests the traffic allows, or how to set up a CRO process or program.
+description: Turn a pile of ideas and audit findings into a ranked testing plan, with each idea weighed on evidence, reach, impact and ease, sorted into fix now, test or research more, sized against the real traffic and laid out as a quarter of experiments with a results log. Use when asked what to test first, to prioritise A/B test ideas or CRO ideas, to build a CRO roadmap, an experimentation roadmap, a testing backlog or an optimisation plan, to score ideas with ICE or PIE, how many tests the traffic allows, or how to set up a CRO process or program.
 metadata:
   version: 1.1.0
 ---
@@ -12,16 +12,16 @@ Ideas are cheap and traffic is not. A site can only run so many honest tests in 
 **Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 **Files in this skill**
-- [references/running-the-program.md](references/running-the-program.md) holds the scoring examples, meeting rhythm, log, how much testing a page can carry, a worked quarter, and what to do when the plan meets real life.
-- [references/plan-checks.md](references/plan-checks.md) holds every check on the ideas, piles, scores, traffic, calendar and monthly review, each with its fault and fix, and a block for each kind of program. Open it from step 2 on.
+- [references/running-the-program.md](references/running-the-program.md) holds the weighing examples, meeting rhythm, log, how much testing a page can carry, a worked quarter, and what to do when the plan meets real life.
+- [references/plan-checks.md](references/plan-checks.md) holds every check on the ideas, piles, ratings, traffic, calendar and monthly review, each with its fault and fix, and a block for each kind of program. Open it from step 2 on.
 - `scripts/score_backlog.py` puts the ideas in a rough order, sizes each test on its page's traffic and lays out the weeks.
 
 ## Ground rules
-- **Done without asking.** Collecting ideas, scoring, sizing, drafting the plan.
+- **Done without asking.** Collecting ideas, weighing, sizing, drafting the plan.
 - **Asked first.** Dropping an idea from the list, changing the goal, moving a test someone has promised to others.
 - **Never done.**
   - Making a broken thing wait for a test.
-  - Raising a score to please the person who had the idea.
+  - Raising a rating to please the person who had the idea.
   - Filling the plan with more tests than the traffic can carry.
   - Adding up expected lifts into a promised total.
   - Deleting old ideas or lost tests. Mark them "parked" or "lost" with the reason.
@@ -34,7 +34,7 @@ Ideas are cheap and traffic is not. A site can only run so many honest tests in 
 4. Sales, support and customers, quoted.
 5. Rivals and opinions, which are ideas and not evidence.
 
-When two people score the same idea more than one point apart, do not average. Ask each for the evidence, and take the score the evidence supports. When traffic numbers disagree, size on the smaller.
+When two people rate the same idea differently, do not average. Ask each for the evidence, and take the rating the evidence supports. When traffic numbers disagree, size on the smaller.
 
 ## Step 1. Restate the job and pick the case
 Restate in four lines. The goal and its metric for the period, the ideas and their sources, visitors and conversions a month for each page, and who builds and how much they can ship.
@@ -46,7 +46,7 @@ Restate in four lines. The goal and its metric for the period, the ideas and the
 | Too little traffic anywhere | No tests. Fixes, research and before and after checks |
 | New program with no log | Two weeks of fixes and tracking first, then one simple test |
 | Lots of flat results | Half the time goes to research, and tests get bolder |
-| Few people to build | Rank by ease within the top scores |
+| Few people to build | Rank by ease among the strongest ideas |
 | Seasonal shop | No new tests or launches in peak weeks. Learn before, ship after |
 
 **Ask only when the answer changes the work.** Default in brackets.
@@ -62,7 +62,7 @@ Restate in four lines. The goal and its metric for the period, the ideas and the
 | A cure with no problem ("add a carousel") | Ask what it should solve. No answer means research pile |
 | Two ideas in one | Split, unless one reason covers both |
 | The same problem twice | Merge, keep both proofs |
-| "Rivals have it" | Note as a prompt, evidence 1 |
+| "Rivals have it" | Note as a prompt, evidence is opinion only |
 | Tried before | Read the log. Bring back only if something changed |
 | Would ship whatever the result | Fix pile, no test |
 
@@ -80,10 +80,10 @@ Restate in four lines. The goal and its metric for the period, the ideas and the
 
 Fixes start today and have an owner and date. They never wait behind a test, though a fix on a page being tested is made in both versions or held to the end when harmless.
 
-## Step 4. Score the test pile
-Rate 1 to 5 and write the reason beside each number. The numbers feed the script and give a rough order. The reasons decide.
+## Step 4. Weigh the test pile
+Write the reason for each idea on the four lines, then give the verdict below. The numbers are only shorthand for the script, which takes 1 to 5. The reasons decide.
 
-| Score | Evidence | Reach | Impact | Ease |
+| Shorthand | Evidence | Reach | Impact | Ease |
 |---|---|---|---|---|
 | 5 | This site's numbers *and* visitors' own words | Most visitors on a main path | Changes the offer or removes a blocker at the last step | Words only, an afternoon |
 | 4 | One strong source with a count | More than half on that page | Settles a top doubt near the action | One or two days |
@@ -91,11 +91,11 @@ Rate 1 to 5 and write the reason beside each number. The numbers feed the script
 | 2 | Seen on many other sites | A small group | A detail near the action | Two to three weeks |
 | 1 | Opinion or a rival has it | Few | A detail far from it | A month or more |
 
-The script adds the four and sorts by the sum. Read that order against the reasons, move an idea when they say so, and note why.
+The script adds the four for a first sort, and its sum is a hint. Set the order from the reasons.
 - **Plan it.** The evidence is solid, many visitors meet the problem, and the change could settle something that stops them.
 - **Next in line.** One of those is thin. Make it bolder or better proven.
 - **Park it.** Little to gain even if it wins, or far more work than that gain is worth.
-- **Evidence of 1 goes to research**, whatever the sum. This stops a loud, easy idea from jumping the queue.
+- **Research first.** The only evidence is an opinion or a rival, however good the rest looks. This stops a loud, easy idea from jumping the queue.
 
 ## Step 5. Check each test against its traffic
 ```
@@ -137,17 +137,17 @@ Say for each part whether it is sound, rests on assumed numbers, or fails. Start
 ## Step 8. Check before handing over
 - Groups 1 to 6 of the plan checks are marked, and each fault is mended or listed under still open.
 - Every idea given appears in one pile, with a reason.
-- Each score has its reason, and nobody's title is one.
+- Each verdict has its reason, and nobody's title is one.
 - The number of tests matches the traffic sums.
 - Parked ideas say what would bring them back.
 - No total lift is promised.
 - The first two weeks can start without another meeting.
 
 ## Output
-Written parts are short bullets. Piles, scores, weeks and log are tables.
+Written parts are short bullets. Piles, verdicts, weeks and log are tables.
 1. **Answer first.** What to do first and how many tests the traffic carries, in three sentences.
 2. **Fix now.** `# | Fix | Page | Owner | Effort | Date`
-3. **Test scores.** `Rank | Idea | Page | Evidence | Reach | Impact | Ease | Sum | Run time | Decision`, with reasons under the table.
+3. **Test order.** `Rank | Idea | Page | Evidence | Reach | Impact | Ease | Run time | Verdict and why`, in words.
 4. **Quarter.** `Week | Test running | Being built | Fixes shipped | Research | Dates to avoid`
 5. **Ship and compare**, with the weeks to compare.
 6. **Research list.** `Question | Cheapest way | Sample | Owner`
@@ -171,4 +171,4 @@ Written parts are short bullets. Piles, scores, weeks and log are tables.
 | A page needs a first look | `cro-audit` | Page and goal |
 
 ## Limits
-Say which traffic numbers were supplied or assumed, that scores are judgements with reasons, that run times rest on the baselines given, and that the team's capacity was as stated.
+Say which traffic numbers were supplied or assumed, that the verdicts are judgements with reasons, that run times rest on the baselines given, and that the team's capacity was as stated.

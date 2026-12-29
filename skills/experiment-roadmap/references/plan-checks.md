@@ -1,33 +1,33 @@
 # Plan checks
 
-Every line is a check, its fault and its fix. Run groups 1 to 3 while scoring, groups 4 to 6 before handing the plan over, and group 7 each month. Mark each line pass, fault, not checked or does not apply. The part in brackets is where a fault counts in step 7.
+Every line is a check, its fault and its fix. Run groups 1 to 3 while weighing the ideas, groups 4 to 6 before handing the plan over, and group 7 each month. Mark each line pass, fault, not checked or does not apply. The part in brackets is where a fault counts in step 7.
 
 ## 1. Each idea (evidence)
 - **It starts from something a visitor meets.** Fault on "Add a video". Fix by asking what it should settle, and rewrite the row from the answer.
 - **The person who has the problem is named.** Fault on "users". Fix with "new visitors on phones who reach the size picker".
 - **The evidence opens.** Fault when it is "analytics shows". Fix with the report, the dates and the count.
-- **The evidence is recent.** Fault when it is from before a redesign. Fix by looking again before scoring above 2.
+- **The evidence is recent.** Fault when it is from before a redesign. Fix by looking again before calling it strong.
 - **The proof is for the problem and not for the cure.** Fault when "people leave at delivery" is used as proof for a chat bubble. Fix by asking what else could solve it, and list a second cure.
 - **It is not a lost test in new clothes.** Search the log by page and by doubt. Fault when it is found. Fix by naming what is different, or park it.
 - **It can be told apart from its neighbours.** Fault when two rows would change the same block. Fix by joining them, or put them in order.
 - **It would still be wanted if it won.** Fault when legal, brand or cost would stop it. Fix by asking the owner now.
 
 ## 2. The piles (fixes first)
-- **Nothing broken is waiting for a score.** Read the test pile for the words error, wrong, missing and slow. Fault on any. Fix by moving it to "fix now".
+- **Nothing broken is waiting for a verdict.** Read the test pile for the words error, wrong, missing and slow. Fault on any. Fix by moving it to "fix now".
 - **Nothing sure is being tested.** Ask "what would we do if it lost?". Fault when the answer is "ship it anyway". Fix by shipping it.
 - **Nothing unknown is being built.** Fault when the change is drawn and nobody can say why people leave. Fix by moving it to research.
 - **"Ship and compare" has its weeks set.** Fault when the weeks before were not saved. Fix by exporting them now, before the change.
 - **A risky change is not hidden among the fixes.** Fault when price, payment or sign in changes are filed as small. Fix by testing it, or by a staged release.
 - **Each decision for the owner is a question with a date.** Fault on "discuss pricing". Fix with the two options and the recommended one.
 
-## 3. The scores (evidence)
-- **Each number has its reason.** Cover the scores and read the reasons. Fault when a reader would give another number. Fix the number or the reason.
+## 3. The ratings (evidence)
+- **Each rating has its reason.** Cover the ratings and read the reasons. Fault when a reader would rate it otherwise. Fix the rating or the reason.
 - **Reach counts those who would see the change.** Fault when a footer line gets the reach of the whole page. Fix from the scroll or step count.
-- **Impact is judged before the idea's owner is known.** Fault when scores follow seniority. Fix by scoring with the names hidden.
+- **Impact is judged before the idea's owner is known.** Fault when ratings follow seniority. Fix by rating with the names hidden.
 - **Ease includes design, build, checking, translation and clean up.** Fault when only the build is counted. Fix by asking the person who will do it.
-- **Two people scored apart first.** Fault when the first to speak set the number. Fix by writing scores down, then comparing.
-- **Not everything scores 4.** Fault when the list has no spread. Fix by ranking the ideas on one column at a time and scoring from top to bottom.
-- **The total was not tuned.** Fault when a favourite's numbers rose with no new evidence. Fix by going back to the evidence for each number.
+- **Two people rated apart first.** Fault when the first to speak set the rating. Fix by writing ratings down, then comparing.
+- **Not everything is strong.** Fault when the list has no spread. Fix by ranking the ideas on one column at a time and rating from top to bottom.
+- **The order was not tuned.** Fault when a favourite rose with no new evidence. Fix by going back to the evidence for each rating.
 
 ## 4. The traffic (fits the traffic)
 - **The visitors are people entering that page or step,** new to the test. Fault when page views or the whole site are used. Fix with unique people over the planned weeks. Monthly figures split by week run too high where many return.
@@ -60,7 +60,7 @@ Every line is a check, its fault and its fix. Run groups 1 to 3 while scoring, g
 - **Every finished test has its row.** Fault when flat and lost ones are absent. Fix today.
 - **Decisions match the rules written before.** Fault when a flat test was shipped as a win. Fix the log to say "shipped on judgement".
 - **Winners are live and built properly.** Fault when they still run from the testing tool. Fix with a build date.
-- **Scores moved with new evidence.** Fault when the list is the same as three months ago. Fix by rescoring the top ten.
+- **Verdicts moved with new evidence.** Fault when the list is the same as three months ago. Fix by weighing the top ten again.
 - **The share of wins is believable.** Fault when nearly all win. Fix by checking for early stops, changed metrics and broken counting.
 - **Stopped tests are explained.** Fault when several ended without a reason. Fix the cause, which is usually the build or a clash of dates.
 - **Someone reads the log before adding an idea.** Fault when the same idea comes back. Fix by making the search the first step of adding one.

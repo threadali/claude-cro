@@ -1,13 +1,15 @@
 # Running the program
 
-## Scoring examples
-| Idea | Ev | Re | Im | Ea | Total | Why |
-|---|---|---|---|---|---|---|
-| Show delivery cost on the product page. 18 survey answers named it | 4 | 5 | 4 | 4 | 17 | One source with a count, all shoppers see it, settles a top doubt |
-| Comparison table on pricing. Sales hears the question weekly | 3 | 3 | 3 | 3 | 12 | Several mentions with no count. The page is small |
-| New homepage headline. The team's opinion | 1 | 4 | 3 | 5 | 13 | Research first. A five second test gives evidence in a day |
-| Green button. The boss likes green | 1 | 5 | 1 | 5 | 12 | Research pile, and no problem is named |
-| Form error on some phones, seen in recordings | | | | | | Not scored. Fix now |
+## Weighing examples
+The numbers are the script's shorthand. The verdict comes from the reason.
+
+| Idea | Ev | Re | Im | Ea | Verdict and why |
+|---|---|---|---|---|---|
+| Show delivery cost on the product page. 18 survey answers named it | 4 | 5 | 4 | 4 | Plan it. One source with a count, all shoppers see it, settles a top doubt |
+| Comparison table on pricing. Sales hears the question weekly | 3 | 3 | 3 | 3 | Next in line. Several mentions with no count. The page is small |
+| New homepage headline. The team's opinion | 1 | 4 | 3 | 5 | Research first. A five second test gives evidence in a day |
+| Green button. The boss likes green | 1 | 5 | 1 | 5 | Research pile, and no problem is named |
+| Form error on some phones, seen in recordings | | | | | Not weighed. Fix now |
 
 ## When people disagree
 - **"My idea should be first."** Show the evidence column and offer the cheapest way to raise it. A question on the page, ten recordings, five calls.
@@ -20,7 +22,7 @@
 |---|---|---|
 | Weekly | Tests running, for harm only. Builds and fixes due | 15 |
 | When a test ends | Read, decide, log, clean up the code | 45 |
-| Monthly | Rescore with new evidence, park or promote ideas | 45 |
+| Monthly | Weigh again with new evidence, park or promote ideas | 45 |
 | Quarterly | What was learned about visitors, next plan, bold idea | 90 |
 
 ## The log
@@ -89,6 +91,6 @@ The script places what fits. A person still has to read it.
 
 ## Giving a no without losing people
 - Thank them for the problem, and separate it from the cure.
-- Show the row, the lowest score and what would raise it.
+- Show the row, the weakest line and what would raise it.
 - Offer the cheapest next step with a date.
 - Tell them when the list is next looked at, and keep to it.
