@@ -1,6 +1,6 @@
 # Page checks
 
-Every line is a check, its fault and its fix. Mark each one pass, fault, not checked or does not apply. The card itself is checked with the card guide. The part in brackets is where a fault scores in step 4 of the skill.
+Every line is a check, its fault and its fix. Mark each one pass, fault, not checked or does not apply. The card itself is checked with the card guide. The part in brackets is where a fault counts in step 4 of the skill.
 
 ## 1. Arriving (choosing)
 - **Prices are one press from every main page.** Fault when "Pricing" is missing from the menu or buried under a parent. Fix with a menu item in that word.
@@ -22,13 +22,13 @@ Every line is a check, its fault and its fix. Mark each one pass, fault, not che
 
 ## 3. The money (money)
 Work these out with a calculator and compare with the first real bill.
-- **The amount charged today** can be read without a sum. Fault when only a monthly equal of a yearly bill shows. This caps the score. Fix with "billed 288 once a year".
+- **The amount charged today** can be read without a sum. Fault when only a monthly equal of a yearly bill shows. This alone means the page is not ready. Fix with "billed 288 once a year".
 - **The yearly saving is right.** Twelve times monthly, less the yearly price. Fault when the percent is rounded up. Fix with the figure in money.
 - **Per person prices show a total.** Fault when "12 per user" hides a minimum of five. Fix with "from 60 a month for 5 users".
 - **The size of the team can be entered** when price depends on it. Fault when people multiply by hand. Fix with a small counter on the card.
 - **What happens when a person is added mid month** is stated. Fault when unknown. Fix in the questions.
 - **Tax** is stated for this visitor. Fault when it is first seen at checkout. Fix beside the price.
-- **Every extra fee is listed.** Set up, support, training, payment fees, extra use. Fault when one is only in the terms. This caps the score. Fix on the card or right below.
+- **Every extra fee is listed.** Set up, support, training, payment fees, extra use. Fault when one is only in the terms. This alone means the page is not ready. Fix on the card or right below.
 - **Extra use has a worked bill.** Fault on a rate with six zeros after the point. Fix with "A shop with 500 orders pays about [sum]".
 - **There is a way to cap the bill** on usage plans, or it says there is none. Fault when silent. Fix with the true limit or alert.
 - **Renewal price and date** are plain. Fault when the first year is cheaper and the second is not shown. Fix with both.

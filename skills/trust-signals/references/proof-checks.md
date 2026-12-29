@@ -1,13 +1,13 @@
 # Proof checks
 
-Every line is a check, its fault and its fix. Work through the groups that match what the page shows, then group 8 on every page and the block in group 9 that fits the business. Mark each line pass, fault, not checked or does not apply. The part in brackets is where a fault scores in step 5. Open the source for each one. A line that rests on the owner's word is "supplied, not checked".
+Every line is a check, its fault and its fix. Work through the groups that match what the page shows, then group 8 on every page and the block in group 9 that fits the business. Mark each line pass, fault, not checked or does not apply. The part in brackets is where a fault counts in step 5. Open the source for each one. A line that rests on the owner's word is "supplied, not checked".
 
 ## 1. Scores and stars (quality of proof)
 - **The score matches the profile today.** Open both. Fault on any difference. Fix with the live figure and the date.
 - **The count stands beside it.** Fault on "4.9 stars" alone. Fix with "4.9 from 212 reviews on [site]".
 - **It says whose opinion it is and of what.** Fault when a score for the delivery company or for another branch is shown as the product's. Fix the label.
 - **It links to the full list, not to a picture of it.** Fault when a screenshot stands in. Fix with a link to the profile.
-- **The low ones can be seen.** Sort by lowest. Fault when the list ends at four stars. Fix the widget filter. This is a filtered review, and it caps the score.
+- **The low ones can be seen.** Sort by lowest. Fault when the list ends at four stars. Fix the widget filter. This is a filtered review, and the page fails until it is fixed.
 - **The stars drawn match the number.** Fault when five full stars stand beside 4.3. Fix the drawing.
 - **Several sites are not blended into one figure.** Fault on "4.8 average across the web" with no sum. Fix by showing each source.
 - **A small count is said plainly.** Fault when "Top rated" rests on three reviews. Fix with "3 reviews so far", and lead with other proof.
@@ -18,7 +18,7 @@ Every line is a check, its fault and its fix. Work through the groups that match
 - **The quote holds a detail.** Fault on "Great service, highly recommend". Fix by asking what happened, or choose another quote.
 - **It answers a doubt on this page.** Fault when a quote on friendliness sits by the price. Fix by matching it to the doubt table.
 - **The words are the customer's.** Compare with the original message. Fault when it has been polished or joined from two. Fix by restoring it.
-- **The picture is of that person.** Search the picture in an image search. Fault when it appears on stock sites or under other names. Fix by removing it today. An invented customer caps the score.
+- **The picture is of that person.** Search the picture in an image search. Fault when it appears on stock sites or under other names. Fix by removing it today. The page fails while an invented customer is on it.
 - **The date is given or can be found.** Fault when the role, company or product no longer exists. Fix with a newer one.
 - **Any link to the business is stated.** Fault when the writer is staff, family, a partner or was paid. Fix with a label beside the quote, or drop it.
 - **It is not in a slider only.** Fault when the best one is third in a carousel. Fix by placing that one in the open.

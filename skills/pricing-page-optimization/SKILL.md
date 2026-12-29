@@ -75,7 +75,7 @@ Put a feature per row and a plan per column, with rows named `price monthly` and
 
 | Kind of difference | Where it goes |
 |---|---|
-| Decides the choice for most people (users, volume, one key ability) | On the cards. Three to five in all |
+| Decides the choice for most people (users, volume, one key ability) | On the cards. Usually three to five in all |
 | Matters to some | In the full comparison, grouped |
 | Same everywhere | One line, "All plans include" |
 | Nobody asks about it | Cut from the page, keep in help |
@@ -83,21 +83,21 @@ Put a feature per row and a plan per column, with rows named `price monthly` and
 
 To find the deciding ones, ask why customers moved up a plan. With no data, use what sales is asked, and say so.
 
-## Step 4. Check and score
-Check the cards with [references/card-and-faq-guide.md](references/card-and-faq-guide.md) and everything else with [references/page-checks.md](references/page-checks.md), including the block for the case. Each group there names the part its faults score into.
+## Step 4. Check and judge
+Check the cards with [references/card-and-faq-guide.md](references/card-and-faq-guide.md) and everything else with [references/page-checks.md](references/page-checks.md), including the block for the case. Each group there names the part its faults count in.
 
-| Part | Points | Full marks when |
-|---|---|---|
-| Choosing | 25 | Three customer types each find their plan in seconds, with names and one line each |
-| Money | 25 | Amount billed, when, currency, tax, renewal and fees are on the card or right below |
-| Differences | 15 | Three to five deciding differences, the rest folded |
-| Recommended plan and order | 5 | One, true, with its reason |
-| Buttons and next screen | 10 | Name the real step and carry the choice |
-| Questions answered | 10 | The real doubts, with facts confirmed |
-| Proof | 5 | Suits each plan's buyer, near the cards |
-| Phone and access | 5 | Cards stack well, switch and table usable by touch and keyboard |
+| Part | Strong when |
+|---|---|
+| Choosing | Three customer types each find their plan in seconds, with names and one line each |
+| Money | Amount billed, when, currency, tax, renewal and fees are on the card or right below |
+| Differences | The deciding differences in view, the rest folded |
+| Recommended plan and order | One, true, with its reason |
+| Buttons and next screen | Name the real step and carry the choice |
+| Questions answered | The real doubts, with facts confirmed |
+| Proof | Suits each plan's buyer, near the cards |
+| Phone and access | Cards stack well, switch and table usable by touch and keyboard |
 
-Half marks when present but hard to find. 85 and above, test ideas. 65 to 84, ship fixes. Below 65, rebuild the plan row. **Caps.** A yearly charge shown only as a monthly figure, a fee found only in the terms, or a price that differs at checkout caps the score at 49.
+Write strong, weak or failing for each part, with the reason. Present but hard to find is weak. Choosing and money weigh most. Then say whether the page is ready for test ideas, needs fixes shipped, or needs the plan row rebuilt. A yearly charge shown only as a monthly figure, a fee found only in the terms, or a price that differs at checkout means it is not ready, whatever else is good.
 
 ## Step 5. Make the judgement calls
 | Question | Choose | When |
@@ -139,13 +139,13 @@ After release, buy or start each plan in test mode, compare the first invoice wi
 Written parts are short bullets. Checks, comparison and actions are tables.
 1. **Verdict** in three sentences.
 2. **Choosing test.** `Customer | Plan found | Seconds | Doubt left`
-3. **Plan row check.** `Part | Now, with quote | Pass or fault | Fix | Points`
+3. **Plan row check.** `Part | Now, with quote | Pass or fault | Fix`, then a verdict for each part
 4. **Deciding differences.** `Difference | Plan 1 | Plan 2 | Plan 3`
 5. **Money table.** `Plan | Shown | Billed | When | Renews | Fees`
 6. **New cards as text**, with name options.
 7. **Questions and answers**, unknowns marked "business to confirm".
 8. **Action list**, in the fix order of the checks file. `Priority | Change | Who | Effort | Metric`
-9. **Test ideas**, two or three.
+9. **Test ideas**, as many as the evidence supports.
 10. **Still open**, and anything set aside as a pricing question.
 
 ## Illustration

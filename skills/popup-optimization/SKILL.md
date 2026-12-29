@@ -111,18 +111,18 @@ Give two or three versions with different offers or angles, not three shades of 
 
 **Before giving a discount,** compare. A regular buyer who would have paid full price costs you the discount and brings nothing new. Offers without a discount include early access, a guide, a sample, free delivery at a level, and back in stock notices.
 
-## Step 6. Score the plan or the live popup
-| Part | Points | Full marks when |
-|---|---|---|
-| Right tool | 15 | The table in step 3 leads to it |
-| Audience and timing | 20 | A chosen group, a trigger that shows interest, exclusions set |
-| Offer and wording | 15 | Useful, one idea, clear about what follows |
-| Easy no | 15 | Visible close from the start, plain no, remembered |
-| Phone and access | 15 | Content still in view, thumb sized close, works by keyboard and screen reader |
-| Not in the way | 10 | One a visit, never on the pages listed |
-| Measured by value | 10 | Held back group and stop rule in place |
+## Step 6. Judge the plan or the live popup
+| Part | Strong when |
+|---|---|
+| Right tool | The table in step 3 leads to it |
+| Audience and timing | A chosen group, a trigger that shows interest, exclusions set |
+| Offer and wording | Useful, one idea, clear about what follows |
+| Easy no | Visible close from the start, plain no, remembered |
+| Phone and access | Content still in view, thumb sized close, works by keyboard and screen reader |
+| Not in the way | One a visit, never on the pages listed |
+| Measured by value | Held back group and stop rule in place |
 
-Half marks when partly there. 80 and above, run and test. 60 to 79, fix first. Below 60, switch off and rebuild. Showing on arrival, on checkout, shaming, or a hidden close caps the score at 39.
+Write strong, weak or failing for each part, with the reason. Then say whether to run and test it, fix it first, or switch it off and rebuild. Showing on arrival, on checkout, shaming, or a hidden close means switch off and rebuild, whatever else is good.
 
 ## Step 7. Measure cost as well as gain
 Keep a random share of eligible visitors who never see it, normally 10 to 20 percent. Compare everyone *eligible* in both groups, not only those who signed up.
@@ -163,7 +163,7 @@ Written parts are short bullets. Findings, plan and measures are tables.
 2. **What happens now**, from step 2, then the faults. `Popup | Page and width | Fault | Fix`
 3. **Plan.** `Audience | Left out | Pages | Trigger | Format | Offer | Limits | Phone`
 4. **Versions**, two or three. Headline, line, field, button, no, after.
-5. **Score**, now and planned.
+5. **Part verdicts**, now and planned.
 6. **Measuring.** Held back share, main number, guardrails, how long, stop rule.
 7. **Action list.** `Priority | Change | Who | Effort`
 8. **Still open**, with consent questions for each country.

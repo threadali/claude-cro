@@ -1,6 +1,6 @@
 # Popup checks
 
-Every line is a check, its fault and its fix. Run them on each popup, bar, slide in and chat opening found in step 2, and again on the new one before and after release. Mark each line pass, fault, not checked or does not apply, on a phone and on a desktop. The part in brackets is where a fault scores in step 6.
+Every line is a check, its fault and its fix. Run them on each popup, bar, slide in and chat opening found in step 2, and again on the new one before and after release. Mark each line pass, fault, not checked or does not apply, on a phone and on a desktop. The part in brackets is where a fault counts in step 6.
 
 ## 1. Does it belong (right tool)
 - **Its purpose can be said in one line.** Ask the owner. Fault when the answer is "to grow the list". Fix with what the contact is for, or switch it off.
@@ -20,13 +20,13 @@ Every line is a check, its fault and its fix. Run them on each popup, bar, slide
 - **Someone with a full cart is not sent backwards.** Fault when "See our bestsellers" shows to a person about to pay. Fix with a cart rule.
 
 ## 3. When it opens (audience and timing)
-- **Nothing opens on arrival.** Load five common landing pages. Fault when anything but the legal notice shows before the visitor has done something. This caps the score. Fix the trigger.
+- **Nothing opens on arrival.** Load five common landing pages. Fault when anything but the legal notice shows before the visitor has done something. This alone means switch off. Fix the trigger.
 - **The wait counts attention.** Leave the tab in the background for a minute. Fault when it is open on return. Fix by counting active time.
 - **It does not cut across a task.** Start typing in a form or the search box, then wait. Fault when it opens over the typing. Fix by holding it back while a field is in use.
 - **It does not open during video or zoomed reading.** Fault when it does. Fix with the same hold.
 - **The leaving trigger means leaving.** Move the pointer to the menu. Fault when it fires. Fix the sensitivity.
 - **Only one opens in a visit.** Walk ten pages. Fault when a second follows. Fix with one order of priority across every tool.
-- **It keeps away from the listed pages.** Open cart, checkout, payment, sign in, order status and help. Fault on any. This caps the score. Fix the page rule by address, and test it with the language version of each.
+- **It keeps away from the listed pages.** Open cart, checkout, payment, sign in, order status and help. Fault on any. This alone means switch off. Fix the page rule by address, and test it with the language version of each.
 
 ## 4. The offer and words (offer and wording)
 - **The offer is worth an email address.** Say it to someone without the brand name. Fault when they shrug at "Join our community". Fix with something they can use today.
@@ -34,12 +34,12 @@ Every line is a check, its fault and its fix. Run them on each popup, bar, slide
 - **Conditions sit beside the offer.** Fault when a minimum spend or excluded brand appears only at checkout. Fix with one short line under the headline.
 - **What will be sent and how often is said.** Fault when it is left out. Fix with the true rhythm.
 - **The deadline is real.** Clear the browser's memory and return. Fault when the clock starts again. Fix with the true date or none, and pass it to `dark-pattern-check`.
-- **The yes and the no are both plain.** Fault on "No, I like paying full price". This caps the score. Fix with "No thanks".
+- **The yes and the no are both plain.** Fault on "No, I like paying full price". This alone means switch off. Fix with "No thanks".
 - **The button says what comes next.** Fault on "Submit". Fix with "Send my code".
 - **It reads right in every language shown.** Fault when the button is still in English. Fix the version.
 
 ## 5. The way out (easy no)
-- **The close shows from the first moment.** Fault when it fades in after some seconds. This caps the score. Fix the delay.
+- **The close shows from the first moment.** Fault when it fades in after some seconds. This alone means switch off. Fix the delay.
 - **The first press closes it.** Try with a thumb. Fault when the cross opens the offer or needs three tries. Fix the size and the space around it.
 - **There are four ways out.** The cross, the written no, Escape, and a press outside. Fault when any fails. Fix the setting.
 - **The browser's back button still goes back.** Fault when it is taken over. Fix by turning that off.

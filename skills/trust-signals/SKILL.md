@@ -13,7 +13,7 @@ Visitors arrive with doubts. Each doubt needs its own kind of proof, placed at t
 
 **Files in this skill**
 - [references/proof-guide.md](references/proof-guide.md) holds the standard for each kind of proof, how to collect it with ready questions and messages, and proof for a business with none. Open it at steps 4 and 6.
-- [references/proof-checks.md](references/proof-checks.md) holds every check on scores, quotes, results, logos, badges, numbers, guarantees and signs of a real business, each with its fault and fix, and a block for each kind of business. Open it at step 2 and use it to score.
+- [references/proof-checks.md](references/proof-checks.md) holds every check on scores, quotes, results, logos, badges, numbers, guarantees and signs of a real business, each with its fault and fix, and a block for each kind of business. Open it at step 2, and judge the page from it in step 5.
 - `scripts/claim_finder.py` lists the sentences in a saved page that make a claim.
 
 ## Ground rules
@@ -31,6 +31,8 @@ Visitors arrive with doubts. Each doubt needs its own kind of proof, placed at t
 2. The business's own records, such as order counts, with the date.
 3. Written permission from the customer.
 4. The page's current text, which is the thing being checked and never the proof.
+
+The owner's general word can back what the product does. It cannot back a result, or a health, safety, legal or rival claim, and an official source beats it.
 
 Open each one yourself and note the date. When the page says 4.9 and the profile says 4.6, quote both and use the live one. When the business gives two different customer counts, ask which system it came from and use neither until then.
 
@@ -116,17 +118,17 @@ When proof is mixed, choose this way.
 | A review with a reward | Keep it and label it |
 | Large logo, tiny project | Say what was done for them |
 
-## Step 5. Score the page
-| Part | Points | Full marks when |
-|---|---|---|
-| Claims backed | 30 | Every claim is "backed here", or removed |
-| Doubts answered | 25 | The top five doubts each have matching proof |
-| Placement | 15 | Proof is in the same screen as claim or ask, on a phone too |
-| Quality of proof | 15 | Names, numbers, dates and sources that open |
-| Real business | 10 | People, address or area, phone and terms are easy to find |
-| Freshness | 5 | Dated within about a year |
+## Step 5. Judge the page
+| Part | Strong when |
+|---|---|
+| Claims backed | Every claim is "backed here", or removed |
+| Doubts answered | Each main doubt has matching proof |
+| Placement | Proof is in the same screen as claim or ask, on a phone too |
+| Quality of proof | Names, numbers, dates and sources that open |
+| Real business | People, address or area, phone and terms are easy to find |
+| Freshness | Dated within about a year |
 
-Give the claims share as claims backed divided by claims made. 80 and above is sound. 60 to 79 needs placement and gaps fixed. Below 60, collect proof before buying more traffic. Any invented, bought or filtered proof, or a badge not held, caps the score at 29 until it is gone.
+Write strong, weak or failing for each part, with the reason, and give the count of claims backed out of claims made. Then say whether the page is sound, needs placement and gaps fixed, or needs proof collected before more traffic is bought. An unbacked claim beside the ask weighs more than several in the footer. Any invented, bought or filtered proof, or a badge not held, means the page fails until it is gone, whatever else is good.
 
 ## Step 6. Plan how to collect what is missing
 For each gap give who to ask, when, how, and the words. The reference has the messages.
@@ -153,10 +155,10 @@ Written parts are short bullets. Claims, faults, doubts and collection are table
 3. **Doubt table.** `Doubt | Evidence it exists | Proof chosen | Where | Real or needed`
 4. **Faults in the proof shown now**, in the order of group 10 of the checks. `Proof | Where | Fault | Source opened, with date | Fix`
 5. **Rewritten blocks**, with placeholders where proof is missing.
-6. **Score sheet.**
+6. **Part verdicts.**
 7. **Collection plan.** `Gap | Who to ask | When | Message | Owner`
 8. **Before going live.** Permissions, checks, regulated claims for advice.
-9. **Still open.**
+9. **Still open.** Sentences only the business can confirm go in one short list, `Sentence | Why | What we found | Answer`. No such sentence, no list.
 
 ## Illustration
 **Zappos, a shoe shop whose returns page promises free returns in the United States within 60 days** (read 26 December 2026).
